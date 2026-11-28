@@ -1,0 +1,304 @@
+{
+  "schema_version": "digest-json-v1",
+  "digest_date": "2026-11-28",
+  "issue_id": "20261128",
+  "subject_line": "ISSUE 61128 · 1 STORIES · 11 MIN READ",
+  "intro": "Japan is making a bold bid for AI sovereignty. Sakana AI's announcement of \"Sawara,\" a homegrown foundation model aimed at cutting Japan's dependence on American and Chinese AI, signals a growing global trend of nations seeking technological self-reliance. Today we dig into what this means for the geopolitics of AI — and why the push for domestic models is about far more than just language and culture.",
+  "article_count": 1,
+  "stories": [
+    {
+      "id": 11065,
+      "source": "TechCrunch AI",
+      "title": "Sakana AI announces homegrown foundation model 'Sawara' to reduce Japan's reliance on foreign AI",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Japanese AI startup Sakana AI, co-founded by CEO David Ha, announced plans to develop its own foundation model called Sawara to reduce Japan's dependence on U.S. and Chinese AI. Training begins this month, with a smaller model due early 2027. Ha argued that foreign open-weight models carry biases and are inadequate for sensitive Japanese applications requiring on-premises deployment. The company frames the effort as primarily serving Japan's industrial competitiveness, while also addressing defense and cybersecurity needs.",
+      "opinion": "A meaningful signal of AI sovereignty ambitions outside the U.S.-China axis, though building a competitive foundation model from scratch remains a steep challenge for a startup.",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/11/david-ha-Sakana-AI-.jpg?resize=1200,1200",
+      "published_at": "2026-11-28T14:00:00+00:00",
+      "fetched_at": "2026-11-28T15:59:08.69323+00:00"
+    }
+  ],
+  "sections": [
+    {
+      "name": "Business, Deals & Funding",
+      "articles": [
+        {
+          "id": 11065,
+          "source": "TechCrunch AI",
+          "title": "Sakana AI announces homegrown foundation model 'Sawara' to reduce Japan's reliance on foreign AI",
+          "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Japanese AI startup Sakana AI, co-founded by CEO David Ha, announced plans to develop its own foundation model called Sawara to reduce Japan's dependence on U.S. and Chinese AI. Training begins this month, with a smaller model due early 2027. Ha argued that foreign open-weight models carry biases and are inadequate for sensitive Japanese applications requiring on-premises deployment. The company frames the effort as primarily serving Japan's industrial competitiveness, while also addressing defense and cybersecurity needs.",
+          "opinion": "A meaningful signal of AI sovereignty ambitions outside the U.S.-China axis, though building a competitive foundation model from scratch remains a steep challenge for a startup.",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2026/11/david-ha-Sakana-AI-.jpg?resize=1200,1200",
+          "published_at": "2026-11-28T14:00:00+00:00",
+          "fetched_at": "2026-11-28T15:59:08.69323+00:00"
+        }
+      ]
+    }
+  ],
+  "tweet_headlines": [
+    {
+      "url": "https://x.com/rileybrown/status/2126431351914233943",
+      "author": "rileybrown",
+      "headline": "v2video launches as __GitHub for agentic video editing__ — open source, every version tracked with its prompts so agents learn your preferences over time.",
+      "tweet_id": "4261eba9-b6bc-8102-9c56-e92f3273947e",
+      "source_text": "Introducing @v2video, GitHub for agentic video editing. Free and open source.\n\nWithin 18 months, the main video editor will be an agent: Claude Code, Codex, Antigravity.\n\nv2 stores every version of your video with the prompts, files and comments behind it, so your agents learn what you like and don't.\n\nEvery video becomes a template. Make it public, and anyone can fork any version by pasting one prompt into their agent (works in Grokbot, dots and Duet VMs too).\n\nIt's not an editor. It works with Tesseract, Hyperframes, Remotion and more.\n\nWe've been using it internally for a month. All of our editing is now done by AI. \n\nCLI: https://t.co/VrpRS2JQgL\nHosted free at https://t.co/9hAVwMeTMN\nShout out @shreyg258 for building it with me.",
+      "created_time": "2026-11-28T04:42:00.000Z",
+      "canonical_url": "https://twitter.com/rileybrown/status/2126431351914233943",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/0xMorlex/status/2126364069066158523",
+      "author": "0xMorlex",
+      "headline": "A __Grok Bot + Hermes agent setup__ keeps cloud planning separate from local execution — your GPU, your files, your chosen model.",
+      "tweet_id": "4261eba9-b6bc-810f-b4e4-f1a9f97c2647",
+      "source_text": "grok bot + hermes agent is a f*cking goldmine\n\ngrok bot runs the team in the cloud. hermes does the work on your PC with your files, your GPU and your model\n\nthe full setup is in the video:\n\n· 1 chief of staff in grok bot: plans, routes, reports, never touches your disk\n· 1 hermes agent on your machine: your files, your GPU, the model you chose\n· 2 tools from the bridge: hermes_ask sends a job, hermes_status checks it\n· 1 check before the first job: hermes offline? it tells you the fix and stops\n· 1 brief per job: the goal, the folder it may touch, what done looks like\n· 3 rounds max: a wrong answer goes back to hermes, then it stops and says why\n· 1 summary a day: needs me, done, blocked\n· 4 things wait for your OK: deletes, payments, posts, merges\n\nthe prompt is in the first reply. paste it into your grok bot and the chief checks hermes before it sends anything",
+      "created_time": "2026-11-28T04:42:00.000Z",
+      "canonical_url": "https://twitter.com/0xMorlex/status/2126364069066158523",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/0xWhitemon/status/2126342164468609337",
+      "author": "0xWhitemon",
+      "headline": "Anthropic's MCP paper shows how agents can shrink tool context __from 150,000 tokens to 2,000__ — write code that calls tools instead of invoking them one by one.",
+      "tweet_id": "4261eba9-b6bc-8100-988d-e4add090e882",
+      "source_text": "This Anthropic MCP paper is f*cking insane\n\nAnthropic's engineers took an agent's tool context from 150,000 tokens down to 2,000. Same tools, same task. And the model wasn't the upgrade.\n\nThe upgrade: the agent stops calling tools one by one and writes code that calls them.\n\ntools → files → code → filter → answer\n\nThe 6 parts of code mode:\n\nPart 1 → tools as files\n\nEvery MCP tool becomes a file under ./servers.\nThe agent lists the folder and opens only the 2 it needs.\n\nPart 2 → load on demand\n\n150,000 tokens of definitions down to 2,000.\n98.7% less time and cost.\n\nPart 3 → filter in code\n\nA 10,000-row sheet gets filtered inside the sandbox.\nThe model only sees 5 rows.\n\nPart 4 → loops in code\n\nWaiting for \"deployment complete\" runs as a while loop.\nNo trip through the model on every check.\n\nPart 5 → private by default\n\nEmails and phone numbers become [EMAIL_1] and [PHONE_1] before the model reads them.\nThe real values still reach the CRM.\n\nPart 6 → skills\n\nCode that works gets saved to ./skills with a SKILL.md.\nThe agent builds its own toolbox.\n\nAn agent that loads every tool burns its context before you type. An agent that writes code opens 2 files.\n\nI packed all 6 parts into one prompt. Paste it into Claude Code and it sets code mode up for you.\n\n6 parts. 1 prompt. 98.7% fewer tokens.\n\nThen read the full harness, loop and graph guide below ↓",
+      "created_time": "2026-11-28T04:32:00.000Z",
+      "canonical_url": "https://twitter.com/0xWhitemon/status/2126342164468609337",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/Sumanth_077/status/2126269287811940610",
+      "author": "Sumanth_077",
+      "headline": "Utopia is an open-source __bitemporal knowledge graph__ for AI agents, storing the full history of when facts were true and when the system learned about them.",
+      "tweet_id": "4261eba9-b6bc-815d-b520-c5f565ba8eb8",
+      "source_text": "Build AI agents on a time-aware knowledge graph!\n\nUtopia is an open-source knowledge system that turns documents, databases, and connected sources into a temporal graph your agents can reason over.\n\nThe useful part is that facts are not treated as static records.\n\nIf a contract changes, a project owner gets replaced, or a policy is updated, the previous version does not disappear.\n\nUtopia stores that history inside a bitemporal knowledge graph.\n\nEach fact can track when it was valid in the real world and when the system learned about it.\n\nSo an agent can retrieve the current state, inspect what used to be true, and see exactly when something changed.\n\nThe graph is also ontology-aware.\n\nInstead of representing everything only as chunks and embeddings, Utopia models entities, relationships, facts, and rules explicitly.\n\nThat gives agents more structure when they need to resolve entities, follow relationships across sources, detect conflicting information, or derive facts from existing ones.\n\nFor example, if two sources disagree about who owns a project, the system does not need to silently overwrite one with the other.\n\nIt can preserve both facts, attach provenance, track their validity over time, and let the agent reason over which one applies.\n\nKey capabilities:\n\n• Bitemporal tracking for changing facts\n• Provenance for tracing facts back to their source\n• Conflict detection across contradictory information\n• Ontology-based reasoning over entities and relationships\n• Hybrid retrieval across text, vectors, and graph traversal\n• MCP and agentic RAG support for exposing the graph directly to agents\n\nI like this approach because it gives agents a knowledge layer that can preserve history instead of constantly collapsing everything into the latest version of a fact.\n\n100% open source.\n\nI've shared the GitHub repo in the comments!",
+      "created_time": "2026-11-28T04:32:00.000Z",
+      "canonical_url": "https://twitter.com/Sumanth_077/status/2126269287811940610",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/0xrevayz/status/2126332285779857487",
+      "author": "0xrevayz",
+      "headline": "A prompt attributed to Dario Amodei claims it __turns Opus 5.5 into a simulated company__ for pressure-testing whether anyone would actually pay for your idea.",
+      "tweet_id": "4261eba9-b6bc-817d-860a-d62ad541a21b",
+      "source_text": "This Dario Amodei (Anthropic CEO) just drop promt that turns Opus 5.5 into an entire company that finds the cheapest way to see if anyone would actually pay for your idea\n\nIt's f*cking unreal...\n\nSend it to Opus 5.5, and thank me later. Then read the article below ↓ https://t.co/nxA6CfXvaP https://t.co/XhlbONSF56",
+      "created_time": "2026-11-28T04:27:00.000Z",
+      "canonical_url": "https://twitter.com/0xrevayz/status/2126332285779857487",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/shushant_l/status/2126193579123224663",
+      "author": "shushant_l",
+      "headline": "Ten Claude video creation styles you can request by name — from __kinetic type with GSAP__ to physics simulations with Matter.js.",
+      "tweet_id": "4261eba9-b6bc-8157-a1e0-d55d7db69279",
+      "source_text": "Here are 10 new Claude video creation styles you can ask for by name 🎬\n\n1️⃣ Kinetic type (GSAP)\n2️⃣ 3D scene (Three.js)\n3️⃣ Generative art (p5.js)\n4️⃣ Data race (D3)\n5️⃣ Math explainer (Manim)\n6️⃣ Physics toy (Matter.js)\n7️⃣ Map flyover (MapLibre)\n8️⃣ Flowchart draw (Mermaid)\n9️⃣ Particle burst (tsParticles)\n🔟 Lottie loop (LottieFiles)\n\nAdd these terms to your Claude prompt. Save this for your next video and share it with a creator friend.",
+      "created_time": "2026-11-28T04:27:00.000Z",
+      "canonical_url": "https://twitter.com/shushant_l/status/2126193579123224663",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/undefinedKi/status/2126331037630243169",
+      "author": "undefinedKi",
+      "headline": "Andrew Ng's __OpenWorker__ hit 19.6k GitHub stars — a framework for wiring AI agents to your own tools with controls over what they're allowed to do.",
+      "tweet_id": "4261eba9-b6bc-81e0-9189-dd6664c0c55e",
+      "source_text": "Andrew Ng just put his setup for building AI agents on GitHub. 19.6k stars already. Here is how it works\n\nHe called it OpenWorker, and it lets you build your own app with an AI agent inside. Connect it to your tools, and it does any job you hand it.\n\nYou decide what the AI is allowed to do. OpenWorker handles the rest and asks you before anything risky.\n\nJust send this post to your agent and it will set everything up for you.",
+      "created_time": "2026-11-28T03:37:00.000Z",
+      "canonical_url": "https://twitter.com/undefinedKi/status/2126331037630243169",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/GoogleDevsIN/status/2126253686246736254",
+      "author": "GoogleDevsIN",
+      "headline": "Google DeepMind engineers are running a __Startup School for Gemma and open-weights AI__ workflows.",
+      "tweet_id": "4251eba9-b6bc-8170-83f1-da99946db902",
+      "source_text": "Master Gemma 4 & open-weights AI workflows with  @GoogleDeepMind engineers. Join Startup School: Gemma & Open Models  ➡️ https://t.co/Rw4vmneCjJ https://t.co/H4ps3MdQ45",
+      "created_time": "2026-11-27T22:32:00.000Z",
+      "canonical_url": "https://twitter.com/GoogleDevsIN/status/2126253686246736254",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/techNmak/status/2126340380950229228",
+      "author": "techNmak",
+      "headline": "NVIDIA's __Auto Ontology__ builds a semantic knowledge graph from database metadata so AI agents stop generating valid SQL with wrong answers — 15K GitHub stars already.",
+      "tweet_id": "4251eba9-b6bc-81e3-9b19-e277dcdf9b80",
+      "source_text": "A banger from NVIDIA! 🔥\n\nThey've open-sourced a system that gives AI agents something traditional database schemas don't => an understanding of what the company's data actually means.\n\nIt's called Auto Ontology, and the GitHub repo has already crossed 15,000 stars.\n\nThink about asking an AI agent, \"What was our revenue last quarter?\"\n\nYour database might contain hundreds of tables, multiple revenue definitions, complicated joins, and columns whose names reveal almost nothing about their meaning.\n\nAn LLM can generate perfectly valid SQL and still calculate the wrong number.\n\nNVIDIA's approach is pretty interesting.\n\nAuto Ontology automatically builds a semantic knowledge graph from enterprise database metadata, connecting:\n→ Business concepts to actual tables and columns\n→ Relationships and valid join paths\n→ Metrics to reusable SQL calculations\n→ Definitions, synonyms, and data lineage\n→ Human-reviewed definitions that agents can reuse\n\nWhen an agent receives a question, it retrieves the relevant business context before generating SQL.\n\nIt can also return the query and execution steps alongside the answer, allowing developers to inspect where the result came from.\n\nThe ontology is exposed through MCP, CLI, and API, so different AI agents can work with the same shared definitions.\n\nCompletely open source under Apache-2.0.\n\nHere's the GitHub Repo: https://t.co/1tGi62IMT7",
+      "created_time": "2026-11-27T22:22:00.000Z",
+      "canonical_url": "https://twitter.com/techNmak/status/2126340380950229228",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/TomSolidPM/status/2126428035993768429",
+      "author": "TomSolidPM",
+      "headline": "Claude Artifacts now supports folders — you can even prompt Claude to __organize your entire Artifacts library__ automatically.",
+      "tweet_id": "4261eba9-b6bc-81b5-810c-e20dc9a1be89",
+      "source_text": "If you're using Artifacts in Claude, you might have noticed that you create a lot of different artifacts in no time across several sessions. All getting listed in the Artifacts library.\n\nReminds me a lot of Google Drive.\n\nDid you know you can create folders and organize them?\n\nDid you prompt your Claude to organize all the artifacts you've created so far?",
+      "created_time": "2026-11-28T04:47:00.000Z",
+      "canonical_url": "https://twitter.com/TomSolidPM/status/2126428035993768429",
+      "learning_score": 2
+    },
+    {
+      "url": "https://x.com/tarush_agarwal_/status/2126322251163144213",
+      "author": "tarush_agarwal_",
+      "headline": "OpenAI, Anthropic, ElevenLabs, and Sierra are all __building armies of Forward Deployed Engineers__ to bridge the gap between AI capability and enterprise needs.",
+      "tweet_id": "4261eba9-b6bc-8159-8de9-f1f5817a4e08",
+      "source_text": "FDEs are becoming the backbone of AI companies. OpenAI, Anthropic, ElevenLabs, Sierra are all building armies of Forward Deployed Engineers, and even that might not be enough.\n\nTake voice agents for UnitedHealthcare vs. Kaiser Permanent, for ex. Both operate in insurance, yet their workflows, internal tools, and business processes are wildly different. \n\nThis is where FDEs become invaluable. They bridge the gap between what AI is capable of and what an enterprise actually needs to automate.\n\nAt Cekura, we look for people who are exceptionally resourceful, technically strong, and equally good at working with customers.\n\nFinding someone who can sit with a customer, understand their business inside out, and then engineer a solution is incredibly rare. \n\nAnd the demand for such people is only going to grow.",
+      "created_time": "2026-11-28T04:47:00.000Z",
+      "canonical_url": "https://twitter.com/tarush_agarwal_/status/2126322251163144213",
+      "learning_score": 2
+    },
+    {
+      "url": "https://x.com/AlexFinn/status/2126496133300007067",
+      "author": "AlexFinn",
+      "headline": "Alex Finn says __Gemini Neon's /swarm skill__ is the most powerful feature in the Antigravity harness for throwing multiple agents at complex architecture problems.",
+      "tweet_id": "4261eba9-b6bc-8110-a7a3-ca16ff4d1817",
+      "source_text": "Google Gemini Neon is the best AI model on planet Earth right now\n\nIt's smarter, faster, and more token efficient\n\nThe issue is, most people don't know how to use Antigravity, the official Google harness\n\nHere are the most important tips:\n\n🔶 /swarm: this might be the most powerful skill in Antigravity. It allows you to tackle complex challenges with swarms of AI agents\n\nIf you have a complex challenge (like architecture planning for instance) that has many different possible solutions, use /swarm\n\n🔶 /grill-me: lots of harnesses have /grill-me, but I like Antigravity's the best. Anytime you are in the beginning stages of building, run this skill. Antigravity will ask you TONS of questions to iron out your plan\n\n🔶 Antigravity on mobile: Antigravity unfortunately has no mobile app. But you can still use it on mobile! Go to settings > Application> remote control. This will generate a link you can send to your phone so you can code as you go\n\n🔶 Antigravity Deep Research: Google just open sourced their official deep research skill, and it's excellent. It's built for Neon and Antigravity. Ask your agent to download the deep-research skill from Google demo lab\n\n🔶 Knowledge work interface: If you're using Neon more for knowledge work, there is a knowledge work UI in the settings to make the overall interface less technical. Try it out!\n\nFeel free to come back to these and let me know any other tips you have!",
+      "created_time": "2026-11-28T03:42:00.000Z",
+      "canonical_url": "https://twitter.com/AlexFinn/status/2126496133300007067",
+      "learning_score": 2
+    },
+    {
+      "url": "https://x.com/benln/status/2126317446097207718",
+      "author": "benln",
+      "headline": "Grok Bot shipped flights, hotels, and car bookings in chat, plus __Google Ads and Analytics connectors__ and 11% more usage out of every plan.",
+      "tweet_id": "4261eba9-b6bc-81d2-a279-d96cd1fd0422",
+      "source_text": "Grok Bot team shipped in the last few days:\n\n• Flights, hotels, and rental cars bookings in chat\n• 11% more usage out of each plan\n• Up to 50% more usage for routines\n• Google Ads and Google Analytics connectors\n• Smarter Slack Bots\n• QuickBooks connector",
+      "created_time": "2026-11-28T02:32:00.000Z",
+      "canonical_url": "https://twitter.com/benln/status/2126317446097207718",
+      "learning_score": 2
+    },
+    {
+      "url": "https://x.com/iamahmedjony/status/2126419665731940706",
+      "author": "iamahmedjony",
+      "headline": "A builder vibe-coded a long-video-to-viral-clips app and hit __$11.2K MRR__ — proof AI arms builders more than it replaces them.",
+      "tweet_id": "4251eba9-b6bc-8182-a931-d7391c320160",
+      "source_text": "Vibe-coded an app that turns long videos into viral clips. $11.2K MRR. AI didn't replace builders — it armed them. @makefunai makefun-pampas-bead-pencil https://t.co/ayFjrjSo5G",
+      "created_time": "2026-11-27T22:47:00.000Z",
+      "canonical_url": "https://twitter.com/iamahmedjony/status/2126419665731940706",
+      "learning_score": 2
+    },
+    {
+      "url": "https://x.com/PRAKHARPANDEY31/status/2126323157195735446",
+      "author": "PRAKHARPANDEY31",
+      "headline": "__Fourteen remote-first AI startups__ — including ElevenLabs, Baseten, and Hyperbolic — are actively hiring right now.",
+      "tweet_id": "4251eba9-b6bc-8118-953d-dde9919cba8b",
+      "source_text": "Remote-first AI startups that are hiring right now.\nBookmark this :)\nParasail → https://t.co/kfqaAOhidl\nGo AI → https://t.co/R4wZ31fERd\nVerda → https://t.co/yjyAGIKF4N\nGenesis AI → https://t.co/xaZtk8DMez\nHyperbolic → https://t.co/fwobpdlmbv\nBaseten → https://t.co/xfU1J7Rjbt\nPaleBlueDot AI → https://t.co/VbDTbYZs5h\nmicro1 → https://t.co/ne0gwv3Ojg\nVenice AI → https://t.co/bnSghwtoe2\nVolta → https://t.co/y0YQ2xUuab\nPositron AI → https://t.co/UmVqyqKErt\nCNTXT AI → https://t.co/ocgb1gyB4y\n\nLooking for more jobs and internships in India? Try  https://t.co/MEeCnCHdiZ (10k+ openings for free)\n\nEma → https://t.co/G9WjTZImLe\nTensorWave → https://t.co/LKtonpiyDA\nSequen → https://t.co/E2tA0myojO\nElevenLabs → https://t.co/D4UTOau7El\nLiveKit → https://t.co/oinojbf3iV\nProfound → https://t.co/Sb3yJTb8sO\nfal → https://t.co/RaNijXXvcP\nNectar → https://t.co/vUCZPwf9Nf\nHarvey → https://t.co/7he0PyzmsA\nHappyRobot → https://t.co/rksIPaWiAg\nDecagon → https://t.co/e5ftPbdX4k\nExa → https://t.co/jwI8Fxlg2h\nPrime Intellect → https://t.co/M1pITox8sc",
+      "created_time": "2026-11-27T22:37:00.000Z",
+      "canonical_url": "https://twitter.com/PRAKHARPANDEY31/status/2126323157195735446",
+      "learning_score": 2
+    },
+    {
+      "url": "https://x.com/theantijobboard/status/2126277968200974658",
+      "author": "theantijobboard",
+      "headline": "Perplexity AI is hiring for __87 roles__ with a $251k median posted salary — here's who to email and when to apply.",
+      "tweet_id": "4251eba9-b6bc-8100-85b8-fe06852d2ecf",
+      "source_text": "🚨BREAKING: @perplexity_ai is hiring for 87 roles with a $251k median posted pay. here's who to email, when to apply and what to send https://t.co/WeDcnZCOed",
+      "created_time": "2026-11-27T22:27:00.000Z",
+      "canonical_url": "https://twitter.com/theantijobboard/status/2126277968200974658",
+      "learning_score": 2
+    }
+  ],
+  "community_headlines": [
+    {
+      "url": "https://github.com/anthropics/claude-code/issues/105928",
+      "author": "6581",
+      "item_id": "hn:50678433",
+      "headline": "GitHub issue #105928 details how __Claude Code's polling loop burns millions of tokens__ on idle \"Waiting\" notifications.",
+      "subreddit": null,
+      "source_text": "Claude Code wastes millions of tokens for \"Waiting\" notifications",
+      "source_type": "hacker_news",
+      "created_time": "2026-11-28T15:08:06+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://github.com/anthropics/claude-code/issues/105928",
+      "learning_score": 3
+    },
+    {
+      "url": "https://vpetersson.com/podcast/s03e07/",
+      "author": "mooreds",
+      "item_id": "hn:50678713",
+      "headline": "James Governor makes the case that __AI-assisted code review__ is redefining what developer autonomy looks like in practice.",
+      "subreddit": null,
+      "source_text": "AI Code Review and the Age of Autonomy with James Governor",
+      "source_type": "hacker_news",
+      "created_time": "2026-11-28T15:36:35+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://vpetersson.com/podcast/s03e07",
+      "learning_score": 2
+    },
+    {
+      "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
+      "author": "ac-ciano",
+      "item_id": "hn:50678708",
+      "headline": "Simon Willison releases __Datasette-Charts 0.4a0__, bringing first-class chart support to the open-source data exploration tool.",
+      "subreddit": null,
+      "source_text": "Datasette-Charts 0.4a0",
+      "source_type": "hacker_news",
+      "created_time": "2026-11-28T15:36:02+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://simonwillison.net/2026/Nov/27/datasette-charts",
+      "learning_score": 2
+    },
+    {
+      "url": "https://mquan.github.io/netflix_challenge/",
+      "author": "quan",
+      "item_id": "hn:50678533",
+      "headline": "Claude and Codex were used to __beat the original Netflix Prize__ — the benchmark that launched modern recommender systems.",
+      "subreddit": null,
+      "source_text": "Show HN: Using Claude and Codex to beat the original Netflix Prize challenge",
+      "source_type": "hacker_news",
+      "created_time": "2026-11-28T15:18:30+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://mquan.github.io/netflix_challenge",
+      "learning_score": 2
+    },
+    {
+      "url": "https://ishadeed.com/article/web-personality/",
+      "author": "nothing_is_real",
+      "item_id": "hn:50678491",
+      "headline": "Ahmad Shadeed argues __the web is losing its personality__ as AI and template-driven design smooth everything into sameness.",
+      "subreddit": null,
+      "source_text": "The web is losing its personality",
+      "source_type": "hacker_news",
+      "created_time": "2026-11-28T15:14:29+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://ishadeed.com/article/web-personality",
+      "learning_score": 2
+    },
+    {
+      "url": "https://christophm.github.io/interpretable-ml-book/",
+      "author": "tomrod",
+      "item_id": "hn:50678440",
+      "headline": "Christoph Molnar's __Interpretable Machine Learning__ book is fully open-access and covers the full spectrum of explainability methods.",
+      "subreddit": null,
+      "source_text": "Interpretable Machine Learning",
+      "source_type": "hacker_news",
+      "created_time": "2026-11-28T15:08:46+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://christophm.github.io/interpretable-ml-book",
+      "learning_score": 2
+    }
+  ],
+  "dev_headlines": [],
+  "human_items": [],
+  "build_meta": {
+    "generated_at": "2026-11-28T16:02:21.804363+00:00",
+    "source_window_hours": 24,
+    "use_sent": false,
+    "source": "canonical",
+    "cluster_log": [
+      {
+        "ids": [
+          11065
+        ],
+        "reason": "Standalone story about Sakana AI announcing its own foundation model; no matching candidate or prior item.",
+        "badge_count": 1,
+        "is_update": false
+      }
+    ]
+  },
+  "content_hash": "6dc09d6f1f04e58fe45f533e4db7e4359942bcdf402f533554c51239be8201e7"
+}
