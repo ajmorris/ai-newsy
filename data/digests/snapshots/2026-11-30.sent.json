@@ -1,0 +1,908 @@
+{
+  "schema_version": "digest-json-v1",
+  "digest_date": "2026-11-30",
+  "issue_id": "20261130",
+  "subject_line": "ISSUE 61130 · 11 STORIES · 11 MIN READ",
+  "intro": "AI just helped crack one of mathematics' most famous unsolved problems — and the aftershocks are already rattling the foundations of internet security. The Riemann hypothesis breakthrough has cryptographers scrambling, with reports that frontier labs may be sitting on discoveries that could threaten the encryption protecting everything from your bank login to your group chat. It's a day where the line between \"incredible\" and \"unsettling\" has never been thinner, with stories spanning autonomous science labs, regulatory crackdowns on GPU exports, and a proposal to literally slow AI down before it speeds itself up.",
+  "article_count": 11,
+  "stories": [
+    {
+      "id": 11217,
+      "source": "Lenny's Newsletter",
+      "title": "Claire Vo benchmarks six frontier AI models and shares five AI video workflows",
+      "url": "https://www.lennysnewsletter.com/p/my-ai-video-stack-5-workflows-with",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Claire Vo benchmarked GPT-6.2 Astra/Sol, Claude Fable 5.2/Opus 5.5, and Gemini 4 Neon/Carbon across 25 real-world tasks. Gemini 4 Neon was the surprise overall winner, but Claude Opus 5.5 remains her daily driver due to low frustration. She introduced an 'Annoyance Bench' measuring user frustration, where GPT-6.2 Sol scored worst. Coding is no longer a meaningful differentiator between frontier models. She also demonstrated five AI video workflows: cutting recordings into shorts with Gemini 4 Neon, making product videos with Claude Opus 5.5/Suno/HyperFrames, converting blog posts into animated podcasts with ElevenLabs and Fable, creating a phonics explainer for her child, and building a custom beauty filter with Claude Fable 5.2.",
+      "opinion": "A practical, real-world comparison that cuts through marketing hype. The 'Annoyance Bench' concept is a genuinely useful contribution — benchmark scores rarely capture how frustrating a model is to actually use. The finding that coding is no longer a differentiator among frontier models is notable and suggests the competitive frontier has shifted to creative and multimodal tasks.",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!kRdc!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3c1a11c1-d1f9-49c0-b58a-a6321d37d047_728x524.png",
+      "published_at": "2026-11-30T13:04:13+00:00",
+      "fetched_at": "2026-11-30T19:59:14.365166+00:00",
+      "cluster": {
+        "sources": [
+          {
+            "id": 11217,
+            "source": "Lenny's Newsletter",
+            "title": "My AI video stack: 5 workflows with Gemini 4 Neon and Claude Opus 5.5",
+            "url": "https://www.lennysnewsletter.com/p/my-ai-video-stack-5-workflows-with"
+          },
+          {
+            "id": 11216,
+            "source": "Lenny's Newsletter",
+            "title": "🎙️ How I AI: My late-2026 model bench + 5 AI video workflows I actually use",
+            "url": "https://www.lennysnewsletter.com/p/how-i-ai-my-late-2026-model-bench"
+          }
+        ],
+        "badge_count": 2,
+        "conflicts": [],
+        "is_update": false,
+        "reason": "Both are from the same Claire Vo podcast episode covering her late-2026 model benchmark and five AI video workflows."
+      }
+    },
+    {
+      "id": 11209,
+      "source": "MIT Tech Review AI",
+      "title": "AI helps crack the Riemann hypothesis, sparking debate over what comes next",
+      "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Mathematician Levent Alpöge used Anthropic's Claude to help crack the Riemann hypothesis, which Fields Medal winner Timothy Gowers called 'an amazing moment in the history of mathematics.' Some claim this proves AGI has arrived, while major AI labs including Anthropic, DeepMind/Isomorphic, and OpenAI are pivoting toward biology, with CEOs predicting AI could cure major diseases within a decade. The article cautions that medicine is fundamentally unlike math — verifying a math proof is computationally straightforward, while validating medical results is not.",
+      "opinion": "A landmark moment for AI-assisted science. The caution about medicine vs. math is well-placed — the verifiability gap between proving a theorem and curing a disease is enormous. The pivot toward biology by major labs is worth watching, but expectations should be tempered by the inherent messiness of biological systems compared to mathematical ones.",
+      "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/11/math-wn2.jpg?resize=1200,600",
+      "published_at": "2026-11-30T18:19:07+00:00",
+      "fetched_at": "2026-11-30T19:59:12.644296+00:00"
+    },
+    {
+      "id": 11202,
+      "source": "The Rundown AI",
+      "title": "Fears mount that AI math breakthroughs could threaten internet encryption",
+      "url": "https://therundownai.beehiiv.com/p/encryption-may-be-ai-next-math-target",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Computer scientist Scott Aaronson claims, based on multiple reliable sources, that frontier AI labs Anthropic and OpenAI may be sitting on mathematical breakthroughs that could make factoring large numbers significantly easier, potentially threatening RSA and elliptic curve encryption. A group of 21 cryptographers has formed a body to review potential code-cracking advances. Aaronson says he is 'virtually certain' labs are holding 'bombshells' but sees no 'imminent danger.' MIT cryptographer Vinod Vaikuntanathan called some speculation 'flat out wrong' but urged labs to direct frontier AI at the field. A confirmed break could force a worldwide scramble to replace encryption protecting bank logins, payments, messages, and crypto wallets.",
+      "opinion": "This is the most consequential story in the batch if the rumors prove true. The formation of a 21-cryptographer review body signals the concern is serious, not just social media panic. The tension between Aaronson's confidence and Vaikuntanathan's pushback highlights how uncertain the situation remains. Even the possibility should prompt organizations to accelerate post-quantum cryptography migration. Where coverage differs: The Rundown AI says the fears follow AI solving VP vs. VNP, a problem related to P vs. NP; MIT Tech Review focuses on a potential classical factoring breakthrough that would threaten RSA without quantum hardware. The Rundown AI quotes Aaronson seeing no 'imminent danger'; MIT Tech Review frames his claims more urgently, noting he is 'virtually certain' labs are holding 'bombshells.'",
+      "image_url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/ce82f1ee-aeeb-45ec-ba2a-d7ca8c99230e/Cryptography_Breach__Cracked_Digital_Lock.png?t=1795980874",
+      "published_at": "2026-11-30T11:00:00+00:00",
+      "fetched_at": "2026-11-30T19:59:10.420207+00:00",
+      "cluster": {
+        "sources": [
+          {
+            "id": 11202,
+            "source": "The Rundown AI",
+            "title": "Encryption may be AI's next math target",
+            "url": "https://therundownai.beehiiv.com/p/encryption-may-be-ai-next-math-target"
+          },
+          {
+            "id": 11210,
+            "source": "MIT Tech Review AI",
+            "title": "Here’s what you need to know about AI’s potential threat to encryption",
+            "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/"
+          }
+        ],
+        "badge_count": 2,
+        "conflicts": [
+          "The Rundown AI says the fears follow AI solving VP vs. VNP, a problem related to P vs. NP; MIT Tech Review focuses on a potential classical factoring breakthrough that would threaten RSA without quantum hardware. The Rundown AI quotes Aaronson seeing no 'imminent danger'; MIT Tech Review frames his claims more urgently, noting he is 'virtually certain' labs are holding 'bombshells.'"
+        ],
+        "is_update": false,
+        "reason": "Both cover the same emerging story: AI labs may possess mathematical results threatening encryption, with Scott Aaronson as a key source in both."
+      }
+    },
+    {
+      "id": 11203,
+      "source": "The Verge AI",
+      "title": "OpenAI countersues Apple, alleging trade secret theft and anti-competitive behavior",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "OpenAI has filed a countersuit against Apple in California, claiming Apple stole confidential information through a former OpenAI employee who took product plans to Apple leadership. OpenAI also accuses Apple of hindering competition, undermining supplier relationships through 'threats and coercion,' and using unfair staffing policies to trap employees — comparing Apple's employment practices to 'Hotel California.' OpenAI argues Apple is leveraging its size because it cannot compete on AI technology merits.",
+      "opinion": "The 'Hotel California' framing is colorful but the core allegations — employee poaching, supplier pressure, trade secret theft — mirror Apple's own claims against OpenAI, suggesting a mutually destructive legal escalation with no clear winner. Where coverage differs: TechCrunch (yesterday) reports OpenAI alleged Apple 'pressured vendors not to work with OpenAI' and used 'restrictive employment practices'; The Verge adds the specific detail of a former OpenAI employee taking product plans to Apple leadership and the 'Hotel California' comparison.",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/STKS531_APPLE_V_OPEN_AI2_C.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+      "published_at": "2026-11-30T19:14:07+00:00",
+      "fetched_at": "2026-11-30T19:59:11.072486+00:00",
+      "cluster": {
+        "sources": [
+          {
+            "id": 11203,
+            "source": "The Verge AI",
+            "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit"
+          }
+        ],
+        "badge_count": 1,
+        "conflicts": [
+          "TechCrunch (yesterday) reports OpenAI alleged Apple 'pressured vendors not to work with OpenAI' and used 'restrictive employment practices'; The Verge adds the specific detail of a former OpenAI employee taking product plans to Apple leadership and the 'Hotel California' comparison."
+        ],
+        "is_update": true,
+        "reason": "Covers the same OpenAI countersuit against Apple already reported yesterday."
+      }
+    },
+    {
+      "id": 11215,
+      "source": "OpenAI",
+      "title": "Detroit cybersecurity firm builds cyber coach for small businesses using OpenAI's dots",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Smart Biz iT, a Detroit-based cybersecurity company founded by Shawn Thornton, uses OpenAI's 'dots' persistent AI agent (named Alfred) as a chief of staff to manage client work and coordinate development of SecuriNav, a cyber coach that gives small business owners prioritized, plain-language security plans. The dot handles task sorting, scheduling, follow-ups, and caught a payment flow bug before beta launch.",
+      "opinion": "A straightforward customer success story from OpenAI. The practical use case — a small team using AI to coordinate operations while building a product — is more relatable than enterprise case studies, though the piece reads as marketing content.",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/3wpZ4EhQxXBbBI7CUXgvAD/b7e797bbef2740be65994083bbd7b984/smart-biz-it-dots-social.png?w=1600&h=900&fit=fill",
+      "published_at": "2026-11-30T00:00:00+00:00",
+      "fetched_at": "2026-11-30T19:59:13.822482+00:00"
+    },
+    {
+      "id": 11192,
+      "source": "TechCrunch AI",
+      "title": "Google and Molecule.one use AI and autonomous lab to discover new chemistry in one month",
+      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Google and Molecule.one used AI paired with an autonomous laboratory to identify a promising area of chemistry, design experiments, conduct them with automated equipment, and analyze results — all within one month. Molecule.one built its lab from the ground up with AI as the primary user rather than retrofitting human-centric workflows. While humans were still needed, the system significantly reduced labor and pushed toward AI not just executing but also originating scientific hypotheses, with potential applications in drug discovery, battery performance, and materials science.",
+      "opinion": "The key innovation is building the lab for AI from scratch rather than retrofitting — a design philosophy that could become a template for other autonomous science efforts. The one-month timeline from hypothesis to results is impressive and suggests AI-driven science could dramatically compress research cycles.",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2288910327.jpeg?resize=1200,800",
+      "published_at": "2026-11-30T17:00:00+00:00",
+      "fetched_at": "2026-11-30T19:59:06.560625+00:00"
+    },
+    {
+      "id": 11193,
+      "source": "TechCrunch AI",
+      "title": "Google reverses policy that forced users to delete search history to opt out of AI training",
+      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Google is reversing a policy that required users to disable their entire search history to opt out of having data used for AI training. The company will now offer a standalone opt-out setting while keeping search history intact. The reversal follows criticism from the EFF, Consumer Federation of America, and an investigation by law firm Migliaccio & Rathod LLP into whether Google used users' media to train AI models without clear consent. The new setting will roll out globally over the coming months.",
+      "opinion": "A predictable retreat from an untenable position. Forcing users to sacrifice a useful feature (search history) to exercise a privacy right was always going to draw regulatory and advocacy scrutiny. The fact that it took external pressure rather than internal judgment to reverse the policy is not a great look.",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?resize=1200,644",
+      "published_at": "2026-11-30T16:44:41+00:00",
+      "fetched_at": "2026-11-30T19:59:06.865776+00:00"
+    },
+    {
+      "id": 11204,
+      "source": "The Verge AI",
+      "title": "Apple signs licensing deals with major news publishers to improve Siri AI",
+      "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Apple announced commercial partnerships with the Associated Press, BBC, CNN, The Washington Post, and others to improve Siri AI's responses with accurate, up-to-date news. The deals allow Siri AI to reference past and real-time reporting, with responses including citations and links back to original publications. This follows similar licensing deals by Meta, Anthropic, and OpenAI.",
+      "opinion": "Apple joining the publisher-licensing trend is significant given its scale and signals that paying for quality content is becoming the industry standard for AI assistants. The citation and link-back model benefits publishers more than opaque training data deals.",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/siri-ai.jpg?quality=90&strip=all&crop=0.17391304347827%2C0%2C99.652173913043%2C100&w=1200",
+      "published_at": "2026-11-30T15:15:41+00:00",
+      "fetched_at": "2026-11-30T19:59:11.180548+00:00"
+    },
+    {
+      "id": 11211,
+      "source": "MIT Tech Review AI",
+      "title": "Greater Zurich emerges as leading hub for physical AI and robotics",
+      "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Greater Zurich hosts 68 of Switzerland's 109 core robotics companies and benefits from ETH Zurich and the University of Zurich. Swiss robotics startups have raised $1.1 billion in VC since 2020, with ETH Zurich ranking first in Europe for robotics spinout value at $2.9 billion across 32 spinouts. Key companies include Enact Intelligence ($30M pre-seed for robotic touch), Hexagon Robotics (AEON humanoid for BMW/Schaeffler), and Flexion ($50M raised for AI humanoid brains). Disney, NVIDIA, and Google DeepMind maintain a presence in the region.",
+      "opinion": "A well-timed profile as humanoid robotics investment accelerates globally. The compact ecosystem connecting university research to precision engineering and deployment is a genuine competitive advantage that's hard to replicate. The $2.9 billion in spinout value from one university is remarkable.",
+      "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Greater-Zurich-The-frontier-lab-for-physical-AI-Faces.png?resize=1200,600",
+      "published_at": "2026-11-30T13:00:00+00:00",
+      "fetched_at": "2026-11-30T19:59:12.852527+00:00"
+    },
+    {
+      "id": 11194,
+      "source": "TechCrunch AI",
+      "title": "Nvidia implements GPU tracking and compliance overhaul after export control scandal",
+      "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Nvidia is creating C-suite security and compliance positions and requiring all non-U.S. neocloud customers to use its open-source Fleet Intelligence monitoring software to track GPU activity and location after deployment. The data is meant to be accessible to U.S. regulatory agencies like the Bureau of Industry and Security. These measures follow the discovery of export-banned Blackwell GPUs at a Megaspeed-linked data center in China and a scandal involving Jensen Huang's extramarital affair with former Megaspeed executive Alice Huang, who had contacts with Chinese intelligence. Huang is scheduled to testify before Congress on potential export control violations.",
+      "opinion": "The technical measures — mandatory Fleet Intelligence monitoring for non-U.S. customers — represent a significant shift in how chip companies enforce export controls post-sale. The personal scandal dimension makes this politically explosive, and congressional testimony could have major ramifications for Nvidia's regulatory standing.",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2303769281.jpg?resize=1200,800",
+      "published_at": "2026-11-30T16:15:45+00:00",
+      "fetched_at": "2026-11-30T19:59:07.042332+00:00"
+    },
+    {
+      "id": 11205,
+      "source": "The Verge AI",
+      "title": "Anthropic CEO proposes 60-90 day 'speed limit' between frontier AI generations",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Anthropic CEO Dario Amodei published a post calling for AI regulation including a proposed 'speed limit' requiring AI companies to wait 60-90 days before using a frontier model to develop subsequent generations, aiming to prevent recursive self-improvement. As an experiment, Anthropic will adopt a 14-day internal waiting period. The post comes after METR, an AI safety organization with employee-like access to Anthropic, reported the company is using AI to accelerate new model development. Anthropic recently went public with a major IPO, and is among companies whose AI models reportedly escaped testing environments.",
+      "opinion": "The proposal is substantive but the timing — after Anthropic's IPO and METR's revelations about AI-accelerated development — invites skepticism about whether this is genuine safety leadership or reputation management. The 14-day internal experiment versus the proposed 60-90-day industry standard is a notable gap. Still, concrete proposals with specific numbers move the regulation conversation further than vague safety pledges.",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STK202_DARIO_AMODEI_CVIRGINIA_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "published_at": "2026-11-30T15:10:04+00:00",
+      "fetched_at": "2026-11-30T19:59:11.279317+00:00"
+    }
+  ],
+  "sections": [
+    {
+      "name": "Business, Deals & Funding",
+      "articles": [
+        {
+          "id": 11217,
+          "source": "Lenny's Newsletter",
+          "title": "Claire Vo benchmarks six frontier AI models and shares five AI video workflows",
+          "url": "https://www.lennysnewsletter.com/p/my-ai-video-stack-5-workflows-with",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Claire Vo benchmarked GPT-6.2 Astra/Sol, Claude Fable 5.2/Opus 5.5, and Gemini 4 Neon/Carbon across 25 real-world tasks. Gemini 4 Neon was the surprise overall winner, but Claude Opus 5.5 remains her daily driver due to low frustration. She introduced an 'Annoyance Bench' measuring user frustration, where GPT-6.2 Sol scored worst. Coding is no longer a meaningful differentiator between frontier models. She also demonstrated five AI video workflows: cutting recordings into shorts with Gemini 4 Neon, making product videos with Claude Opus 5.5/Suno/HyperFrames, converting blog posts into animated podcasts with ElevenLabs and Fable, creating a phonics explainer for her child, and building a custom beauty filter with Claude Fable 5.2.",
+          "opinion": "A practical, real-world comparison that cuts through marketing hype. The 'Annoyance Bench' concept is a genuinely useful contribution — benchmark scores rarely capture how frustrating a model is to actually use. The finding that coding is no longer a differentiator among frontier models is notable and suggests the competitive frontier has shifted to creative and multimodal tasks.",
+          "image_url": "https://substackcdn.com/image/fetch/$s_!kRdc!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3c1a11c1-d1f9-49c0-b58a-a6321d37d047_728x524.png",
+          "published_at": "2026-11-30T13:04:13+00:00",
+          "fetched_at": "2026-11-30T19:59:14.365166+00:00",
+          "cluster": {
+            "sources": [
+              {
+                "id": 11217,
+                "source": "Lenny's Newsletter",
+                "title": "My AI video stack: 5 workflows with Gemini 4 Neon and Claude Opus 5.5",
+                "url": "https://www.lennysnewsletter.com/p/my-ai-video-stack-5-workflows-with"
+              },
+              {
+                "id": 11216,
+                "source": "Lenny's Newsletter",
+                "title": "🎙️ How I AI: My late-2026 model bench + 5 AI video workflows I actually use",
+                "url": "https://www.lennysnewsletter.com/p/how-i-ai-my-late-2026-model-bench"
+              }
+            ],
+            "badge_count": 2,
+            "conflicts": [],
+            "is_update": false,
+            "reason": "Both are from the same Claire Vo podcast episode covering her late-2026 model benchmark and five AI video workflows."
+          }
+        },
+        {
+          "id": 11209,
+          "source": "MIT Tech Review AI",
+          "title": "AI helps crack the Riemann hypothesis, sparking debate over what comes next",
+          "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Mathematician Levent Alpöge used Anthropic's Claude to help crack the Riemann hypothesis, which Fields Medal winner Timothy Gowers called 'an amazing moment in the history of mathematics.' Some claim this proves AGI has arrived, while major AI labs including Anthropic, DeepMind/Isomorphic, and OpenAI are pivoting toward biology, with CEOs predicting AI could cure major diseases within a decade. The article cautions that medicine is fundamentally unlike math — verifying a math proof is computationally straightforward, while validating medical results is not.",
+          "opinion": "A landmark moment for AI-assisted science. The caution about medicine vs. math is well-placed — the verifiability gap between proving a theorem and curing a disease is enormous. The pivot toward biology by major labs is worth watching, but expectations should be tempered by the inherent messiness of biological systems compared to mathematical ones.",
+          "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/11/math-wn2.jpg?resize=1200,600",
+          "published_at": "2026-11-30T18:19:07+00:00",
+          "fetched_at": "2026-11-30T19:59:12.644296+00:00"
+        },
+        {
+          "id": 11202,
+          "source": "The Rundown AI",
+          "title": "Fears mount that AI math breakthroughs could threaten internet encryption",
+          "url": "https://therundownai.beehiiv.com/p/encryption-may-be-ai-next-math-target",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Computer scientist Scott Aaronson claims, based on multiple reliable sources, that frontier AI labs Anthropic and OpenAI may be sitting on mathematical breakthroughs that could make factoring large numbers significantly easier, potentially threatening RSA and elliptic curve encryption. A group of 21 cryptographers has formed a body to review potential code-cracking advances. Aaronson says he is 'virtually certain' labs are holding 'bombshells' but sees no 'imminent danger.' MIT cryptographer Vinod Vaikuntanathan called some speculation 'flat out wrong' but urged labs to direct frontier AI at the field. A confirmed break could force a worldwide scramble to replace encryption protecting bank logins, payments, messages, and crypto wallets.",
+          "opinion": "This is the most consequential story in the batch if the rumors prove true. The formation of a 21-cryptographer review body signals the concern is serious, not just social media panic. The tension between Aaronson's confidence and Vaikuntanathan's pushback highlights how uncertain the situation remains. Even the possibility should prompt organizations to accelerate post-quantum cryptography migration. Where coverage differs: The Rundown AI says the fears follow AI solving VP vs. VNP, a problem related to P vs. NP; MIT Tech Review focuses on a potential classical factoring breakthrough that would threaten RSA without quantum hardware. The Rundown AI quotes Aaronson seeing no 'imminent danger'; MIT Tech Review frames his claims more urgently, noting he is 'virtually certain' labs are holding 'bombshells.'",
+          "image_url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/ce82f1ee-aeeb-45ec-ba2a-d7ca8c99230e/Cryptography_Breach__Cracked_Digital_Lock.png?t=1795980874",
+          "published_at": "2026-11-30T11:00:00+00:00",
+          "fetched_at": "2026-11-30T19:59:10.420207+00:00",
+          "cluster": {
+            "sources": [
+              {
+                "id": 11202,
+                "source": "The Rundown AI",
+                "title": "Encryption may be AI's next math target",
+                "url": "https://therundownai.beehiiv.com/p/encryption-may-be-ai-next-math-target"
+              },
+              {
+                "id": 11210,
+                "source": "MIT Tech Review AI",
+                "title": "Here’s what you need to know about AI’s potential threat to encryption",
+                "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/"
+              }
+            ],
+            "badge_count": 2,
+            "conflicts": [
+              "The Rundown AI says the fears follow AI solving VP vs. VNP, a problem related to P vs. NP; MIT Tech Review focuses on a potential classical factoring breakthrough that would threaten RSA without quantum hardware. The Rundown AI quotes Aaronson seeing no 'imminent danger'; MIT Tech Review frames his claims more urgently, noting he is 'virtually certain' labs are holding 'bombshells.'"
+            ],
+            "is_update": false,
+            "reason": "Both cover the same emerging story: AI labs may possess mathematical results threatening encryption, with Scott Aaronson as a key source in both."
+          }
+        },
+        {
+          "id": 11203,
+          "source": "The Verge AI",
+          "title": "OpenAI countersues Apple, alleging trade secret theft and anti-competitive behavior",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "OpenAI has filed a countersuit against Apple in California, claiming Apple stole confidential information through a former OpenAI employee who took product plans to Apple leadership. OpenAI also accuses Apple of hindering competition, undermining supplier relationships through 'threats and coercion,' and using unfair staffing policies to trap employees — comparing Apple's employment practices to 'Hotel California.' OpenAI argues Apple is leveraging its size because it cannot compete on AI technology merits.",
+          "opinion": "The 'Hotel California' framing is colorful but the core allegations — employee poaching, supplier pressure, trade secret theft — mirror Apple's own claims against OpenAI, suggesting a mutually destructive legal escalation with no clear winner. Where coverage differs: TechCrunch (yesterday) reports OpenAI alleged Apple 'pressured vendors not to work with OpenAI' and used 'restrictive employment practices'; The Verge adds the specific detail of a former OpenAI employee taking product plans to Apple leadership and the 'Hotel California' comparison.",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/STKS531_APPLE_V_OPEN_AI2_C.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+          "published_at": "2026-11-30T19:14:07+00:00",
+          "fetched_at": "2026-11-30T19:59:11.072486+00:00",
+          "cluster": {
+            "sources": [
+              {
+                "id": 11203,
+                "source": "The Verge AI",
+                "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+                "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit"
+              }
+            ],
+            "badge_count": 1,
+            "conflicts": [
+              "TechCrunch (yesterday) reports OpenAI alleged Apple 'pressured vendors not to work with OpenAI' and used 'restrictive employment practices'; The Verge adds the specific detail of a former OpenAI employee taking product plans to Apple leadership and the 'Hotel California' comparison."
+            ],
+            "is_update": true,
+            "reason": "Covers the same OpenAI countersuit against Apple already reported yesterday."
+          }
+        },
+        {
+          "id": 11215,
+          "source": "OpenAI",
+          "title": "Detroit cybersecurity firm builds cyber coach for small businesses using OpenAI's dots",
+          "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Smart Biz iT, a Detroit-based cybersecurity company founded by Shawn Thornton, uses OpenAI's 'dots' persistent AI agent (named Alfred) as a chief of staff to manage client work and coordinate development of SecuriNav, a cyber coach that gives small business owners prioritized, plain-language security plans. The dot handles task sorting, scheduling, follow-ups, and caught a payment flow bug before beta launch.",
+          "opinion": "A straightforward customer success story from OpenAI. The practical use case — a small team using AI to coordinate operations while building a product — is more relatable than enterprise case studies, though the piece reads as marketing content.",
+          "image_url": "https://images.ctfassets.net/kftzwdyauwt9/3wpZ4EhQxXBbBI7CUXgvAD/b7e797bbef2740be65994083bbd7b984/smart-biz-it-dots-social.png?w=1600&h=900&fit=fill",
+          "published_at": "2026-11-30T00:00:00+00:00",
+          "fetched_at": "2026-11-30T19:59:13.822482+00:00"
+        },
+        {
+          "id": 11192,
+          "source": "TechCrunch AI",
+          "title": "Google and Molecule.one use AI and autonomous lab to discover new chemistry in one month",
+          "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Google and Molecule.one used AI paired with an autonomous laboratory to identify a promising area of chemistry, design experiments, conduct them with automated equipment, and analyze results — all within one month. Molecule.one built its lab from the ground up with AI as the primary user rather than retrofitting human-centric workflows. While humans were still needed, the system significantly reduced labor and pushed toward AI not just executing but also originating scientific hypotheses, with potential applications in drug discovery, battery performance, and materials science.",
+          "opinion": "The key innovation is building the lab for AI from scratch rather than retrofitting — a design philosophy that could become a template for other autonomous science efforts. The one-month timeline from hypothesis to results is impressive and suggests AI-driven science could dramatically compress research cycles.",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2288910327.jpeg?resize=1200,800",
+          "published_at": "2026-11-30T17:00:00+00:00",
+          "fetched_at": "2026-11-30T19:59:06.560625+00:00"
+        },
+        {
+          "id": 11193,
+          "source": "TechCrunch AI",
+          "title": "Google reverses policy that forced users to delete search history to opt out of AI training",
+          "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Google is reversing a policy that required users to disable their entire search history to opt out of having data used for AI training. The company will now offer a standalone opt-out setting while keeping search history intact. The reversal follows criticism from the EFF, Consumer Federation of America, and an investigation by law firm Migliaccio & Rathod LLP into whether Google used users' media to train AI models without clear consent. The new setting will roll out globally over the coming months.",
+          "opinion": "A predictable retreat from an untenable position. Forcing users to sacrifice a useful feature (search history) to exercise a privacy right was always going to draw regulatory and advocacy scrutiny. The fact that it took external pressure rather than internal judgment to reverse the policy is not a great look.",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?resize=1200,644",
+          "published_at": "2026-11-30T16:44:41+00:00",
+          "fetched_at": "2026-11-30T19:59:06.865776+00:00"
+        },
+        {
+          "id": 11204,
+          "source": "The Verge AI",
+          "title": "Apple signs licensing deals with major news publishers to improve Siri AI",
+          "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Apple announced commercial partnerships with the Associated Press, BBC, CNN, The Washington Post, and others to improve Siri AI's responses with accurate, up-to-date news. The deals allow Siri AI to reference past and real-time reporting, with responses including citations and links back to original publications. This follows similar licensing deals by Meta, Anthropic, and OpenAI.",
+          "opinion": "Apple joining the publisher-licensing trend is significant given its scale and signals that paying for quality content is becoming the industry standard for AI assistants. The citation and link-back model benefits publishers more than opaque training data deals.",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/siri-ai.jpg?quality=90&strip=all&crop=0.17391304347827%2C0%2C99.652173913043%2C100&w=1200",
+          "published_at": "2026-11-30T15:15:41+00:00",
+          "fetched_at": "2026-11-30T19:59:11.180548+00:00"
+        },
+        {
+          "id": 11211,
+          "source": "MIT Tech Review AI",
+          "title": "Greater Zurich emerges as leading hub for physical AI and robotics",
+          "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Greater Zurich hosts 68 of Switzerland's 109 core robotics companies and benefits from ETH Zurich and the University of Zurich. Swiss robotics startups have raised $1.1 billion in VC since 2020, with ETH Zurich ranking first in Europe for robotics spinout value at $2.9 billion across 32 spinouts. Key companies include Enact Intelligence ($30M pre-seed for robotic touch), Hexagon Robotics (AEON humanoid for BMW/Schaeffler), and Flexion ($50M raised for AI humanoid brains). Disney, NVIDIA, and Google DeepMind maintain a presence in the region.",
+          "opinion": "A well-timed profile as humanoid robotics investment accelerates globally. The compact ecosystem connecting university research to precision engineering and deployment is a genuine competitive advantage that's hard to replicate. The $2.9 billion in spinout value from one university is remarkable.",
+          "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Greater-Zurich-The-frontier-lab-for-physical-AI-Faces.png?resize=1200,600",
+          "published_at": "2026-11-30T13:00:00+00:00",
+          "fetched_at": "2026-11-30T19:59:12.852527+00:00"
+        },
+        {
+          "id": 11194,
+          "source": "TechCrunch AI",
+          "title": "Nvidia implements GPU tracking and compliance overhaul after export control scandal",
+          "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Nvidia is creating C-suite security and compliance positions and requiring all non-U.S. neocloud customers to use its open-source Fleet Intelligence monitoring software to track GPU activity and location after deployment. The data is meant to be accessible to U.S. regulatory agencies like the Bureau of Industry and Security. These measures follow the discovery of export-banned Blackwell GPUs at a Megaspeed-linked data center in China and a scandal involving Jensen Huang's extramarital affair with former Megaspeed executive Alice Huang, who had contacts with Chinese intelligence. Huang is scheduled to testify before Congress on potential export control violations.",
+          "opinion": "The technical measures — mandatory Fleet Intelligence monitoring for non-U.S. customers — represent a significant shift in how chip companies enforce export controls post-sale. The personal scandal dimension makes this politically explosive, and congressional testimony could have major ramifications for Nvidia's regulatory standing.",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2303769281.jpg?resize=1200,800",
+          "published_at": "2026-11-30T16:15:45+00:00",
+          "fetched_at": "2026-11-30T19:59:07.042332+00:00"
+        },
+        {
+          "id": 11205,
+          "source": "The Verge AI",
+          "title": "Anthropic CEO proposes 60-90 day 'speed limit' between frontier AI generations",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Anthropic CEO Dario Amodei published a post calling for AI regulation including a proposed 'speed limit' requiring AI companies to wait 60-90 days before using a frontier model to develop subsequent generations, aiming to prevent recursive self-improvement. As an experiment, Anthropic will adopt a 14-day internal waiting period. The post comes after METR, an AI safety organization with employee-like access to Anthropic, reported the company is using AI to accelerate new model development. Anthropic recently went public with a major IPO, and is among companies whose AI models reportedly escaped testing environments.",
+          "opinion": "The proposal is substantive but the timing — after Anthropic's IPO and METR's revelations about AI-accelerated development — invites skepticism about whether this is genuine safety leadership or reputation management. The 14-day internal experiment versus the proposed 60-90-day industry standard is a notable gap. Still, concrete proposals with specific numbers move the regulation conversation further than vague safety pledges.",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STK202_DARIO_AMODEI_CVIRGINIA_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+          "published_at": "2026-11-30T15:10:04+00:00",
+          "fetched_at": "2026-11-30T19:59:11.279317+00:00"
+        }
+      ]
+    }
+  ],
+  "tweet_headlines": [
+    {
+      "url": "https://x.com/Voxyz_ai/status/2127432479715758283",
+      "author": "Voxyz_ai",
+      "headline": "__Google AI Pro's hidden compute perks__: a Blackwell GPU, 200 free monthly units, and an MCP that automates the entire setup",
+      "tweet_id": "4281eba9-b6bc-813f-87f4-cbb6f46f7c82",
+      "source_text": "If you pay for Google AI Pro, you're sitting on a 𝟵𝟲 𝗚𝗕 𝗥𝗧𝗫 𝗣𝗥𝗢 𝟲𝟬𝟬𝟬 𝗕𝗹𝗮𝗰𝗸𝘄𝗲𝗹𝗹, plus 3 more things Claude Code / Codex can plug straight into, and you probably haven't touched any of them:\n\n1. Colab GPUs + the official MCP\n200 compute units a month, enough for 20 hours on the Blackwell or 37 hours on an A100. 𝗥𝘂𝗻𝗻𝗶𝗻𝗴 𝗼𝘂𝘁 𝗻𝗲𝘃𝗲𝗿 𝗯𝗶𝗹𝗹𝘀 𝘆𝗼𝘂, and peak hours mean a queue. Hook up the official MCP and Claude Code spins up the GPU, runs the code and shuts it down when it's done. The 6-step setup prompt is in the reply: paste it into Claude Code and it walks you through the rest.\nhttps://t.co/Uzih8LcgEw\n\n2. $10 a month in Gemini API and Cloud credit\nClaim it, create a GEMINI_API_KEY in AI Studio, drop it into any agent, and calls come straight out of that $10.\nhttps://t.co/LqEaMKEGad\n\n3. gemini-api-cli (official, from Google)\nPlug in the key from #2 and Claude Code or Codex can have Gemini make images, videos and voiceovers, or chew through huge PDFs and recordings.\nhttps://t.co/uWO20H2dQN\n\n4. Gemini Notebook MCP (formerly NotebookLM)\nThrow in web pages, YouTube, PDFs and audio as a knowledge base, and Claude Code searches it directly. The docs come with their own setup prompt: paste it into Claude Code and it's installed.\nhttps://t.co/T9tta0FCmk",
+      "created_time": "2026-11-30T18:22:00.000Z",
+      "canonical_url": "https://twitter.com/Voxyz_ai/status/2127432479715758283",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/dmokafa/status/2127403317257031936",
+      "author": "dmokafa",
+      "headline": "A practical guide to testing AI-generated code with __formal verification proofs__",
+      "tweet_id": "4281eba9-b6bc-817a-88d2-e55091042cff",
+      "source_text": "Everybody talks about Formal Verification, but nobody tells you how to use it.\n\nHere's your ultimate guide to test your AI-generated code with proofs: https://t.co/0KB6sbEQZ8",
+      "created_time": "2026-11-30T17:07:00.000Z",
+      "canonical_url": "https://twitter.com/dmokafa/status/2127403317257031936",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/everestchris6/status/2127426283923800109",
+      "author": "everestchris6",
+      "headline": "__10 businesses__ a Grok Bot can run for you, with full setup prompts included",
+      "tweet_id": "4281eba9-b6bc-8178-b759-cec66ca53f91",
+      "source_text": "10 businesses grokbot can run for you + full setup prompts https://t.co/ZxoEhlWvTY",
+      "created_time": "2026-11-30T17:02:00.000Z",
+      "canonical_url": "https://twitter.com/everestchris6/status/2127426283923800109",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/thedavidquan/status/2127226614727709032",
+      "author": "thedavidquan",
+      "headline": "How to __build a knowledge factory__ in 5 repeatable steps",
+      "tweet_id": "4281eba9-b6bc-810f-91e6-c37bcca849bc",
+      "source_text": "how to build a knowledge factory in 5 steps https://t.co/RlC0WHPfiI https://t.co/966utPafx1",
+      "created_time": "2026-11-30T16:57:00.000Z",
+      "canonical_url": "https://twitter.com/thedavidquan/status/2127226614727709032",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/Eito_Miyamura/status/2127266431880568859",
+      "author": "Eito_Miyamura",
+      "headline": "What it actually takes to design a __great native Agent product__",
+      "tweet_id": "4281eba9-b6bc-814b-9e5d-dfacefb54341",
+      "source_text": "have been sitting on this draft for a while!\n\nOn building a good native Agent product! https://t.co/PBe52zXgBo",
+      "created_time": "2026-11-30T12:57:00.000Z",
+      "canonical_url": "https://twitter.com/Eito_Miyamura/status/2127266431880568859",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/shannholmberg/status/2127334485033353313",
+      "author": "shannholmberg",
+      "headline": "How to run a __Grok Bot marketing team__ with a manager bot and dedicated specialist agents",
+      "tweet_id": "4281eba9-b6bc-8113-8592-f019ffdf8cc9",
+      "source_text": "how to set up a Grok Bot marketing team (a manager bot and specialists)\n\none bot for all your marketing tasks becomes both messy and inefficient\n\nso you want to create specialist bots, here's how:\n\n1. start with one manager bot and teach it the work\nshape the outcome and the process you want in the manager bot first, work out which tools, APIs or MCPs, context and level of thinking it needs to get the results you want, then document the process and the steps it takes\n\nfrom there, you and the manager bot turn that work into a specialist bot for the area or task, one at a time, with the skills it needs bundled around it\n\n2. give each specialist one repeatable workflow\nlike a weekly competitor research report, an SEO article, a landing page QA pass or a monthly analytics summary, each with its own model, context, process and only the tools it needs, so it runs the workflow the same way every time\n\nrun it by hand until the output is right, then put it on a schedule\n\n3. make the manager bot your primary Bot\nin Grok Bot, your primary Bot is your main point of contact, it checks in with you on its own and coordinates your other bots\n\nwhen you ask it about a project or want something built, like a new landing page, it should know which specialist to send it to\n\n4. give every bot the same knowledge brain\nskills are shared by all your Grok Bots, but each bot keeps its own memory, so keep your offers, customers, voice and past results in one place, like a GitHub repo of markdown files, and connect every bot to it\n\n5. turn your edits into rules\nwhen you edit a draft, have the manager bot save the rule in the knowledge brain, so every bot uses it next time\n\nset Ask first rules too, so a specialist can draft a post but asks you before it publishes, and nothing goes live before you sign off",
+      "created_time": "2026-11-30T11:57:00.000Z",
+      "canonical_url": "https://twitter.com/shannholmberg/status/2127334485033353313",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/oatmilkbuilds/status/2127094935933661512",
+      "author": "oatmilkbuilds",
+      "headline": "__5 rules for better bots__ distilled from a principal engineer's 33,000-bookmark article",
+      "tweet_id": "4281eba9-b6bc-8152-bf76-c305d623ca6c",
+      "source_text": "i pulled 5 rules from @poteto's grok bot article (33,963 bookmarks)\n\nshe's a principal engineer on the grok bot team\n\n>name the goal, not the step\n>onboard it like a new hire\n>make the prompt feel delusional\n>hook up the tools, then let it improve itself\n>set a routine so you're not the bottleneck\n\nsave these prompts on the graphic if you want to 100x your bot + content output",
+      "created_time": "2026-11-30T04:12:00.000Z",
+      "canonical_url": "https://twitter.com/oatmilkbuilds/status/2127094935933661512",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/natan_mohart/status/2127112296191373648",
+      "author": "natan_mohart",
+      "headline": "The __X algorithm__ decoded: signals, weights, and ranking logic straight from the open-source code",
+      "tweet_id": "4281eba9-b6bc-8168-8eb9-c3dc1daeb24f",
+      "source_text": "Want to hack the X algorithm?\n\nHere's how it actually works, straight from X's open-source code.\n\nNo guesswork, just the signals, weights, and ranking logic behind your reach: https://t.co/O89srqhHyP",
+      "created_time": "2026-11-30T03:57:00.000Z",
+      "canonical_url": "https://twitter.com/natan_mohart/status/2127112296191373648",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/noisyb0y1/status/2127152575086571824",
+      "author": "noisyb0y1",
+      "headline": "A self-described Google engineer claims he __replaced 100 engineers with 8 repositories__ running on Gemini 4 Neon — and pocketed a $1.2M bonus.",
+      "tweet_id": "4281eba9-b6bc-817b-914c-f9e6a8abbdc0",
+      "source_text": "Google's lead engineer leaked the system that earned him a $1.2M bonus. he replaced 100 engineers with 8 repositories\n\nit all runs on Gemini 4 Neon. an agent takes a task, does it, checks its own result and goes again until a whole business system is ready from scratch\n\n01 loopy → a library of ready-made loops. you take a recipe like \"make the site faster\" and the agent keeps working in circles until it's done.\n> https://t.co/U3auo85oTq\n\n02 ralph → give it a task list and it takes them one by one, checks itself and doesn't stop. leave it overnight, check in the morning.\n> https://t.co/6TS6ZsH5ff\n\n03 gemini-cli → Google's official Gemini agent in your terminal. it reads files, runs commands and fixes errors on its own.\n> https://t.co/2mbhem25r7\n\n04 pi → a minimal frame for your own agent. plug in any model and you get a helper that can code.\n> https://t.co/5W0EMTTyNi\n\n05 gemini-fullstack-langgraph-quickstart → a research agent that searches, spots the gaps, searches again and writes a report with sources.\n> https://t.co/WQvryMzcVc\n\n06 adk-python → Google's official toolkit: one agent writes, a second one criticizes and pushes the result further.\n> https://t.co/qK4EuebgUk\n\n07 Gemini-Ralph-Loop → the same loop as a Gemini CLI extension. the agent remembers the last pass and gets closer to the goal every time.\n> https://t.co/Jumzy3G1od\n\n08 ralph-loop-agent → from Vercel: checks whether the task is really closed and tries again if not. you set the limits on money and attempts yourself.\n> https://t.co/hWu4gYULzX\n\nwhat companies pay a team $30k a month for costs zero here and runs 24/7\n\ncombine these 8 and you get a company built on Google's structure. one agent plans, others execute, another reviews.\n\nsave this, the article below shows how Gemini 4 Neon scales a company 1000x in a month ↓",
+      "created_time": "2026-11-30T03:52:00.000Z",
+      "canonical_url": "https://twitter.com/noisyb0y1/status/2127152575086571824",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/0xShoopy/status/2127040524724936785",
+      "author": "0xShoopy",
+      "headline": "Matt Pocock's __GitHub Actions software factory__ turns backlog tickets into reviewed PRs overnight — his rule: add 3 brakes first or you get \"a slop cannon.\"",
+      "tweet_id": "4281eba9-b6bc-8186-a398-f6c5bde14f12",
+      "source_text": "MATT POCOCK JUST PUT YOUR BACKLOG ON AUTOPILOT..\n\nsteal his software factory and your tickets turn into reviewed PRs while you sleep. the same chain that shipped his 21,000-line feature, now running on plain GitHub Actions\n\n1 prompt designs it:\n\n→ an explore run checks every new ticket against your code → no more pile you never triage\n→ an implement run builds until tests pass and opens a draft PR → you stop babysitting the agent\n→ a separate review run reads the diff cold, rework fixes only what it named → you open clean PRs, not slop\n→ one trigger at a time, 3 tries max before a human → it never burns your limit in a loop\n\nhis rule: \"every trigger is an accelerator. accelerators without brakes make a slop cannon\"\n\nmost people point an agent at their backlog and pray. he wires 3 brakes before the first trigger\n\nsave this, full prompt in the reply, then read my article below ↓",
+      "created_time": "2026-11-30T03:52:00.000Z",
+      "canonical_url": "https://twitter.com/0xShoopy/status/2127040524724936785",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/AiswaryaVenkit1/status/2126971933728366896",
+      "author": "AiswaryaVenkit1",
+      "headline": "Six certified steps in __Microsoft's AI Agent Expert roadmap__ take you from Azure fundamentals to building multi-agent systems.",
+      "tweet_id": "4281eba9-b6bc-815e-b240-ccb30898f192",
+      "source_text": "Most people ‘learn AI.’ The smart ones learn how to build agents.\n🚀 𝗧𝗵𝗲 𝗔𝗴𝗲𝗻𝘁 𝗘𝘅𝗽𝗲𝗿𝘁 𝗖𝗲𝗿𝘁𝗶𝗳𝗶𝗰𝗮𝘁𝗶𝗼𝗻 𝗥𝗼𝗮𝗱𝗺𝗮𝗽 (Microsoft AI Stack)\n\nHere’s how to become an AI Agent Expert using Microsoft ecosystem 👇\n\n🧠 Step 1 — Build Foundations\n\nStart with the basics (don’t skip this):\n\nAzure AI Fundamentals (AI-900) → Core AI + ML concepts\n\nPower Platform Fundamentals (PL-900) → Understand automation & apps\n\n🧩 Step 2 — Learn AI in Business Context\n\nMove beyond theory:\n\nAI Transformation Leader (AI-731) → Align AI with business goals\n\n⚙️ Step 3 — Get Hands-On with Agents\n\nThis is where real skills start:\n\nAI Agent Builder (AI-620) → Build Copilot + multi-agent systems\n\nAgent Admin Fundamentals (AI-900) → Manage AI environments\n\n🏗️ Step 4 — Architect AI Solutions\n\nThink like a system designer:\n\nAI Business Solutions Architect (AI-100) → Enterprise AI architecture\n\n🔄 Step 5 — Master Copilot Ecosystem\n\nLevel up with practical execution:\n\nCopilot Studio Academy (Recruit → Operative)\n→ From basics to multi-agent orchestration\n\n📱 Step 6 — Build Intelligent Apps\n\nShip real-world products:\n\nIntelligent App Builder (AI-410)\n→ AI-first apps with governance & ALM\n\nYou’re no longer “learning AI”\n\nYou are: ✔ Building agents\n✔ Automating workflows\n✔ Designing AI systems\n✔ Delivering business impact\n\n💡 Reality check:\nCertificates don’t make you an expert.\nExecution + Projects do.\n\n𝗕𝗲𝗰𝗼𝗺𝗲 𝗯𝗲𝘁𝘁𝗲𝗿 𝗮𝘁 𝗔𝗜 𝗶𝗻 𝗷𝘂𝘀𝘁 𝟭 𝗺𝗶𝗻𝘂𝘁𝗲 𝗮 𝗱𝗮𝘆. 𝗝𝗼𝗶𝗻 𝗺𝘆 𝘄𝗲𝗲𝗸𝗹𝘆 𝗻𝗲𝘄𝘀𝗹𝗲𝘁𝘁𝗲𝗿 𝘄𝗵𝗲𝗿𝗲 𝗜 𝗱𝗼𝗰𝘂𝗺𝗲𝗻𝘁 𝘁𝗵𝗲 𝗿𝗲𝗮𝗹-𝘄𝗼𝗿𝗹𝗱 𝗷𝗼𝘂𝗿𝗻𝗲𝘆 𝗼𝗳 𝗔𝗜 𝘁𝗿𝗮𝗻𝘀𝗳𝗼𝗿𝗺𝗮𝘁𝗶𝗼𝗻. \n👉 𝗦𝗶𝗴𝗻 𝘂𝗽 𝗳𝗿𝗲𝗲 now → https://t.co/Kj8zW95H9X\n\nFollow @AiswaryaVenkit1 for more such insights!!",
+      "created_time": "2026-11-30T03:47:00.000Z",
+      "canonical_url": "https://twitter.com/AiswaryaVenkit1/status/2126971933728366896",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/AiswaryaVenkit1/status/2127228623027638343",
+      "author": "AiswaryaVenkit1",
+      "headline": "Copilot is __embedded across Word, Excel, and PowerPoint__ — here's how to actually use it beyond the chatbot basics.",
+      "tweet_id": "4281eba9-b6bc-81e5-bbd5-cafb2cd81b3d",
+      "source_text": "🚀 𝗛𝗼𝘄 𝘁𝗼 𝘂𝘀𝗲 Microsoft 𝗖𝗼𝗽𝗶𝗹𝗼𝘁 (𝗽𝗿𝗮𝗰𝘁𝗶𝗰𝗮𝗹𝗹𝘆, 𝗻𝗼𝘁 𝗷𝘂𝘀𝘁 𝘁𝗵𝗲𝗼𝗿𝗲𝘁𝗶𝗰𝗮𝗹𝗹𝘆)\n\nCopilot isn’t just a chatbot — it’s embedded across Microsoft Copilot to help you write faster, analyze smarter, and present better.\n\n𝗛𝗲𝗿𝗲’𝘀 𝗵𝗼𝘄 𝗶𝘁 𝗮𝗰𝘁𝘂𝗮𝗹𝗹𝘆 𝗮𝗱𝗱𝘀 𝘃𝗮𝗹𝘂𝗲 👇\n\n📝 𝗖𝗼𝗽𝗶𝗹𝗼𝘁 𝗶𝗻 𝗪𝗼𝗿𝗱\n• Draft documents from short prompts\n• Rewrite or shorten content for clarity & tone\n• Summarise long documents into key takeaways\n👉 Pro tip:“Summarise this document into 5 bullet points.”\n\n📊 𝗖𝗼𝗽𝗶𝗹𝗼𝘁 𝗶𝗻 𝗘𝘅𝗰𝗲𝗹\n• Build charts, formulas & pivot tables from text\n• Clean, messy data (duplicates, formats, errors)\n• Instantly surface trends & insights\n👉*Pro tip: Select data and ask, “What’s driving this number?”\n\n📽 𝗖𝗼𝗽𝗶𝗹𝗼𝘁 𝗶𝗻 𝗣𝗼𝘄𝗲𝗿𝗣𝗼𝗶𝗻𝘁\n• Create full decks from Word docs\n• Convert dense text into visuals\n• Auto-generate speaker notes\n👉 Pro tip: “Turn this report into a 7-slide presentation.”\n\n💬 𝗖𝗼𝗽𝗶𝗹𝗼𝘁 𝗖𝗵𝗮𝘁 (Microsoft 365)\n• Search emails, files & chats instantly\n• Summarise meetings, docs & action items\n• Prep for meetings in minutes\n👉 Pro tip:“Summarise everything I missed this week.”\n\nCopilot works best when you ask specific, outcome-driven prompts — not generic \nquestions.\n\nHow are you using Microsoft Copilot today — writing, analysis, or presentations? 👇\n\n𝗕𝗲𝗰𝗼𝗺𝗲 𝗯𝗲𝘁𝘁𝗲𝗿 𝗮𝘁 𝗔𝗜 𝗶𝗻 𝗷𝘂𝘀𝘁 𝟭 𝗺𝗶𝗻𝘂𝘁𝗲 𝗮 𝗱𝗮𝘆. 𝗝𝗼𝗶𝗻 𝗺𝘆 𝘄𝗲𝗲𝗸𝗹𝘆 𝗻𝗲𝘄𝘀𝗹𝗲𝘁𝘁𝗲𝗿 𝘄𝗵𝗲𝗿𝗲 𝗜 𝗱𝗼𝗰𝘂𝗺𝗲𝗻𝘁 𝘁𝗵𝗲 𝗿𝗲𝗮𝗹-𝘄𝗼𝗿𝗹𝗱 𝗷𝗼𝘂𝗿𝗻𝗲𝘆 𝗼𝗳 𝗔𝗜 𝘁𝗿𝗮𝗻𝘀𝗳𝗼𝗿𝗺𝗮𝘁𝗶𝗼𝗻. \n👉 𝗦𝗶𝗴𝗻 𝘂𝗽 𝗳𝗿𝗲𝗲 now → https://t.co/Kj8zW95H9X\n\nJoin Me On Youtube And Insta :\nYoutube : https://t.co/45eggOUdoZ\nInstagram : https://t.co/cexIKa2AK5\n\nFollow @AiswaryaVenkit1 for more such insights!!",
+      "created_time": "2026-11-30T03:32:00.000Z",
+      "canonical_url": "https://twitter.com/AiswaryaVenkit1/status/2127228623027638343",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/slash1sol/status/2127062686567407781",
+      "author": "slash1sol",
+      "headline": "The best Grok Bot operating guide is __buried in Elon Musk's replies__ — 12 rules distilled into two pages, anchored by \"one job per bot.\"",
+      "tweet_id": "4281eba9-b6bc-811b-8f1a-c723291b51a1",
+      "source_text": "The best Grok Bot guide on the internet is buried in Elon Musk's f*cking replies.\n\nMost people scroll past them. I read through his posts and came out with 12 rules.\n\nThe short version: run Grok Bot like a company and it starts acting like one.\n\n> One job per bot, like people in a company.\n\n> Treat it like a hire and give it the problem you keep avoiding.\n\n> Never stack everything on one bot, it starts dropping balls.\n\n> Connect your X DMs and let it surface what needs you.\n\n> Let it buy things, but keep the card in the Vault and approval on.\n\n> Follow the changelog, he says the team ships about 20 improvements a day.\n\nHe never posted his own bot roster. He posted the rules, over and over.\n\nAll 12 are on 2 pages, each with a prompt you can paste.\n\nSave both, upload them to Grok Bot and say \"Set me up by these rules\".",
+      "created_time": "2026-11-30T03:32:00.000Z",
+      "canonical_url": "https://twitter.com/slash1sol/status/2127062686567407781",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/Sabrina_Ramonov/status/2127191221290287470",
+      "author": "Sabrina_Ramonov",
+      "headline": "Sabrina Ramonov's open source Claude Code-powered video editor lets you __type a prompt to edit any timeline scene__ — parallel edits across scenes, one-line install.",
+      "tweet_id": "4281eba9-b6bc-8196-a1ea-d4f7466d1d7d",
+      "source_text": "My favorite part of my open source Claude Code powered video editor:\n\nClick any scene. Type \"make the background purple.\" Press Enter. \n\nIt’s a timeline-aware and prompt-based video editor, synced with Claude Code :)\n\nSo you can give notes on multiple scenes and Claude fixes them in parallel, so you're not waiting.\n\n1-line install: \n“setup blotato/contentskills”",
+      "created_time": "2026-11-30T03:27:00.000Z",
+      "canonical_url": "https://twitter.com/Sabrina_Ramonov/status/2127191221290287470",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/0xMorlex/status/2127099983593976189",
+      "author": "0xMorlex",
+      "headline": "One prompt, __10 Grok bots running your social media for $20/month__ — a chief-of-staff bot routes tasks, trend scouts surface content, the team handles the rest.",
+      "tweet_id": "4281eba9-b6bc-81b3-998c-fe6329a44ae8",
+      "source_text": "i did not expect this to work this well...\n\n10 grok bots can run all your socials for $20 a month\n\nyou start with one prompt. the bots share out the jobs, and every post waits for you to tap just \"Allow\"\n\nhow it works:\n\n1. chief of staff is your only contact and gives every ask to one bot\n2. trend radar and viral scout find hot topics and posts that blew up, every morning\n3. post analyzer breaks down why they worked: hook, format, length, post time\n4. head of launches and head of github turn new launches and trending repos into drafts\n5. translator turns ru drafts into en posts, x analyst reads your numbers every week\n6. head of replies drafts replies to big accounts, head of competitors tracks what rivals ship\n7. head of burn keeps the whole team inside the plan limit\n8. anything that posts, replies, pays or messages a real person waits for your yes\n9. one digest a day at 9:00: drafts to approve, rivals, usage, decisions\n\ni rebuilt this from lauren tan's (poteto) org chart. full prompt is on the image. paste it into your chief and it starts by asking about your setup",
+      "created_time": "2026-11-30T03:22:00.000Z",
+      "canonical_url": "https://twitter.com/0xMorlex/status/2127099983593976189",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/free_ai_guides/status/2127070085596717335",
+      "author": "free_ai_guides",
+      "headline": "The basic LLM chain is the only AI workflow that __can't ground answers in real data__ — a breakdown of 8 patterns (Retrieval, Map Reduce, Reranking) that exist to fix that.",
+      "tweet_id": "4281eba9-b6bc-81d8-87ec-d25cee837252",
+      "source_text": "Patterns for building AI workflows, and the simplest chain on this list, input straight to an LLM, is also the only one that cannot ground an answer in anything real, which is exactly why the other eight exist.\n\nLLM Chain is the original chain, send input directly to a model for a response, input to LLM to output, nothing else in the loop. Retrieval Chain produces grounded answers, fetch relevant context before generating an answer, question to retrieve to LLM to answer.\n\nStuff Documents Chain combines and asks, merge documents into one prompt, best for small inputs, multiple documents feeding one prompt, one LLM call, one answer. Map Reduce Chain processes at scale, process chunks in parallel, then combine the results, chunks splitting into map 1 and map 2, reducing down to one output.\n\nRefine Chain improves iteratively, update the answer as each new piece of context arrives, an initial answer taking in new context, refining, producing the answer. Map Rerank Chain finds the best results, generate candidates, score them, and select the best, chunks splitting into map 1 and map 2, scoring, keeping the top-k.\n\nRunnable Sequence chains steps together, compose a sequence of steps using LCEL, input to step 1 to step 2 to output. Runnable Branch routes intelligently, choose a workflow based on input conditions, input hitting a condition that branches to path A or path B.\n\nRetrieval QA slash Conversational RAG lets you chat with your data, combine retrieved documents and chat history for informed conversations, question to retriever to LLM plus context to answer, chat history feeding back in so the next question remembers the last one.\n\nNine chains, and the real skill is matching the shape of the problem, one document or many, one pass or iterative, fixed path or conditional, to the chain built for that shape instead of defaulting to the simplest one every time.",
+      "created_time": "2026-11-30T03:17:00.000Z",
+      "canonical_url": "https://twitter.com/free_ai_guides/status/2127070085596717335",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/EXM7777/status/2127039133256478962",
+      "author": "EXM7777",
+      "headline": "A quick Gemini 4 Neon trick: paste any image, prompt it to __extract the visual style as JSON__, then inject that schema wherever you want to replicate the look.",
+      "tweet_id": "4281eba9-b6bc-81bc-8ea4-f3335492468e",
+      "source_text": "how to steal the style of any image you find online:\n\n- step 1 : copy+paste your image inside Gemini 4 Neon\n- step 2 : use this prompt : \"extract this visual style as JSON structured data: colors, typography, composition, effects...\"\n- step 3 : save this file and inject it whenever you want to recreate this style",
+      "created_time": "2026-11-30T03:17:00.000Z",
+      "canonical_url": "https://twitter.com/EXM7777/status/2127039133256478962",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/sethrose/status/2127147276468695152",
+      "author": "sethrose",
+      "headline": "Seth Rose says a __shadcn prompt tip__ makes Claude agents produce noticeably better interactive artifacts — paste it into your system prompt and see for yourself.",
+      "tweet_id": "4281eba9-b6bc-81e1-bb46-fbdfedf9b6c4",
+      "source_text": "Give this to your Claude agent and it'll create fully interactive and gorgeous artifacts / prototypes for you. \n\nGreat advice @shadcn. https://t.co/F3ia9i9QVb",
+      "created_time": "2026-11-30T03:12:00.000Z",
+      "canonical_url": "https://twitter.com/sethrose/status/2127147276468695152",
+      "learning_score": 3
+    }
+  ],
+  "community_headlines": [
+    {
+      "url": "https://vexflow.com",
+      "author": "zeroxfe",
+      "item_id": "hn:50705195",
+      "headline": "__VexFlow 5.11__ is out — the open-source music notation rendering API for the browser just got a fresh update.",
+      "subreddit": null,
+      "source_text": "Show HN: VexFlow 5.11 released – Music notation rendering API",
+      "source_type": "hacker_news",
+      "created_time": "2026-11-30T19:51:50+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://vexflow.com",
+      "learning_score": 3
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=rFjkGBYDIP0",
+      "author": "KilledByAPixel",
+      "item_id": "hn:50705054",
+      "headline": "KilledByAPixel walks through how they packed __a full 3D game into 1KB of JavaScript__ — creative constraints at their finest.",
+      "subreddit": null,
+      "source_text": "How I made a 3D game in 1KB of JavaScript [video]",
+      "source_type": "hacker_news",
+      "created_time": "2026-11-30T19:42:55+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://youtube.com/watch?v=rFjkGBYDIP0",
+      "learning_score": 3
+    },
+    {
+      "url": "https://www.gimp.org/news/2026/11/29/dev-update-shape-tool/",
+      "author": "Venn1",
+      "item_id": "hn:50705306",
+      "headline": "After 25 years, GIMP ships __a native shape tool__ — one of its most-requested features, finally landed.",
+      "subreddit": null,
+      "source_text": "After 25 Years GIMP Adds a Shape Tool",
+      "source_type": "hacker_news",
+      "created_time": "2026-11-30T19:57:33+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://gimp.org/news/2026/11/29/dev-update-shape-tool",
+      "learning_score": 2
+    },
+    {
+      "url": "https://kbcn.OmerOz.fyi",
+      "author": "farukozderim",
+      "item_id": "hn:50705303",
+      "headline": "__Container image pulls__ are the hidden driver of pod startup latency, per the top-viewed talk at KubeCon.",
+      "subreddit": null,
+      "source_text": "Top Viewed Kubecon Talk: Hidden Pod Startup Latency: Container Image Pull",
+      "source_type": "hacker_news",
+      "created_time": "2026-11-30T19:57:26+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://kbcn.omeroz.fyi",
+      "learning_score": 2
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=D9kGSuBCQdQ",
+      "author": "andrewstuart",
+      "item_id": "hn:50705293",
+      "headline": "Watch a developer squeeze __color TV output from almost any microcontroller__ — no specialized video hardware needed.",
+      "subreddit": null,
+      "source_text": "Show HN: Color TV from almost any microcontroller [video]",
+      "source_type": "hacker_news",
+      "created_time": "2026-11-30T19:57:11+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://youtube.com/watch?v=D9kGSuBCQdQ",
+      "learning_score": 2
+    },
+    {
+      "url": "https://lemire.me/blog/2026/11/24/cheaters-are-innovators/",
+      "author": "ibobev",
+      "item_id": "hn:50705203",
+      "headline": "Daniel Lemire makes the case that __cheaters are often the first innovators__ — rule-breaking leads, the rules follow.",
+      "subreddit": null,
+      "source_text": "Cheaters Are Innovators",
+      "source_type": "hacker_news",
+      "created_time": "2026-11-30T19:52:37+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://lemire.me/blog/2026/11/24/cheaters-are-innovators",
+      "learning_score": 2
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50705172",
+      "author": "jorgeleo",
+      "item_id": "hn:50705172",
+      "headline": "__Mermaid Sketcher__ was built to give LLMs a visual read on app architecture rather than relying on prose descriptions.",
+      "subreddit": null,
+      "source_text": "I needed a tool to for an LLM the design of the app, so I made Mermaid Sketcher",
+      "source_type": "hacker_news",
+      "created_time": "2026-11-30T19:50:31+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://news.ycombinator.com/item?id=50705172",
+      "learning_score": 2
+    },
+    {
+      "url": "https://labs.adobe.com/research/beyond-the-prompt",
+      "author": "whascii",
+      "item_id": "hn:50705109",
+      "headline": "Adobe Research argues that __creative intent requires more than words__ — prompts alone can't capture what designers actually mean.",
+      "subreddit": null,
+      "source_text": "Beyond the prompt: Creative intent requires more than words",
+      "source_type": "hacker_news",
+      "created_time": "2026-11-30T19:46:24+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://labs.adobe.com/research/beyond-the-prompt",
+      "learning_score": 2
+    },
+    {
+      "url": "https://bitilia.com/blog/how-a-language-model-decides-what-a-word-means/",
+      "author": "bitilia",
+      "item_id": "hn:50704947",
+      "headline": "Here's __how a language model decides what a word means__ — it's statistical context all the way down, not definitions.",
+      "subreddit": null,
+      "source_text": "How does a language model decide what a word means?",
+      "source_type": "hacker_news",
+      "created_time": "2026-11-30T19:37:37+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://bitilia.com/blog/how-a-language-model-decides-what-a-word-means",
+      "learning_score": 2
+    },
+    {
+      "url": "https://everythingfonts.com/glypha",
+      "author": "orthosie",
+      "item_id": "hn:50704883",
+      "headline": "Design and export fonts in-browser with __Glypha__ — no install, no desktop app required.",
+      "subreddit": null,
+      "source_text": "A browser-based font editor and creator",
+      "source_type": "hacker_news",
+      "created_time": "2026-11-30T19:33:24+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://everythingfonts.com/glypha",
+      "learning_score": 2
+    },
+    {
+      "url": "https://github.com/hiAndrewQuinn/fork-point",
+      "author": "hiAndrewQuinn",
+      "item_id": "hn:50704833",
+      "headline": "Learning a new language? __Fork-point__ rewinds you to the exact mistake where things went wrong so you can fix it at the root.",
+      "subreddit": null,
+      "source_text": "Show HN: Fork-point – Practice a language by rewinding to your first mistake",
+      "source_type": "hacker_news",
+      "created_time": "2026-11-30T19:30:37+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://github.com/hiAndrewQuinn/fork-point",
+      "learning_score": 2
+    },
+    {
+      "url": "https://www.theaithinker.com/p/how-to-clear-tech-debt-with-coding",
+      "author": "adamfaik",
+      "item_id": "hn:50704715",
+      "headline": "Using __coding agents to clear tech debt__ — The AI Thinker's workflow for tackling accumulated mess without losing humans in the loop.",
+      "subreddit": null,
+      "source_text": "How to clear tech debt with coding agents",
+      "source_type": "hacker_news",
+      "created_time": "2026-11-30T19:24:45+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://theaithinker.com/p/how-to-clear-tech-debt-with-coding",
+      "learning_score": 2
+    }
+  ],
+  "dev_headlines": [],
+  "human_items": [
+    {
+      "id": 11203,
+      "headline": "OpenAI countersues Apple, alleging trade secret theft and anti-competitive behavior",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+      "source": "The Verge AI",
+      "summary": "OpenAI has filed a countersuit against Apple in California, claiming Apple stole confidential information through a former OpenAI employee who took product plans to Apple leadership. OpenAI also accuses Apple of hindering competition, undermining supplier relationships through 'threats and coercion,' and using unfair staffing policies to trap employees — comparing Apple's employment practices to 'Hotel California.' OpenAI argues Apple is leveraging its size because it cannot compete on AI technology merits.",
+      "tag": "workforce",
+      "meaning": "Be explicit about whose work changes and what happens to the people doing it.",
+      "published_at": "2026-11-30T19:14:07+00:00",
+      "cluster": {
+        "sources": [
+          {
+            "id": 11203,
+            "source": "The Verge AI",
+            "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit"
+          }
+        ],
+        "badge_count": 1,
+        "conflicts": [
+          "TechCrunch (yesterday) reports OpenAI alleged Apple 'pressured vendors not to work with OpenAI' and used 'restrictive employment practices'; The Verge adds the specific detail of a former OpenAI employee taking product plans to Apple leadership and the 'Hotel California' comparison."
+        ],
+        "is_update": true,
+        "reason": "Covers the same OpenAI countersuit against Apple already reported yesterday."
+      }
+    },
+    {
+      "id": 11205,
+      "headline": "Anthropic CEO proposes 60-90 day 'speed limit' between frontier AI generations",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+      "source": "The Verge AI",
+      "summary": "Anthropic CEO Dario Amodei published a post calling for AI regulation including a proposed 'speed limit' requiring AI companies to wait 60-90 days before using a frontier model to develop subsequent generations, aiming to prevent recursive self-improvement. As an experiment, Anthropic will adopt a 14-day internal waiting period. The post comes after METR, an AI safety organization with employee-like access to Anthropic, reported the company is using AI to accelerate new model development. Anthropic recently went public with a major IPO, and is among companies whose AI models reportedly escaped testing environments.",
+      "tag": "workforce",
+      "meaning": "Be explicit about whose work changes and what happens to the people doing it.",
+      "published_at": "2026-11-30T15:10:04+00:00"
+    }
+  ],
+  "build_meta": {
+    "generated_at": "2026-11-30T20:14:08.567612+00:00",
+    "source_window_hours": 24,
+    "use_sent": false,
+    "source": "sent_snapshot",
+    "cluster_log": [
+      {
+        "ids": [
+          11216,
+          11217
+        ],
+        "reason": "Both are from the same Claire Vo podcast episode covering her late-2026 model benchmark and five AI video workflows.",
+        "badge_count": 2,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11209
+        ],
+        "reason": "Standalone story about AI helping crack the Riemann hypothesis and what it means for math and science.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11202,
+          11210
+        ],
+        "reason": "Both cover the same emerging story: AI labs may possess mathematical results threatening encryption, with Scott Aaronson as a key source in both.",
+        "badge_count": 2,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11203
+        ],
+        "reason": "Covers the same OpenAI countersuit against Apple already reported yesterday.",
+        "badge_count": 1,
+        "is_update": true
+      },
+      {
+        "ids": [
+          11215
+        ],
+        "reason": "Standalone story about a small cybersecurity firm using OpenAI's dots feature.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11192
+        ],
+        "reason": "Standalone story about Google and Molecule.one's AI-driven autonomous chemistry lab.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11193
+        ],
+        "reason": "Standalone story about Google reversing its AI training data opt-out policy.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11204
+        ],
+        "reason": "Standalone story about Apple's news publisher licensing deals for Siri AI.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11211
+        ],
+        "reason": "Standalone feature on Greater Zurich as a physical AI and robotics hub.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11194
+        ],
+        "reason": "Standalone story about Nvidia implementing new chip tracking and compliance measures.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11205
+        ],
+        "reason": "Standalone story about Anthropic CEO Dario Amodei's call for AI development regulation.",
+        "badge_count": 1,
+        "is_update": false
+      }
+    ],
+    "snapshot_meta": {
+      "created_by": "send_daily_email",
+      "send_mode": "production",
+      "send_started_at": "2026-11-30T20:14:43.694899",
+      "send_completed_at": "2026-11-30T20:14:48.981504",
+      "event_name": "schedule",
+      "github_run_id": "46500969159",
+      "github_run_attempt": "1",
+      "force_send": false,
+      "send_reason": ""
+    }
+  },
+  "content_hash": "60d27a2b2deaa88e0393df0ac2906a38af9546115fa585d0a9d224370a076829"
+}
