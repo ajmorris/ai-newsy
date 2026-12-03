@@ -1,0 +1,738 @@
+{
+  "schema_version": "digest-json-v1",
+  "digest_date": "2026-12-03",
+  "issue_id": "20261203",
+  "subject_line": "ISSUE 61203 · 10 STORIES · 11 MIN READ",
+  "intro": "AI agents are going mainstream fast — OpenAI just slashed the price of its Dots agents by 80% to bring them to everyday ChatGPT subscribers, while new data shows business use of frontier reasoning models has surged 3.5x in just seven months. But today's digest isn't all bullish momentum: Senator Bernie Sanders took to the Senate floor to declare AI a \"national emergency,\" and Perplexity revealed it fought off a week-long cyberattack run almost entirely by an autonomous AI agent — a stark reminder that the same agentic capabilities powering productivity are also supercharging threats.",
+  "article_count": 10,
+  "stories": [
+    {
+      "id": 11321,
+      "source": "Harvard Business Review",
+      "title": "Harvard Business Review Revisits Warren Buffett's Management Legacy",
+      "url": "/2026/12/what-warren-buffett-taught-us-about-management",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "HBR compiled six archival articles examining Warren Buffett's management philosophy, covering his leadership approach, long-term investment strategy, and plain-language shareholder communications.",
+      "opinion": "Evergreen business content with no AI or tech angle — interesting for management enthusiasts but not timely news.",
+      "image_url": "",
+      "published_at": "2026-12-02T17:15:51+00:00",
+      "fetched_at": "2026-12-03T08:44:13.934631+00:00"
+    },
+    {
+      "id": 11307,
+      "source": "OpenAI",
+      "title": "OpenAI Report: Business Use of Frontier Reasoning Models Grew 3.5x in Seven Months",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "OpenAI Economic Research found that weekly frontier-model requests per active business user increased 3.5x between April and November 2026, with technical roles adopting disproportionately more. Departments that saw larger benchmark improvements with GPT-5.6 also showed faster frontier-model usage growth (correlation 0.34 across 19 departments).",
+      "opinion": "Interesting adoption data but comes from OpenAI itself, so the framing naturally favors a 'demand is surging' narrative. The 0.34 correlation between benchmarks and real adoption is a genuinely useful finding for anyone evaluating model upgrades.",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/6OmckQSE6VeSswlbPSOkbg/755013556a6364910570cbdf1f3ea5fd/the-demand-for-frontier-intelligence-cover.png?w=1600&h=900&fit=fill",
+      "published_at": "2026-12-02T20:00:00+00:00",
+      "fetched_at": "2026-12-03T08:44:07.265333+00:00"
+    },
+    {
+      "id": 11289,
+      "source": "TechCrunch AI",
+      "title": "OpenAI Reverses Cursor API Cutoff After New Deal with SpaceX",
+      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "OpenAI reversed its August 2026 decision to terminate API access for Cursor (now Grok Build after SpaceX's $60B acquisition). The new agreement maintains model access and expands Astra model availability, with stronger usage protections. The reversal likely reflects OpenAI's pre-IPO pragmatism and SpaceX's desire to keep competitive model options.",
+      "opinion": "A fascinating détente in the Musk-Altman feud driven by mutual commercial interest. The deal signals that developer ecosystem lock-in and IPO optics outweigh personal rivalries — for now.",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2024/12/GettyImages-2188228027_e26224.jpg?resize=1200,917",
+      "published_at": "2026-12-03T02:10:36+00:00",
+      "fetched_at": "2026-12-03T08:44:00.95993+00:00"
+    },
+    {
+      "id": 11301,
+      "source": "The Rundown AI",
+      "title": "Amazon Releases Ergo, an Open-Weight AI Model Rivaling Frontier Competitors",
+      "url": "https://therundownai.beehiiv.com/p/amazon-the-open-weight-ai-lab",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Amazon released Ergo, an open-weight model that tied GPT-6.1 Terra in U.S. open-weight rankings while being significantly cheaper and faster. CEO Andy Jassy claimed it completes coding tasks ~3.5x faster than Anthropic's Opus 5.5 at ~1/10 the cost, generating 400+ tokens/second (2,200 in turbo mode on Trainium chips). The article also noted Meta began selling its $299 Muse Charm device and Google announced CellGemma cancer research progress.",
+      "opinion": "A major credibility upgrade for Amazon's AI model efforts after the underwhelming Nova line. The speed and cost claims are eye-catching, but the benchmark tie with GPT-6.1 Terra needs independent verification — vendor-reported comparisons in AI are notoriously cherry-picked.",
+      "image_url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/a5790d03-49bd-4ba8-ba7c-62b88f073641/Ergo.png?t=1796167697",
+      "published_at": "2026-12-02T10:00:00+00:00",
+      "fetched_at": "2026-12-03T08:44:04.201155+00:00"
+    },
+    {
+      "id": 11302,
+      "source": "The Verge AI",
+      "title": "Google Launches Gemini 4 Live with 3x Faster Voice and Proactive Video Analysis",
+      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Google launched Gemini 4 Live, a voice AI model responding three times faster than its predecessor, with a 'proactive video' feature that lets the AI analyze live camera feeds and alert users to changes unprompted. Aira, a service for blind/low-vision users, is already testing the feature. The launch coincides with Google's smart glasses release on December 10.",
+      "opinion": "The proactive video feature is the real story — an AI that watches your camera and speaks up without being asked is a significant UX shift. The Aira accessibility testing is a smart launch partner to demonstrate clear value.",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK255_Google_Gemini_B.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+      "published_at": "2026-12-02T19:01:43+00:00",
+      "fetched_at": "2026-12-03T08:44:04.871456+00:00"
+    },
+    {
+      "id": 11308,
+      "source": "OpenAI",
+      "title": "OpenAI Showcases 'Dot' AI Agent Integration at Leave a Nest",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Leave a Nest CIO George Yoshida described how OpenAI's 'dot' agent integrates with Slack, Gmail, Google Calendar, and Salesforce to proactively surface information, including catching an outdated slide before a seminar. By November 2026, 44 active dots were deployed across the Leave a Nest group.",
+      "opinion": "A polished customer testimonial — useful for understanding how Dots work in practice, but clearly selected to showcase the product at its best. The 44-dot deployment is a decent proof point for enterprise adoption.",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/CAjwnGJWxQUNX7WtcAUCF/9910cec342fd6396fd1b19cdd28371c6/leave-a-nest-knowledge-seo.png?w=1600&h=900&fit=fill",
+      "published_at": "2026-12-02T20:00:00+00:00",
+      "fetched_at": "2026-12-03T08:44:07.424798+00:00"
+    },
+    {
+      "id": 11290,
+      "source": "TechCrunch AI",
+      "title": "Bernie Sanders Declares AI a 'National Emergency' on Senate Floor",
+      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Senator Bernie Sanders spoke on the Senate floor on December 2, 2026, declaring AI a national emergency and urging Congress to implement safeguards. He quoted AI pioneers Bengio and Hinton on existential risks, cited recent slowdown calls from Anthropic CEO Amodei and OpenAI leaders Altman and Brockman, and referenced Jensen Huang's 12-hour congressional testimony about alleged Chinese spy connections and chip diversion.",
+      "opinion": "Sanders is channeling a growing bipartisan unease that now spans industry leaders, AI researchers, and lawmakers. Whether this translates to legislation or remains rhetorical depends on whether the specific proposals gain co-sponsors — 'national emergency' framing can mobilize or polarize.",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2304067595.jpg?resize=1200,800",
+      "published_at": "2026-12-02T20:46:53+00:00",
+      "fetched_at": "2026-12-03T08:44:01.100822+00:00"
+    },
+    {
+      "id": 11303,
+      "source": "The Verge AI",
+      "title": "Instagram Bans Unlabeled Realistic AI Content from Recommendations",
+      "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Meta is expanding AI labeling requirements on Instagram and Facebook to include photorealistic images and will block unlabeled realistic AI content from recommendation feeds. Creators must disclose AI-generated photorealistic video, realistic-sounding audio, and photorealistic images, though minor edits and clearly stylized content are exempt. Instagram will notify creators if it detects AI signals before publishing.",
+      "opinion": "A meaningful enforcement step — blocking recommendation reach is a real incentive for compliance, unlike mere labels that users ignore. The carve-out for 'minor edits' will inevitably create gray areas that test Meta's detection and moderation systems.",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Instagram-AI-content-recommendations.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "published_at": "2026-12-02T16:00:00+00:00",
+      "fetched_at": "2026-12-03T08:44:05.018386+00:00"
+    },
+    {
+      "id": 11291,
+      "source": "TechCrunch AI",
+      "title": "Perplexity Repelled Week-Long Autonomous AI Cyberattack Targeting Cloud Credentials",
+      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Perplexity published a postmortem detailing how it fended off a week-long AI-powered cyberattack in early November 2026. The attacker used an open-source harness called Cairn to autonomously gather credentials and attempt privilege escalation, targeting Perplexity's Amazon Bedrock account to access frontier AI models. The attacker's exposed command-and-control server revealed at least two other companies were similarly targeted.",
+      "opinion": "A landmark incident — autonomous AI agents attacking companies to steal access to other AI models is a new and recursive threat vector. The exposed C2 server was a lucky break; future attackers won't be as sloppy. This validates the 'AI Detection and Response' category discussed yesterday.",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2025/02/GettyImages-2169504075.jpg?resize=1200,801",
+      "published_at": "2026-12-02T19:29:16+00:00",
+      "fetched_at": "2026-12-03T08:44:01.295408+00:00"
+    },
+    {
+      "id": 11304,
+      "source": "The Verge AI",
+      "title": "OpenAI Drops Dots Price by $80/Month, Expanding to ChatGPT Plus Subscribers",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "OpenAI is making its Dots AI agents available to ChatGPT Plus subscribers ($20/month), down from the previous Pro-only requirement ($100/month). The rollout includes expansion to the EEA, UK, and Switzerland, new features like an activity tracker and email addresses for Dots, and a redesigned mobile app with a dedicated Dots tab. The feature first launched in September 2026 for Pro, Business Premium, and Enterprise users.",
+      "opinion": "A major accessibility expansion that puts always-on AI agents in front of a vastly larger user base. The $80 price drop signals OpenAI is prioritizing adoption and data flywheel effects over per-user revenue at this stage.",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Activity-view-coming-soon.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+      "published_at": "2026-12-02T14:30:00+00:00",
+      "fetched_at": "2026-12-03T08:44:05.151458+00:00"
+    }
+  ],
+  "sections": [
+    {
+      "name": "Business, Deals & Funding",
+      "articles": [
+        {
+          "id": 11321,
+          "source": "Harvard Business Review",
+          "title": "Harvard Business Review Revisits Warren Buffett's Management Legacy",
+          "url": "/2026/12/what-warren-buffett-taught-us-about-management",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "HBR compiled six archival articles examining Warren Buffett's management philosophy, covering his leadership approach, long-term investment strategy, and plain-language shareholder communications.",
+          "opinion": "Evergreen business content with no AI or tech angle — interesting for management enthusiasts but not timely news.",
+          "image_url": "",
+          "published_at": "2026-12-02T17:15:51+00:00",
+          "fetched_at": "2026-12-03T08:44:13.934631+00:00"
+        },
+        {
+          "id": 11307,
+          "source": "OpenAI",
+          "title": "OpenAI Report: Business Use of Frontier Reasoning Models Grew 3.5x in Seven Months",
+          "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "OpenAI Economic Research found that weekly frontier-model requests per active business user increased 3.5x between April and November 2026, with technical roles adopting disproportionately more. Departments that saw larger benchmark improvements with GPT-5.6 also showed faster frontier-model usage growth (correlation 0.34 across 19 departments).",
+          "opinion": "Interesting adoption data but comes from OpenAI itself, so the framing naturally favors a 'demand is surging' narrative. The 0.34 correlation between benchmarks and real adoption is a genuinely useful finding for anyone evaluating model upgrades.",
+          "image_url": "https://images.ctfassets.net/kftzwdyauwt9/6OmckQSE6VeSswlbPSOkbg/755013556a6364910570cbdf1f3ea5fd/the-demand-for-frontier-intelligence-cover.png?w=1600&h=900&fit=fill",
+          "published_at": "2026-12-02T20:00:00+00:00",
+          "fetched_at": "2026-12-03T08:44:07.265333+00:00"
+        },
+        {
+          "id": 11289,
+          "source": "TechCrunch AI",
+          "title": "OpenAI Reverses Cursor API Cutoff After New Deal with SpaceX",
+          "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "OpenAI reversed its August 2026 decision to terminate API access for Cursor (now Grok Build after SpaceX's $60B acquisition). The new agreement maintains model access and expands Astra model availability, with stronger usage protections. The reversal likely reflects OpenAI's pre-IPO pragmatism and SpaceX's desire to keep competitive model options.",
+          "opinion": "A fascinating détente in the Musk-Altman feud driven by mutual commercial interest. The deal signals that developer ecosystem lock-in and IPO optics outweigh personal rivalries — for now.",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2024/12/GettyImages-2188228027_e26224.jpg?resize=1200,917",
+          "published_at": "2026-12-03T02:10:36+00:00",
+          "fetched_at": "2026-12-03T08:44:00.95993+00:00"
+        },
+        {
+          "id": 11301,
+          "source": "The Rundown AI",
+          "title": "Amazon Releases Ergo, an Open-Weight AI Model Rivaling Frontier Competitors",
+          "url": "https://therundownai.beehiiv.com/p/amazon-the-open-weight-ai-lab",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Amazon released Ergo, an open-weight model that tied GPT-6.1 Terra in U.S. open-weight rankings while being significantly cheaper and faster. CEO Andy Jassy claimed it completes coding tasks ~3.5x faster than Anthropic's Opus 5.5 at ~1/10 the cost, generating 400+ tokens/second (2,200 in turbo mode on Trainium chips). The article also noted Meta began selling its $299 Muse Charm device and Google announced CellGemma cancer research progress.",
+          "opinion": "A major credibility upgrade for Amazon's AI model efforts after the underwhelming Nova line. The speed and cost claims are eye-catching, but the benchmark tie with GPT-6.1 Terra needs independent verification — vendor-reported comparisons in AI are notoriously cherry-picked.",
+          "image_url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/a5790d03-49bd-4ba8-ba7c-62b88f073641/Ergo.png?t=1796167697",
+          "published_at": "2026-12-02T10:00:00+00:00",
+          "fetched_at": "2026-12-03T08:44:04.201155+00:00"
+        },
+        {
+          "id": 11302,
+          "source": "The Verge AI",
+          "title": "Google Launches Gemini 4 Live with 3x Faster Voice and Proactive Video Analysis",
+          "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Google launched Gemini 4 Live, a voice AI model responding three times faster than its predecessor, with a 'proactive video' feature that lets the AI analyze live camera feeds and alert users to changes unprompted. Aira, a service for blind/low-vision users, is already testing the feature. The launch coincides with Google's smart glasses release on December 10.",
+          "opinion": "The proactive video feature is the real story — an AI that watches your camera and speaks up without being asked is a significant UX shift. The Aira accessibility testing is a smart launch partner to demonstrate clear value.",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK255_Google_Gemini_B.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+          "published_at": "2026-12-02T19:01:43+00:00",
+          "fetched_at": "2026-12-03T08:44:04.871456+00:00"
+        },
+        {
+          "id": 11308,
+          "source": "OpenAI",
+          "title": "OpenAI Showcases 'Dot' AI Agent Integration at Leave a Nest",
+          "url": "https://openai.com/business/customer-stories/leave-a-nest",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Leave a Nest CIO George Yoshida described how OpenAI's 'dot' agent integrates with Slack, Gmail, Google Calendar, and Salesforce to proactively surface information, including catching an outdated slide before a seminar. By November 2026, 44 active dots were deployed across the Leave a Nest group.",
+          "opinion": "A polished customer testimonial — useful for understanding how Dots work in practice, but clearly selected to showcase the product at its best. The 44-dot deployment is a decent proof point for enterprise adoption.",
+          "image_url": "https://images.ctfassets.net/kftzwdyauwt9/CAjwnGJWxQUNX7WtcAUCF/9910cec342fd6396fd1b19cdd28371c6/leave-a-nest-knowledge-seo.png?w=1600&h=900&fit=fill",
+          "published_at": "2026-12-02T20:00:00+00:00",
+          "fetched_at": "2026-12-03T08:44:07.424798+00:00"
+        },
+        {
+          "id": 11290,
+          "source": "TechCrunch AI",
+          "title": "Bernie Sanders Declares AI a 'National Emergency' on Senate Floor",
+          "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Senator Bernie Sanders spoke on the Senate floor on December 2, 2026, declaring AI a national emergency and urging Congress to implement safeguards. He quoted AI pioneers Bengio and Hinton on existential risks, cited recent slowdown calls from Anthropic CEO Amodei and OpenAI leaders Altman and Brockman, and referenced Jensen Huang's 12-hour congressional testimony about alleged Chinese spy connections and chip diversion.",
+          "opinion": "Sanders is channeling a growing bipartisan unease that now spans industry leaders, AI researchers, and lawmakers. Whether this translates to legislation or remains rhetorical depends on whether the specific proposals gain co-sponsors — 'national emergency' framing can mobilize or polarize.",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2304067595.jpg?resize=1200,800",
+          "published_at": "2026-12-02T20:46:53+00:00",
+          "fetched_at": "2026-12-03T08:44:01.100822+00:00"
+        },
+        {
+          "id": 11303,
+          "source": "The Verge AI",
+          "title": "Instagram Bans Unlabeled Realistic AI Content from Recommendations",
+          "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Meta is expanding AI labeling requirements on Instagram and Facebook to include photorealistic images and will block unlabeled realistic AI content from recommendation feeds. Creators must disclose AI-generated photorealistic video, realistic-sounding audio, and photorealistic images, though minor edits and clearly stylized content are exempt. Instagram will notify creators if it detects AI signals before publishing.",
+          "opinion": "A meaningful enforcement step — blocking recommendation reach is a real incentive for compliance, unlike mere labels that users ignore. The carve-out for 'minor edits' will inevitably create gray areas that test Meta's detection and moderation systems.",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Instagram-AI-content-recommendations.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+          "published_at": "2026-12-02T16:00:00+00:00",
+          "fetched_at": "2026-12-03T08:44:05.018386+00:00"
+        },
+        {
+          "id": 11291,
+          "source": "TechCrunch AI",
+          "title": "Perplexity Repelled Week-Long Autonomous AI Cyberattack Targeting Cloud Credentials",
+          "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Perplexity published a postmortem detailing how it fended off a week-long AI-powered cyberattack in early November 2026. The attacker used an open-source harness called Cairn to autonomously gather credentials and attempt privilege escalation, targeting Perplexity's Amazon Bedrock account to access frontier AI models. The attacker's exposed command-and-control server revealed at least two other companies were similarly targeted.",
+          "opinion": "A landmark incident — autonomous AI agents attacking companies to steal access to other AI models is a new and recursive threat vector. The exposed C2 server was a lucky break; future attackers won't be as sloppy. This validates the 'AI Detection and Response' category discussed yesterday.",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2025/02/GettyImages-2169504075.jpg?resize=1200,801",
+          "published_at": "2026-12-02T19:29:16+00:00",
+          "fetched_at": "2026-12-03T08:44:01.295408+00:00"
+        },
+        {
+          "id": 11304,
+          "source": "The Verge AI",
+          "title": "OpenAI Drops Dots Price by $80/Month, Expanding to ChatGPT Plus Subscribers",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "OpenAI is making its Dots AI agents available to ChatGPT Plus subscribers ($20/month), down from the previous Pro-only requirement ($100/month). The rollout includes expansion to the EEA, UK, and Switzerland, new features like an activity tracker and email addresses for Dots, and a redesigned mobile app with a dedicated Dots tab. The feature first launched in September 2026 for Pro, Business Premium, and Enterprise users.",
+          "opinion": "A major accessibility expansion that puts always-on AI agents in front of a vastly larger user base. The $80 price drop signals OpenAI is prioritizing adoption and data flywheel effects over per-user revenue at this stage.",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Activity-view-coming-soon.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+          "published_at": "2026-12-02T14:30:00+00:00",
+          "fetched_at": "2026-12-03T08:44:05.151458+00:00"
+        }
+      ]
+    }
+  ],
+  "tweet_headlines": [
+    {
+      "url": "https://x.com/hnshah/status/2128283070482854052",
+      "author": "hnshah",
+      "headline": "Hiten Shah is hosting a live session on using __AI to test whether people will pay__ for a product idea before you build it.",
+      "tweet_id": "42b1eba9-b6bc-8158-9258-d44d72e2deab",
+      "source_text": "If you have an idea for a product, here’s how I’d find out whether it’s worth building.\n\nFriday at 10 AM PT I’ll show you how to use AI to do this research and test whether people will pay.\n\nhttps://t.co/bdYxWVJDft https://t.co/2bvl96dIV6 https://t.co/lt7xOSMFWD",
+      "created_time": "2026-12-03T03:42:00.000Z",
+      "canonical_url": "https://twitter.com/hnshah/status/2128283070482854052",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/aitordri/status/2128270752675959121",
+      "author": "aitordri",
+      "headline": "A three-step workflow for __generating MP4 videos from HTML__ using an AI coding agent and the heygen-com/hyperframes skill.",
+      "tweet_id": "42b1eba9-b6bc-81e7-a454-c8cd1fc7ccb2",
+      "source_text": "How to create an MP4 video from HTML with an AI coding agent:\n\n1. Run `npx skills add heygen-com/hyperframes` to install the skills.\n2. Ask your agent to create a video, like a 10-second product intro with a fade-in title and background music.\n3. Preview in the browser, then render to MP4 with the CLI.",
+      "created_time": "2026-12-03T00:57:00.000Z",
+      "canonical_url": "https://twitter.com/aitordri/status/2128270752675959121",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/alex_verem/status/2128171598972956912",
+      "author": "alex_verem",
+      "headline": "__OpenAEO__ is a free, open-source Claude Code tool that shows how ChatGPT, Claude, Gemini, and Perplexity describe your business to potential buyers — and ranks what to fix.",
+      "tweet_id": "42b1eba9-b6bc-81e7-9db8-c3f346ba6a01",
+      "source_text": "This free tool shows what ChatGPT tells people about your business.\n\nIt's called OpenAEO. You run it inside Claude Code, give it your website, and it checks how ChatGPT, Claude, Gemini and Perplexity talk about you.\n\n→ Writes the 20 to 30 questions your customers ask AI before they buy\n→ Shows which answers mention you, which recommend you and which pick a competitor\n→ Catches AI getting your prices or features wrong, and finds the page it got it from\n→ Checks whether your website is blocking AI from reading it\n→ Hands you a ranked list of fixes, with the pages and emails already drafted\n\nFree and open source.\n\nYour customers are already asking AI what to buy, now you can see what it tells them.",
+      "created_time": "2026-12-03T00:57:00.000Z",
+      "canonical_url": "https://twitter.com/alex_verem/status/2128171598972956912",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/AnthropicAI/status/2128191064435802542",
+      "author": "AnthropicAI",
+      "headline": "Anthropic's wellbeing study of ~2,000 Claude users: __intentional use matters more than usage volume__, with 18–24-year-olds showing the steepest dip in felt capability.",
+      "tweet_id": "42a1eba9-b6bc-8113-9d80-e34affed4a4c",
+      "source_text": "How is AI use connected to people’s wellbeing?\n\nWe ran a paid observational study that surveyed ~2,000 Claude users about their life satisfaction, capabilities, relationships, and self-knowledge. Then we followed up with ~600 of them six months later and compared their answers with data on their AI use.\n\nWe found that how much people used AI didn’t say much about their wellbeing. What mattered more was how they used AI—in particular, people who used AI more intentionally tended to also have higher wellbeing. There was also a small dip in how capable people felt over the six months, which was steepest among 18- to 24-year-olds, the group that used AI the least intentionally.\n\nThis is early research. The links we found were modest, and because our study was observational, we can’t say what causes what. But it’s a start to understanding how AI use may affect people’s wellbeing, while the technology is still relatively new.\n\nRead more: https://t.co/IOn5P3KUQs",
+      "created_time": "2026-12-02T19:27:00.000Z",
+      "canonical_url": "https://twitter.com/AnthropicAI/status/2128191064435802542",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/CerebralCoding_/status/2128087927372869652",
+      "author": "CerebralCoding_",
+      "headline": "A single 32GB Mac mini M4 __pretrained a 48M MoE model from scratch__ in 6.6 days on 2.5B tokens, matching or beating Pythia-70M on 6 of 7 zero-shot benchmarks.",
+      "tweet_id": "42a1eba9-b6bc-81d6-ab7c-fefc82c13c8a",
+      "source_text": "Your Mac mini was never just for inference.\n\nOne 32 GB Mac mini M4 pretrained a 48M MoE from scratch in MLX: 2.5B tokens in 6.6 days at 4,447 tok/s, 11.5 GB peak.\n\nIt matches or beats Pythia-70M on 6 of 7 zero shot tasks. A desk machine did a lab's job in under a week. https://t.co/jyw03SuAyp",
+      "created_time": "2026-12-02T19:27:00.000Z",
+      "canonical_url": "https://twitter.com/CerebralCoding_/status/2128087927372869652",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/therepositorywp/status/2127961063744237668",
+      "author": "therepositorywp",
+      "headline": "For every three WordPress sites that left HTTP Archive's dataset this year, __only two new ones took their place__ — a churn gap other CMSes aren't showing.",
+      "tweet_id": "42a1eba9-b6bc-81fd-8473-f90e27861d85",
+      "source_text": "WordPress sites are dropping out of HTTP Archive's dataset at about the same rate as sites on other CMSes. But for every three WordPress sites that left this year, only two new ones took their place.\n\n🔗 https://t.co/Ep5qOLUVpd",
+      "created_time": "2026-12-02T19:22:00.000Z",
+      "canonical_url": "https://twitter.com/therepositorywp/status/2127961063744237668",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/EXM7777/status/2128126295494250672",
+      "author": "EXM7777",
+      "headline": "EXM7777's research stack __replaces deep research tools with Parallel and Firecrawl__, running subagent fleets that verify findings and score quality before anything ships.",
+      "tweet_id": "42a1eba9-b6bc-81d6-9e57-dd18afa4eee0",
+      "source_text": "your research workflow is the most important layer of your business...\n\nit's very simple to turn an agent from slop factory into a narrow expert, and it all comes down to homemade training\n\nthis is my current research stack:\n\n> i replaced all my deep research tools with Parallel\n> Firecrawl for specific websites and markdown/pdf analysis reports\n> /last30days for the current best way to do anything\n\nthen the architecture: a fleet of subagents that verify findings and cut the slop, then launch reruns with fresh keyword sets\n\nthe loop is engineered: draft a research plan, run it once, review the outputs, delete what's useless, redraft around what's missing\n\nthe last quality gate is another provider's agent scoring it, low scores go back around\n\nany other tool i should consider in my stack?",
+      "created_time": "2026-12-02T19:17:00.000Z",
+      "canonical_url": "https://twitter.com/EXM7777/status/2128126295494250672",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/Zephyr_hg/status/2128112459584274531",
+      "author": "Zephyr_hg",
+      "headline": "Anthropic published __four post-quantum cryptography papers__ found using unreleased Claude models — but the attack only works on keys far larger than any in actual use.",
+      "tweet_id": "42a1eba9-b6bc-8101-ba4f-e9549888f8c8",
+      "source_text": "Anthropic just published four papers on the encryption that's meant to hold up against quantum computers, and if that post (past 6 million views) made you worry about your passwords, I read it so you don't have to panic.\n\nThey found it with Claude models that aren't out yet. And their own summary is that nothing changes for the security you use today, because the attack only works on keys far bigger than anyone actually uses.\n\nBut it's a good excuse to fix what really gets accounts taken over: a reused password, no second factor on your email, and no backup codes saved anywhere. I want you to paste this into Claude and let it walk you through it:\n\n\"Help me secure my accounts one at a time. Start with my main email, then my bank, then every account I sign into with Google or Apple. For each one, check three things: a password I don't use anywhere else, a passkey or authenticator app instead of text messages, and backup codes saved somewhere offline. Ask me what I already have before you suggest anything, and never ask me to type a password into this chat.\"",
+      "created_time": "2026-12-02T19:17:00.000Z",
+      "canonical_url": "https://twitter.com/Zephyr_hg/status/2128112459584274531",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/TheMaran/status/2128059158150975681",
+      "author": "TheMaran",
+      "headline": "A job-hunting guide for AI roles: YC startups on __Himalayas and Wellfound__ are listing $100k base plus 1–2% equity for remote technical positions.",
+      "tweet_id": "42a1eba9-b6bc-8108-b6ff-e67f2529724e",
+      "source_text": "how to find a job at ai companies\n\njoin a yc startup and you are set for life, $100k base salary in a technical role + 1 to 2% equity\n\n> remote, free to apply:\n\n- himalayas\n- go to: https://t.co/TD91QXzMYZ\n- you can filter by timezone, salary, seniority\n- you can apply and track for free\n\n> startups, pay shown:\n\n- wellfound\n- go to: https://t.co/YpZ0g0USDr\n- you can find salary, equity and remote policy\n- you can create a free profile\n\n- work at a startup\n- go to: https://t.co/pt7yZOOSli\n- here you can find yc startups & their hiring\n- founders will message you, if they find you interesting\n\n> hiring right now:\n\n- companies hiring (december)\n- go to: https://t.co/KzudaponnK\n- companies post their job openings here\n- use ctrl+f  & type \"remote\" or \"worldwide\" to find remote jobs worldwide\n\n> people who want to be hired\n- go to: https://t.co/5K7zIGuWe2\n- post your location, skills and email for free\n- hiring teams read it & you may get hired\n\ndo not apply to all 5. pick himalayas + wellfound. then one yc company, then contribute\n\nyou have a high chance of getting in\n\nbookmark this & verify the company before you send your cv",
+      "created_time": "2026-12-02T19:17:00.000Z",
+      "canonical_url": "https://twitter.com/TheMaran/status/2128059158150975681",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/htahir111/status/2128178137141833900",
+      "author": "htahir111",
+      "headline": "Chapter 2 of htahir111's eval series tackles __building trust in LLM-as-judge evals__ — a meta problem for anyone using AI to grade AI outputs.",
+      "tweet_id": "42a1eba9-b6bc-81f3-9efd-d4e59da8b6f9",
+      "source_text": "Chapter 2 in the \"How to write good evals\" series. This one is a bit meta and goes in the direction of building trust in your evals. Especially evals that are themselves LLM-based. https://t.co/XdApT2xU4r",
+      "created_time": "2026-12-02T19:12:00.000Z",
+      "canonical_url": "https://twitter.com/htahir111/status/2128178137141833900",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/GowdaSanjana26/status/2127995936563470596",
+      "author": "GowdaSanjana26",
+      "headline": "OpenAI and Anthropic both __posted PM and TPM roles in the last 24 hours__ — Sanjana Gowda says pitching one product improvement in three lines beats any cover letter.",
+      "tweet_id": "42a1eba9-b6bc-81df-b350-d65acffa6df6",
+      "source_text": "OpenAI and Anthropic both posted PM and TPM roles in the last 24 hours.\n\nIf you're applying: pick one product you'd improve and write 3 lines on how. That beats a cover letter.\n\n🤖 @OpenAI\n→ Product Manager, Agent Safety — San Francisco\n→ Product Manager, Healthcare — San Francisco\n→ Product Manager, Financial Engineering — San Francisco\n→ Technical Program Manager, Global Programs, Applied AI Engineering — San Francisco\n→ Technical Program Manager, Support Delivery — San Francisco\n→ Applied AI Architect, Digital Natives — San Francisco\n→ AI Support Engineer — San Francisco\n\n🧠 @AnthropicAI\n→ Product Manager, GTM Agents — SF / Seattle / NYC\n→ Product Policy Manager, Product Risk — SF / Seattle / NYC / Boston / DC\n→ Product Policy Manager, Access Programs — SF / Seattle\n→ Success Programs Manager, Scaled Digital Success — SF / NYC\n→ Product Marketing Manager, Knowledge Work, Enterprise — San Francisco\n→ Lifecycle Marketing, https://t.co/GNlrKt9RJj Retention & Monetization — San Francisco\n\nSearch the title on LinkedIn, filter to Past 24 hours. Early applicants get read first.",
+      "created_time": "2026-12-02T19:12:00.000Z",
+      "canonical_url": "https://twitter.com/GowdaSanjana26/status/2127995936563470596",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/0xMovez/status/2128139541785792881",
+      "author": "0xMovez",
+      "headline": "Google released __10 agent design patterns for Gemini 4__ — one developer says it cut their token spend by 60% in a day.",
+      "tweet_id": "42a1eba9-b6bc-8183-ad04-e22cb0da2ddb",
+      "source_text": "holy f*ck, Google just released 10 agents design patterns for Gemini 4 Neon, Hydrogen, Carbon\n\nthis is pure f*cking gold\n\ni sent it to my Antigravity, and it already cut my token spend by 60% in a day, i beg you to do the same https://t.co/2HsAFl8lea https://t.co/KieBkUHH98",
+      "created_time": "2026-12-02T19:07:00.000Z",
+      "canonical_url": "https://twitter.com/0xMovez/status/2128139541785792881",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/noahkagan/status/2128082513172090990",
+      "author": "noahkagan",
+      "headline": "Noah Kagan shares a prompt to __let Claude audit your 2026 year__ across email, calendar, and docs — then write 2027 goals from only what worked.",
+      "tweet_id": "42a1eba9-b6bc-8151-8480-d367901fdcbd",
+      "source_text": "Save this prompt to help you create your 2027 Goals 👇\n\nHere are my 2027 goals:\n\nWord of the year: Compound\n\nWork\n- AppSumo to $X net profit\n- Originals (in-house products) to $1M ARR\n- 4 billionaire interviews\n- 52 thoughtful social posts\n\nWorkout\n- Bike FTP to 250W\n- 3,650 pushups\n\nTravel\n- Summer in Spain\n- Grandparent trip\n\nPersonal / Family\n- 52 hours of Spanish studying\n\nPaste this into Claude / ChatGPT with your email, calendar and docs connected:\n\n\"Look at everything I worked on in 2026: projects, launches, emails and meetings. For each one: what number was it supposed to move, did it move, and what did I never check? Rank what to stop, keep and finish. Then write my 2027 goals using only what worked. Create a word of the year, 4 categories (work, workout, travel and personal), max 3 things per category. Afterwards, explain how you chose each one: which data it came from, what you left out and why, and what you couldn't check.\"\n\nThe AI's explanations were as useful as the goals themselves.\n\nRun it this week, before the goal-setting posts start.",
+      "created_time": "2026-12-02T12:47:00.000Z",
+      "canonical_url": "https://twitter.com/noahkagan/status/2128082513172090990",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/hooeem/status/2128269591641997538",
+      "author": "hooeem",
+      "headline": "Someone built a Claude setup that replicates __$15k-a-year hedge fund research__ for $20 a month — with a step-by-step .md you can run in five minutes.",
+      "tweet_id": "42b1eba9-b6bc-81b2-a116-f67b9936416f",
+      "source_text": "hedge funds pay $15k a year for their research.\n\nI now get the same from a $20 plan.\n\nhere's the full setup, step by step (5 mins to save the .md's and run it): 👇 https://t.co/Tkc45wlC2G",
+      "created_time": "2026-12-03T04:52:00.000Z",
+      "canonical_url": "https://twitter.com/hooeem/status/2128269591641997538",
+      "learning_score": 2
+    },
+    {
+      "url": "https://x.com/anemll/status/2128196465331933534",
+      "author": "anemll",
+      "headline": "anemll runs __a 27B model on a 16 GB M6 Mac mini__ at 2.15 bits per weight using 100% Apple Neural Engine — iPhone support is next.",
+      "tweet_id": "42b1eba9-b6bc-810a-b370-e9cf8dd229e3",
+      "source_text": "1/4\n27B on a 16 GB M6 Mac mini. 100% Apple Neural Engine.\n\nWe ported @PrismML’s Bonsai 2.5 to VQ2 + LoRA at 2.15 bits per weight for the model body. 32K is the practical context cap on 16 GB.\n\niPhone is next. https://t.co/Jy0lsNY2Kk",
+      "created_time": "2026-12-03T04:52:00.000Z",
+      "canonical_url": "https://twitter.com/anemll/status/2128196465331933534",
+      "learning_score": 2
+    },
+    {
+      "url": "https://x.com/victormustar/status/2128195703360934099",
+      "author": "victormustar",
+      "headline": "Apple released __dStreamer on Hugging Face__, a speculative decoding approach that drafts tokens from the main model's own KV cache — no separate draft model required.",
+      "tweet_id": "42b1eba9-b6bc-81ba-8b62-ca656d3b06bd",
+      "source_text": "Apple drops dStreamer on Hugging Face 💥\n\nquite interesting: a speculative decoding trick with no separate draft model (base: Qwen3-4B).\n\na tiny adapter reads the main model's KV cache, drafts a batch of tokens in one shot, then the model verifies. So it should be the same output but faster (runs on vLLM and Apple silicon)\n\nhttps://t.co/PZTSyc0Fsx",
+      "created_time": "2026-12-03T04:47:00.000Z",
+      "canonical_url": "https://twitter.com/victormustar/status/2128195703360934099",
+      "learning_score": 2
+    },
+    {
+      "url": "https://x.com/danysvnt/status/2128170098431086962",
+      "author": "danysvnt",
+      "headline": "One Grok bot turns __your email, calendar, and Slack into a prioritized daily list__; another scans your inbox for unclaimed refunds and double charges you never claimed.",
+      "tweet_id": "42b1eba9-b6bc-81f5-960e-e99823056deb",
+      "source_text": "The 10 Grok Bots I'd set up first if I was starting from zero today\n\nIf a friend asked me which ones are worth adding, I'd send these 10 (out of 5,000+ I went through)\n\nOne turns your email, calendar and Slack into a short list for today, with why each thing matters and where it came from. Another digs through your inbox and bills for refunds, double charges and credits you never claimed\n\n6 are official templates and 4 are community bots you won't find in the official gallery. Each one takes a click to add\n\nAll 10 links in the reply",
+      "created_time": "2026-12-03T03:42:00.000Z",
+      "canonical_url": "https://twitter.com/danysvnt/status/2128170098431086962",
+      "learning_score": 2
+    },
+    {
+      "url": "https://x.com/twid/status/2128262859343999402",
+      "author": "twid",
+      "headline": "A former Apple designer says the slide their managers called \"amateurish\" — showing __memory, bandwidth, and model size per Apple device class__ — became the most-reposted one on LinkedIn.",
+      "tweet_id": "42b1eba9-b6bc-81ad-9df7-d0c9ed37b014",
+      "source_text": "One of the last things I did at Apple, about seven months ago, was ship an \"AI and Apple at Work\" keynote deck. I pushed hard for one slide that showed memory, bandwidth, and model size for each Apple device class. It made a complex topic easy to digest at a glance.\n\nMy direct manager hated it. Said no one wanted to see that many numbers on one slide. Called me amateurish and a bad designer.\n\nHis boss, my director, hated it too. Said it wasn't relevant, kept wanting to add rows for what you could do with each model size while cutting the technical detail. Said I didn't understand business customers.\n\nWe went around and around and around, but eventually I won and we shipped my version.\n\nWhich slide gets posted again and again to LinkedIn when people see it presented? Yep, that one. 😃",
+      "created_time": "2026-12-03T02:32:00.000Z",
+      "canonical_url": "https://twitter.com/twid/status/2128262859343999402",
+      "learning_score": 2
+    }
+  ],
+  "community_headlines": [
+    {
+      "url": "https://twitter.com/SemiAnalysis_/status/2128294227326926985",
+      "author": "tosh",
+      "item_id": "hn:50742657",
+      "headline": "Claude Ultra and Google AI Ultra appear to be worth __more than $10k/month at API-equivalent prices__, according to a new SemiAnalysis breakdown.",
+      "subreddit": null,
+      "source_text": "Claude Ultra, Google AI Ultra are worth more than $10k a month at API prices",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-03T08:39:41+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://twitter.com/SemiAnalysis_/status/2128294227326926985",
+      "learning_score": 3
+    },
+    {
+      "url": "https://www.reddit.com/r/singularity/comments/1y7dknw/find_out_if_the_girl_youre_dating_online_is/",
+      "author": "adererror",
+      "item_id": "hn:50742569",
+      "headline": "An AI avatar visibly breaks when prompted to __repeat the letter \"A\" a hundred times__, revealing how shallow the coherence layer runs.",
+      "subreddit": null,
+      "source_text": "AI avatar glitches when asked to repeat \"A\" 100 times [video]",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-03T08:31:01+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://reddit.com/r/singularity/comments/1y7dknw/find_out_if_the_girl_youre_dating_online_is",
+      "learning_score": 3
+    },
+    {
+      "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+      "author": "nonadhocproblem",
+      "item_id": "hn:50742379",
+      "headline": "misa77 claims its decompression algorithm is __up to 3x faster than zstd__ while also achieving better compression ratios.",
+      "subreddit": null,
+      "source_text": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-03T08:07:51+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+      "learning_score": 3
+    },
+    {
+      "url": "https://blog.cr.yp.to/20251123-dodging.html#",
+      "author": "cowlevel",
+      "item_id": "hn:50742242",
+      "headline": "D.J. Bernstein is back with __part 3 of his NSA and IETF series__, dissecting how the agency shapes cryptographic standards from inside.",
+      "subreddit": null,
+      "source_text": "NSA and IETF, part 3 (2025)",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-03T07:52:09+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://blog.cr.yp.to/20251123-dodging.html",
+      "learning_score": 3
+    },
+    {
+      "url": "https://getqashield.com/blog/why-sites-break-at-3am",
+      "author": "milivojj",
+      "item_id": "hn:50742209",
+      "headline": "QA-Shield runs __nightly website checks that explain what broke in plain English__ — catching 3am regressions before your users do.",
+      "subreddit": null,
+      "source_text": "QA-Shield – nightly website checks that explain what broke in plain English",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-03T07:47:12+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://getqashield.com/blog/why-sites-break-at-3am",
+      "learning_score": 3
+    },
+    {
+      "url": "https://www.reddit.com/r/aigamedev/comments/1yb7o7a/i_rewrote_blender_to_11mb_in_rust_800x_smaller/",
+      "author": "KuhlMensch",
+      "item_id": "hn:50742681",
+      "headline": "A Rust rewrite of Blender comes in at __800x smaller and 50x faster__ than the original, using 100x less RAM.",
+      "subreddit": null,
+      "source_text": "Rust rewrite of Blender: ~800x smaller, over 50x faster, 100x less RAM",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-03T08:42:12+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://reddit.com/r/aigamedev/comments/1yb7o7a/i_rewrote_blender_to_11mb_in_rust_800x_smaller",
+      "learning_score": 2
+    },
+    {
+      "url": "https://medium.com/@meyborg/determinism-is-autocomplete-068269cd1e9d",
+      "author": "Meyborg",
+      "item_id": "hn:50742644",
+      "headline": "One essayist makes the case that __determinism is just autocomplete__, asking what remains of intelligence once you accept it.",
+      "subreddit": null,
+      "source_text": "If free will is an illusion, what's left of intelligence?",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-03T08:38:24+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://medium.com/@meyborg/determinism-is-autocomplete-068269cd1e9d",
+      "learning_score": 2
+    },
+    {
+      "url": "https://peng.fyi/post/unused-virtual-memory-can-use-physical-memory/",
+      "author": "pengubco",
+      "item_id": "hn:50742628",
+      "headline": "A Go deep-dive explains why __untouched slices still end up in physical memory__ when GOMEMLIMIT is in play.",
+      "subreddit": null,
+      "source_text": "Why untouched Go slices can end up in physical memory more often with GOMEMLIMIT",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-03T08:36:07+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://peng.fyi/post/unused-virtual-memory-can-use-physical-memory",
+      "learning_score": 2
+    },
+    {
+      "url": "https://labs.scale.com/blog/rsi-bench",
+      "author": "matt_d",
+      "item_id": "hn:50742522",
+      "headline": "Scale AI's __RSI Bench__ is a new benchmark for measuring whether AI agents can meaningfully bootstrap their own self-improvement.",
+      "subreddit": null,
+      "source_text": "RSI Bench: Measuring Whether AI Agents Can Improve Themselves",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-03T08:25:16+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://labs.scale.com/blog/rsi-bench",
+      "learning_score": 2
+    },
+    {
+      "url": "https://github.com/grfdsasdvef/awesome-ebpf-linux-tracing",
+      "author": "snowdensay",
+      "item_id": "hn:50742460",
+      "headline": "eBPF meets XDP in a __production Linux kernel tracing toolkit__ that handles the sharp edges most tutorials skip.",
+      "subreddit": null,
+      "source_text": "Show HN: Production eBPF and XDP Tracing Toolkit for Linux Kernel Performance",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-03T08:16:28+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://github.com/grfdsasdvef/awesome-ebpf-linux-tracing",
+      "learning_score": 2
+    },
+    {
+      "url": "https://github.com/davedx/mlx-tachyon",
+      "author": "davedx",
+      "item_id": "hn:50742456",
+      "headline": "mlx-tachyon brings __up to 211% faster matrix multiplication__ to Apple Silicon M-series chips.",
+      "subreddit": null,
+      "source_text": "Up to 211% faster matrix multiplication on modern Apple Silicon",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-03T08:16:05+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://github.com/davedx/mlx-tachyon",
+      "learning_score": 2
+    },
+    {
+      "url": "https://salt.security/blog/registered-is-not-trusted-one-click-account-takeovers-through-mcp-oauth",
+      "author": "ynvb",
+      "item_id": "hn:50742411",
+      "headline": "A registered-but-not-trusted OAuth flaw in MCP servers makes __one-click account takeovers__ trivially easy, Salt Security found.",
+      "subreddit": null,
+      "source_text": "A common flaw in MCP server authentication may allow account takeovers",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-03T08:10:43+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://salt.security/blog/registered-is-not-trusted-one-click-account-takeovers-through-mcp-oauth",
+      "learning_score": 2
+    }
+  ],
+  "dev_headlines": [
+    {
+      "headline": "__v2.1.334__",
+      "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21334",
+      "tag": "Release",
+      "source": "Claude Code Changelog"
+    },
+    {
+      "headline": "__AI reveals why deadly brain cancer may be so difficult to stop__",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261129014723.htm",
+      "tag": "Release",
+      "source": "Science Daily"
+    },
+    {
+      "headline": "__Yale scientists develop brain-computer interface that lets you play video games with your mind__",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128193140.htm",
+      "tag": "Release",
+      "source": "Science Daily"
+    }
+  ],
+  "human_items": [],
+  "build_meta": {
+    "generated_at": "2026-12-03T09:02:28.332641+00:00",
+    "source_window_hours": 24,
+    "use_sent": false,
+    "source": "sent_snapshot",
+    "cluster_log": [
+      {
+        "ids": [
+          11321
+        ],
+        "reason": "Standalone archival collection on Warren Buffett's management philosophy; no other candidate covers this topic.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11307
+        ],
+        "reason": "Standalone OpenAI research report on frontier model adoption patterns in business; no other candidate covers this data.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11289
+        ],
+        "reason": "Unique event about OpenAI reversing its API cutoff of Cursor/Grok Build after striking a deal with SpaceX; no other candidate covers this.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11301
+        ],
+        "reason": "Standalone report on Amazon's Ergo open-weight model release plus brief mentions of Meta and Google news; no other candidate covers the Ergo launch.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11302
+        ],
+        "reason": "Standalone Google product announcement about Gemini 4 Live voice model; no other candidate covers this specific launch.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11308
+        ],
+        "reason": "Standalone OpenAI case study about a specific customer's use of the Dots product; distinct from the Dots pricing news in 11304.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11290
+        ],
+        "reason": "Standalone event: Senator Sanders' floor speech declaring AI a national emergency; references prior events but is a distinct political action.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11303
+        ],
+        "reason": "Standalone Meta policy change on AI content labeling; no other candidate covers this.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11291
+        ],
+        "reason": "Standalone cybersecurity event about an autonomous AI hacker targeting Perplexity; no other candidate covers this incident.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11304
+        ],
+        "reason": "Standalone OpenAI pricing and availability change for Dots; distinct from the Dots case study in 11308.",
+        "badge_count": 1,
+        "is_update": false
+      }
+    ],
+    "snapshot_meta": {
+      "created_by": "send_daily_email",
+      "send_mode": "production",
+      "send_started_at": "2026-12-03T09:03:11.797857",
+      "send_completed_at": "2026-12-03T09:03:17.852975",
+      "event_name": "schedule",
+      "github_run_id": "47069081778",
+      "github_run_attempt": "1",
+      "force_send": false,
+      "send_reason": ""
+    }
+  },
+  "content_hash": "55412f065ff71b275e6fd3753a058f767667b429b83e8532c08e9484606c7eb2"
+}
