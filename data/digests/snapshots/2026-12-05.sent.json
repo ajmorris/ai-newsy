@@ -1,0 +1,579 @@
+{
+  "schema_version": "digest-json-v1",
+  "digest_date": "2026-12-05",
+  "issue_id": "20261205",
+  "subject_line": "ISSUE 61205 · 5 STORIES · 11 MIN READ",
+  "intro": "Nvidia is in full crisis mode today — a bombshell SEC filing reveals the company's own board blaming senior leadership for failing to set the right tone, while President Trump's vocal defense of CEO Jensen Huang is complicated by his own tens of millions in Nvidia trades. Beyond the Nvidia drama, it's a day of massive bets and sobering reality checks across the industry: TSMC is pouring another $100 billion into its Arizona campus, OpenAI's revenue growth has hit a wall at $50 billion despite new model launches, and a startup CEO is making the case that the entire self-driving industry got it wrong.",
+  "article_count": 5,
+  "stories": [
+    {
+      "id": 11383,
+      "source": "TechCrunch AI",
+      "title": "Nvidia SEC Filing Blames Senior Leaders, Reveals Broader Internal Probe",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Nvidia filed a late 10-Q with the SEC disclosing that its board is still investigating CEO Jensen Huang's affair with a former Megaspeed executive and a separate probe into former sales head Ajay Puri's relationship with a Super Micro Computer executive. The company blamed senior management for failing to set an 'appropriate tone at the top,' revealed that conflict-of-interest disclosures were not properly made, internal hotline reports were not escalated, and warned investors not to rely on prior assessments of its financial controls. Nvidia said it is re-evaluating certain controlled product shipments.",
+      "opinion": "The filing's admission of material weaknesses in internal controls and the expansion of investigations beyond Huang to other executives signals that Nvidia's governance problems run deeper than a single affair, and could carry serious financial and legal consequences.",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-8.48.32-AM.png?resize=1200,796",
+      "published_at": "2026-12-05T01:29:08+00:00",
+      "fetched_at": "2026-12-05T16:08:15.606631+00:00",
+      "cluster": {
+        "sources": [
+          {
+            "id": 11383,
+            "source": "TechCrunch AI",
+            "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+            "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+          }
+        ],
+        "badge_count": 1,
+        "conflicts": [],
+        "is_update": true,
+        "reason": "Nvidia SEC filing revealing board investigation details and internal control failures is a distinct new disclosure in the ongoing Huang/Megaspeed scandal."
+      }
+    },
+    {
+      "id": 11389,
+      "source": "The Verge AI",
+      "title": "Trump Backs Nvidia's Huang Despite Senate Grilling, but Financial Ties Raise Questions",
+      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "President Trump publicly stood by Nvidia CEO Jensen Huang after his two-day Senate Banking Committee testimony, saying he saw 'nothing criminal,' despite telling the New York Times one day earlier that Republicans should 'do whatever they want' in questioning Huang. Trump has reportedly bought or sold Nvidia shares on at least 103 occasions since returning to office, with transactions worth between $27 million and $97.5 million. Nvidia stock dropped after Huang briefly resigned in mid-November and surged after his reinstatement.",
+      "opinion": "Trump's contradictory statements and substantial personal Nvidia trading activity create a glaring conflict-of-interest optics problem that may intensify rather than quiet the political scrutiny around Huang.",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2297774940.jpg?quality=90&strip=all&crop=0%2C12.22929670334%2C100%2C75.541406593319&w=1200",
+      "published_at": "2026-12-04T18:45:03+00:00",
+      "fetched_at": "2026-12-05T16:08:25.130859+00:00",
+      "cluster": {
+        "sources": [
+          {
+            "id": 11389,
+            "source": "The Verge AI",
+            "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+            "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth"
+          }
+        ],
+        "badge_count": 1,
+        "conflicts": [],
+        "is_update": true,
+        "reason": "Trump's public stance on Huang after the Senate hearings is a distinct political event in the ongoing Nvidia scandal, separate from the SEC filing."
+      }
+    },
+    {
+      "id": 11384,
+      "source": "TechCrunch AI",
+      "title": "OpenAI Revenue Stalls at $50B Annualized Rate as New Models Launch with Billing Error",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "OpenAI's annualized revenue has plateaued at approximately $50 billion as of late November 2026, showing no growth over two months and falling short of projections. New flagship models GPT-6.2 Astra and Sol launched November 17 with a billing error that incorrectly discounted usage for most subscribers; after correction, users now hit usage limits 40% and 25% faster respectively. CFO Sarah Friar claimed a $3 billion annualized ad revenue run rate based on Cyber Monday but cautioned against extrapolating. OpenAI retains over $130 billion on its balance sheet and is seeking an additional $20–30 billion in funding but has not returned to the IPO process.",
+      "opinion": "A revenue plateau at $50 billion is still enormous but raises questions about whether OpenAI can sustain the growth narrative needed to justify its valuation, especially with an IPO looming and substantial debt to disclose.",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2197366846.jpg?resize=1200,800",
+      "published_at": "2026-12-05T00:14:47+00:00",
+      "fetched_at": "2026-12-05T16:08:16.206541+00:00"
+    },
+    {
+      "id": 11385,
+      "source": "TechCrunch AI",
+      "title": "TSMC Commits Additional $100B to Arizona Chip Campus, Bringing Total to $265B",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "TSMC announced an additional $100 billion investment in its Arizona chip-making campus, bringing total investment to $265 billion since 2020. CEO C.C. Wei made the announcement at a groundbreaking for the fifth wafer factory. Apple's Tim Cook, AMD's Lisa Su, Broadcom's Hock Tan, and Qualcomm's Cristiano Amon attended, though Nvidia CEO Jensen Huang was notably absent. The expansion reflects surging global demand for advanced semiconductors.",
+      "opinion": "The sheer scale of TSMC's Arizona commitment—now $265 billion—represents a historic shift in semiconductor manufacturing geography, though execution risks and cost overruns at this scale remain significant.",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/TSMC-Wei-Getty.jpg?resize=1200,788",
+      "published_at": "2026-12-04T22:07:35+00:00",
+      "fetched_at": "2026-12-05T16:08:16.708246+00:00"
+    },
+    {
+      "id": 11388,
+      "source": "The Verge AI",
+      "title": "Odyssey CEO Says Video-Trained 'World Models' Could Unlock a Robotic Revolution",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Odyssey CEO Oliver Cameron, a former self-driving car executive, argues on the Decoder podcast that the self-driving industry took the wrong approach with narrow systems and that 'world models' trained on vast video data could control robots and mechanical devices more effectively. The conversation covers the growing market for video training data at $100/hour, safety concerns for home robots, compute architecture decisions, the geopolitical challenge of most robots being manufactured in China, and speculation about computing's future.",
+      "opinion": "The analogy between LLMs scaling on text and world models scaling on video is compelling, but the gap between impressive demos and reliable real-world robot behavior remains large and largely unaddressed.",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Odyssey_Oliver-Cameron.jpg?quality=90&strip=all&crop=0%2C10.711631919237%2C100%2C78.576736161526&w=1200",
+      "published_at": "2026-12-05T15:00:00+00:00",
+      "fetched_at": "2026-12-05T16:08:24.761103+00:00"
+    }
+  ],
+  "sections": [
+    {
+      "name": "Business, Deals & Funding",
+      "articles": [
+        {
+          "id": 11383,
+          "source": "TechCrunch AI",
+          "title": "Nvidia SEC Filing Blames Senior Leaders, Reveals Broader Internal Probe",
+          "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Nvidia filed a late 10-Q with the SEC disclosing that its board is still investigating CEO Jensen Huang's affair with a former Megaspeed executive and a separate probe into former sales head Ajay Puri's relationship with a Super Micro Computer executive. The company blamed senior management for failing to set an 'appropriate tone at the top,' revealed that conflict-of-interest disclosures were not properly made, internal hotline reports were not escalated, and warned investors not to rely on prior assessments of its financial controls. Nvidia said it is re-evaluating certain controlled product shipments.",
+          "opinion": "The filing's admission of material weaknesses in internal controls and the expansion of investigations beyond Huang to other executives signals that Nvidia's governance problems run deeper than a single affair, and could carry serious financial and legal consequences.",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-8.48.32-AM.png?resize=1200,796",
+          "published_at": "2026-12-05T01:29:08+00:00",
+          "fetched_at": "2026-12-05T16:08:15.606631+00:00",
+          "cluster": {
+            "sources": [
+              {
+                "id": 11383,
+                "source": "TechCrunch AI",
+                "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+                "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+              }
+            ],
+            "badge_count": 1,
+            "conflicts": [],
+            "is_update": true,
+            "reason": "Nvidia SEC filing revealing board investigation details and internal control failures is a distinct new disclosure in the ongoing Huang/Megaspeed scandal."
+          }
+        },
+        {
+          "id": 11389,
+          "source": "The Verge AI",
+          "title": "Trump Backs Nvidia's Huang Despite Senate Grilling, but Financial Ties Raise Questions",
+          "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "President Trump publicly stood by Nvidia CEO Jensen Huang after his two-day Senate Banking Committee testimony, saying he saw 'nothing criminal,' despite telling the New York Times one day earlier that Republicans should 'do whatever they want' in questioning Huang. Trump has reportedly bought or sold Nvidia shares on at least 103 occasions since returning to office, with transactions worth between $27 million and $97.5 million. Nvidia stock dropped after Huang briefly resigned in mid-November and surged after his reinstatement.",
+          "opinion": "Trump's contradictory statements and substantial personal Nvidia trading activity create a glaring conflict-of-interest optics problem that may intensify rather than quiet the political scrutiny around Huang.",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2297774940.jpg?quality=90&strip=all&crop=0%2C12.22929670334%2C100%2C75.541406593319&w=1200",
+          "published_at": "2026-12-04T18:45:03+00:00",
+          "fetched_at": "2026-12-05T16:08:25.130859+00:00",
+          "cluster": {
+            "sources": [
+              {
+                "id": 11389,
+                "source": "The Verge AI",
+                "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+                "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth"
+              }
+            ],
+            "badge_count": 1,
+            "conflicts": [],
+            "is_update": true,
+            "reason": "Trump's public stance on Huang after the Senate hearings is a distinct political event in the ongoing Nvidia scandal, separate from the SEC filing."
+          }
+        },
+        {
+          "id": 11384,
+          "source": "TechCrunch AI",
+          "title": "OpenAI Revenue Stalls at $50B Annualized Rate as New Models Launch with Billing Error",
+          "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "OpenAI's annualized revenue has plateaued at approximately $50 billion as of late November 2026, showing no growth over two months and falling short of projections. New flagship models GPT-6.2 Astra and Sol launched November 17 with a billing error that incorrectly discounted usage for most subscribers; after correction, users now hit usage limits 40% and 25% faster respectively. CFO Sarah Friar claimed a $3 billion annualized ad revenue run rate based on Cyber Monday but cautioned against extrapolating. OpenAI retains over $130 billion on its balance sheet and is seeking an additional $20–30 billion in funding but has not returned to the IPO process.",
+          "opinion": "A revenue plateau at $50 billion is still enormous but raises questions about whether OpenAI can sustain the growth narrative needed to justify its valuation, especially with an IPO looming and substantial debt to disclose.",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2197366846.jpg?resize=1200,800",
+          "published_at": "2026-12-05T00:14:47+00:00",
+          "fetched_at": "2026-12-05T16:08:16.206541+00:00"
+        },
+        {
+          "id": 11385,
+          "source": "TechCrunch AI",
+          "title": "TSMC Commits Additional $100B to Arizona Chip Campus, Bringing Total to $265B",
+          "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "TSMC announced an additional $100 billion investment in its Arizona chip-making campus, bringing total investment to $265 billion since 2020. CEO C.C. Wei made the announcement at a groundbreaking for the fifth wafer factory. Apple's Tim Cook, AMD's Lisa Su, Broadcom's Hock Tan, and Qualcomm's Cristiano Amon attended, though Nvidia CEO Jensen Huang was notably absent. The expansion reflects surging global demand for advanced semiconductors.",
+          "opinion": "The sheer scale of TSMC's Arizona commitment—now $265 billion—represents a historic shift in semiconductor manufacturing geography, though execution risks and cost overruns at this scale remain significant.",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/TSMC-Wei-Getty.jpg?resize=1200,788",
+          "published_at": "2026-12-04T22:07:35+00:00",
+          "fetched_at": "2026-12-05T16:08:16.708246+00:00"
+        },
+        {
+          "id": 11388,
+          "source": "The Verge AI",
+          "title": "Odyssey CEO Says Video-Trained 'World Models' Could Unlock a Robotic Revolution",
+          "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Odyssey CEO Oliver Cameron, a former self-driving car executive, argues on the Decoder podcast that the self-driving industry took the wrong approach with narrow systems and that 'world models' trained on vast video data could control robots and mechanical devices more effectively. The conversation covers the growing market for video training data at $100/hour, safety concerns for home robots, compute architecture decisions, the geopolitical challenge of most robots being manufactured in China, and speculation about computing's future.",
+          "opinion": "The analogy between LLMs scaling on text and world models scaling on video is compelling, but the gap between impressive demos and reliable real-world robot behavior remains large and largely unaddressed.",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Odyssey_Oliver-Cameron.jpg?quality=90&strip=all&crop=0%2C10.711631919237%2C100%2C78.576736161526&w=1200",
+          "published_at": "2026-12-05T15:00:00+00:00",
+          "fetched_at": "2026-12-05T16:08:24.761103+00:00"
+        }
+      ]
+    }
+  ],
+  "tweet_headlines": [
+    {
+      "url": "https://x.com/beamnxw/status/2128957012197441573",
+      "author": "beamnxw",
+      "headline": "A free guide breaks down __the architecture of Pi, OpenCode, Hermes, and OpenClaw__ with 30+ visuals and instructions for building your own agent stack.",
+      "tweet_id": "42d1eba9-b6bc-8108-988a-f252fe4cf1e4",
+      "source_text": "grab this ridiculously detailed guide to AI agent harnesses\n\n30+ visuals breaking down and comparing the architecture of Pi, OpenCode, Hermes and OpenClaw. completely FREE\n\nsave this, then read how to build your own AI agent stack, tools and memory ↓ https://t.co/ItAAAFrAaR https://t.co/xZd8STEF77",
+      "created_time": "2026-12-05T14:42:00.000Z",
+      "canonical_url": "https://twitter.com/beamnxw/status/2128957012197441573",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/oatmilkbuilds/status/2128950863360303554",
+      "author": "oatmilkbuilds",
+      "headline": "oatmilkbuilds shares __8 free prompts for a multi-bot content workflow__ — one director, one job per bot, a shared doc every agent reads, and a morning trigger that fires the chain.",
+      "tweet_id": "42d1eba9-b6bc-81b9-b746-d761b978907b",
+      "source_text": "i probably shouldn't be giving these prompts out for free but here's all 8\n\n>map your workflow before you build a single bot\n>one content director that runs the rest\n>one job per bot, with a handoff to the next one\n>one shared doc every bot reads\n>one morning routine that starts the whole chain\n>a weekly analytics prompt that feeds the next batch\n>+ the rule that keeps the final yes with you\n\ncopy + paste them in order, the full guide's quoted below or tag bot in the comments",
+      "created_time": "2026-12-05T14:02:00.000Z",
+      "canonical_url": "https://twitter.com/oatmilkbuilds/status/2128950863360303554",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/ericosiu/status/2128927593927753985",
+      "author": "ericosiu",
+      "headline": "Eric Siu laid out the __8 rules running his AI SDR__: a 0.55 confidence floor, rival-ad triggers, and a draft-with-research loop you approve before anything sends.",
+      "tweet_id": "42d1eba9-b6bc-8125-b0ae-d9a79fa33bb2",
+      "source_text": "If you sell for your own company, prospecting is the work you keep meaning to get to after everything else: open a profile, work out the company, check the CRM, find a reason, write the email, then do it again.\n\nNow our AI SDR does that work and hands me a draft with the research beside it, and I approve before anything goes out.\n\nThese are the 8 rules, and you can copy them into whatever agent runs your prospecting:\n\n1. ICP: we write who we sell to in five fields, and the last one is who we never contact.\n2. Floor: if confidence is under 0.55, the lead holds until a person looks.\n3. Look-alikes: start from closed-won customers, ex-customers and leads who fit.\n4. Rival ads: anyone who liked or commented on a competitor's ad in the last 14 days gets a fit check.\n5. Stalled deals: I see 3 a day at most, and only with a dated reason to reach out.\n6. DMs: Hot, Maybe or Drop, with one reason for each.\n7. Approval: I approve every send. It's about 15 a day right now.\n8. Inbound: leads that fit get a call within 60 seconds, and $10k+ budgets go to a person.\n\nOn Wednesday, Dec 9 I'll show you how we set this up, and you'll leave with:\n\n1. What an AI SDR is, and where a person reviews the work.\n2. Our workflow step by step, with one company name turned into a draft on screen. Bring a company you want to reach.\n3. Our LinkedIn Intent prompt, plus the free Outreach Agent and Speed-to-Lead bots to copy.\n4. How to build a first version for your own team.\n\nThe registration link is below! 👇",
+      "created_time": "2026-12-05T02:42:00.000Z",
+      "canonical_url": "https://twitter.com/ericosiu/status/2128927593927753985",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/danshipper/status/2128932460205388143",
+      "author": "danshipper",
+      "headline": "Dan Shipper makes the case for __DSPy over hand-rewritten prompts__ — give it examples and a scoring function and it writes the prompts for you each time a model changes.",
+      "tweet_id": "42d1eba9-b6bc-81db-8117-cbd3132acefc",
+      "source_text": "if you're rewriting your prompts by hand every time a new model comes out, try DSPy\n\nyou give it examples and a way to score the results and it writes the prompts for you\n\n@hammer_mt who runs evals at @every wrote the ultimate guide:\nhttps://t.co/JBIM53mxyN",
+      "created_time": "2026-12-05T01:27:00.000Z",
+      "canonical_url": "https://twitter.com/danshipper/status/2128932460205388143",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/Saboo_Shubham_/status/2128933361783918864",
+      "author": "Saboo_Shubham_",
+      "headline": "Guillermo Rauch says there's __very little Gemini 4 Neon paired with v0 can't do__ — tip: hand it a design.md and it nails the frontend.",
+      "tweet_id": "42d1eba9-b6bc-8130-ab96-cb6a8319d8d3",
+      "source_text": "Gemini 4 Neon is everywhere.\n\nVercel CEO: \"I have found very, very little Gemini 4 Neon + https://t.co/9AZd92aCrX can't do\"\n\nHis tip: give it a design.md and it nails the frontend.\n\nIf you don't know yet, here's a cool open-source design repository: https://t.co/J59cCtGF2h https://t.co/OBCmQR0Lsg",
+      "created_time": "2026-12-05T00:37:00.000Z",
+      "canonical_url": "https://twitter.com/Saboo_Shubham_/status/2128933361783918864",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/_vmlops/status/2128705915960611106",
+      "author": "_vmlops",
+      "headline": "Anthropic's __30-page agent-building playbook__ covers single vs. multi-agent setups, supervisor patterns, and real production numbers from Coinbase and Tines.",
+      "tweet_id": "42d1eba9-b6bc-8143-b343-d24f8875dc4b",
+      "source_text": "ANTHROPIC'S 30-PAGE PLAYBOOK ON HOW TO ACTUALLY BUILD AI AGENTS \n\nsingle agent vs multi-agent, supervisor setups, workflows, skills and mcp, plus real production numbers from coinbase and tines\n\nbookmark this before you build your next agent 🔖 https://t.co/HsnrCn1VIJ",
+      "created_time": "2026-12-05T00:37:00.000Z",
+      "canonical_url": "https://twitter.com/_vmlops/status/2128705915960611106",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/WillStrategist/status/2128905186085413201",
+      "author": "WillStrategist",
+      "headline": "WillStrategist ran __6,187 X posts from 108 top creators__ through GrokBot over 7 years, surfacing 20 hook patterns — one opener alone appeared in 24 viral posts.",
+      "tweet_id": "42d1eba9-b6bc-816f-8389-c2a41e7eb578",
+      "source_text": "Just put GrokBot through hell AGAIN, reverse-engineering the viral X posts of James Clear, Sahil Bloom, Codie Sanchez, Dan Koe, and 103 other top 0.01% creators.\n\n- 6,187 X posts dissected\n- 7 years of content (2020–2026)\n- 973 viral hits\n- 20 recurring hook patterns\n\nOne deceptively simple opener (\"Nobody talks about...\" / \"No one tells you...\") appeared in 24 viral posts.\n\nThat's just page 1 of 20.\n\nI've condensed thousands of posts' worth of research into 20 cheat sheets with 40 real viral tweets and 20 plug-and-play templates.\n\nMy GrokBot is probably filing for workers' compensation at this point.😱\n\nSteal shamelessly (or feed these to your AI or GrokBot):",
+      "created_time": "2026-12-05T14:42:00.000Z",
+      "canonical_url": "https://twitter.com/WillStrategist/status/2128905186085413201",
+      "learning_score": 2
+    },
+    {
+      "url": "https://x.com/HeyYoGB/status/2129159855403590052",
+      "author": "HeyYoGB",
+      "headline": "HeyYoGB's walkthrough for __turning GrokBot into a client's social media manager__: feed it their voice and examples, have it draft from real experience, and you approve the schedule.",
+      "tweet_id": "42d1eba9-b6bc-8188-ac5f-f2d5aac4cccb",
+      "source_text": "how to make grokbot your social media manager\n\nfirst, feed it the offer, the audience, the voice guide, and examples of posts the client has already approved.\n\nthen give it three jobs:\n\n- find the questions their audience is asking\n- turn the best ones into drafts grounded in the client’s real experience\n- review what’s already been published so each new batch improves\n\nsave everything in the client’s workspace with source links and a clear review status.\n\nyou review the drafts and approve the schedule.\n\nstart with one client for one week. Get that working before you add more accounts.",
+      "created_time": "2026-12-05T14:32:00.000Z",
+      "canonical_url": "https://twitter.com/HeyYoGB/status/2129159855403590052",
+      "learning_score": 2
+    },
+    {
+      "url": "https://x.com/AlexFinn/status/2129033908729835874",
+      "author": "AlexFinn",
+      "headline": "Alex Finn argues __running Opus 4.8 locally on any laptop__ has made building any product or business accessible to anyone with a computer and minimal RAM.",
+      "tweet_id": "42d1eba9-b6bc-8196-be77-cb804943dd53",
+      "source_text": "Unlimited Opus 4.8. On your laptop.\n\nPrivate super intelligence almost everyone in the world can run\n\nDo you understand the impact of this?\n\nNow ANYONE can build any product or business they can think of\n\nSuccess 100% democratized for all.\n\nAs long as you have a computer with a minimal amount of memory, you're able to take any idea in your head and make it a reality\n\nWe have NEVER lived in a better time to be a builder\n\nThere's no more excuses left.",
+      "created_time": "2026-12-05T14:32:00.000Z",
+      "canonical_url": "https://twitter.com/AlexFinn/status/2129033908729835874",
+      "learning_score": 2
+    },
+    {
+      "url": "https://x.com/theabellandin/status/2129045625811468451",
+      "author": "theabellandin",
+      "headline": "Of the AI toys consumer watchdogs tested, Curio is the only one that __shows parents the full conversation transcripts__ — most competitors hide the chats entirely.",
+      "tweet_id": "42d1eba9-b6bc-8143-9740-ce58bc8d9c68",
+      "source_text": "That's a fair line to draw. I did a quick look at the ones watchdogs have tested, and I didn't find a toy that clearly passed all four. Curio's is the only one PIRG found that actually shows parents the full conversations. Miko lets you turn the chatbot off, but it doesn't show the chats. A couple of others don't let you see them at all.",
+      "created_time": "2026-12-05T14:27:00.000Z",
+      "canonical_url": "https://twitter.com/theabellandin/status/2129045625811468451",
+      "learning_score": 2
+    },
+    {
+      "url": "https://x.com/dealignai/status/2128977844722454849",
+      "author": "dealignai",
+      "headline": "One-command installs for __running Qwen4-35b on a Mac__ — no engine setup or config files — with vision and video support across 16GB to 64GB RAM configs.",
+      "tweet_id": "42d1eba9-b6bc-81a9-8dd6-f0d4ef88e7bf",
+      "source_text": "Easiest way to run Qwen4-35b on your Mac, no engine setup, no harness toml/json crap needed. Vision/video working, dflash2 from Radix included for speedups.\n\nFor 16gb Macs (10gb in RAM): https://t.co/dh4r6MiuRv\n\nFor 24gb Macs (13gb in RAM): https://t.co/SJzbdYt756\n\nFor 32gb Macs (23gb in RAM): https://t.co/dPFDwPvbb2\n\n64gb Macs+: https://t.co/HqZO8of6AH",
+      "created_time": "2026-12-05T14:27:00.000Z",
+      "canonical_url": "https://twitter.com/dealignai/status/2128977844722454849",
+      "learning_score": 2
+    },
+    {
+      "url": "https://x.com/GaoShanZkk/status/2129133352372568418",
+      "author": "GaoShanZkk",
+      "headline": "xAI's __Grok for Builders__ program is offering independent developers and open-source maintainers free Grok Ultra subscriptions worth $200/month, plus early model access.",
+      "tweet_id": "42d1eba9-b6bc-811f-b081-d7faa3d37c51",
+      "source_text": "我靠！赶紧上车薅老马的羊毛！！🤯\n\n原价 200 美金一个月的 Grok Ultra，现在直接免费申请！！\n\nGrok 刚刚推出了「Grok for Builders」开发者计划，面向独立开发者、创作者和开源项目维护者。\n\n申请通过后即可获得：\n\n→ Grok Ultra 订阅权益 \n→ Grok Build、Grok Bot 使用额度 \n→ 提前体验最新模型和功能 \n→ 直接与 Grok 官方研发团队沟通\n\n申请非常简单，填个信息表就行\n\n嫌麻烦的，直接把这条内容丢给 Grok Bot，让它帮忙申请就行了！ https://t.co/ov6fgh0c2u",
+      "created_time": "2026-12-05T14:02:00.000Z",
+      "canonical_url": "https://twitter.com/GaoShanZkk/status/2129133352372568418",
+      "learning_score": 2
+    },
+    {
+      "url": "https://x.com/Saboo_Shubham_/status/2129027528098799965",
+      "author": "Saboo_Shubham_",
+      "headline": "Antigravity's remote agents can now __browse the web and spin up swarms in the cloud__ on a schedule, keeping work running after you close your laptop.",
+      "tweet_id": "42d1eba9-b6bc-81fb-b5c7-f6daf751b603",
+      "source_text": "This is HUGE.\n\nAntigravity remote agents now browse the web, run on a schedule and spin up agent swarms in the cloud.\n\nClose your laptop. They keep working.\n\nps: Have a great weekend with /swarms y'all. https://t.co/eLwbB6Z6gQ",
+      "created_time": "2026-12-05T14:02:00.000Z",
+      "canonical_url": "https://twitter.com/Saboo_Shubham_/status/2129027528098799965",
+      "learning_score": 2
+    },
+    {
+      "url": "https://x.com/build/status/2129007832523792545",
+      "author": "build",
+      "headline": "The NSA is pushing immediate migration to post-quantum cryptography, and Build shipped an __agent that audits your codebase against NSA's six required actions__ and opens fix PRs — with $1,000 in credits for eligible teams.",
+      "tweet_id": "42d1eba9-b6bc-81c0-a239-c2b5a14eeb37",
+      "source_text": "The NSA told organizations to migrate to post-quantum cryptography immediately.\n\nWe built a custom Project to help you migrate. It orchestrates agents to rapidly audit your codebase against NSA's six actions and opens PRs for the fixes. \n\nWe're providing $1,000 in credits for eligible teams to migrate.\n\nLearn more and try now: https://t.co/vu3R7886aI",
+      "created_time": "2026-12-05T02:47:00.000Z",
+      "canonical_url": "https://twitter.com/build/status/2129007832523792545",
+      "learning_score": 2
+    },
+    {
+      "url": "https://x.com/PRAKHARPANDEY31/status/2128851843551793628",
+      "author": "PRAKHARPANDEY31",
+      "headline": "A roundup of __AI startups currently hiring remotely__ — ElevenLabs, Supabase, Sourcegraph, Nous Research, and a dozen more all have open roles.",
+      "tweet_id": "42d1eba9-b6bc-8102-ad85-ee29e8568987",
+      "source_text": "AI  startups which is hiring for remote roles.\nBookmark this :)\n\nTemporal — https://t.co/R5dKVFllKU\nSardine — https://t.co/rSWP5lM2NK\nArmada — https://t.co/8hTZgDxY2T\nNetomi — https://t.co/Ng3YKBvmsd\nPhaidra — https://t.co/8PtuvgbOzY\nOverjet — https://t.co/34qCjY2kfw\nCoder — https://t.co/QTnaCrIBmX\n\nalso if you are looking for job and internship try https://t.co/IC1VvuqJoz (10k+ jobs openings for free )\n\nSourcegraph — https://t.co/YI2itAFUbv\nGlia — https://t.co/dKXak9JJoG\nPearl — https://t.co/XEItsjcvCj\nGrafana Labs — https://t.co/iHnq7TQF6Z\nQventus — https://t.co/QclIEG7MPU\nElevenLabs — https://t.co/PCTlgSg1iC\n7AI — https://t.co/ZI30x8nUxN\nSupabase — https://t.co/O1kMtA223Q\nDropzone AI — https://t.co/HAMaEWuwSU\nNous Research — https://t.co/d5oe4E34Tp\nClickHouse — https://t.co/5LrEQJmTQS\nDeepgram — https://t.co/vBsSntWRWY\nOwner. com — https://t.co/cipELHvrUI\nLILT — https://t.co/fox24XAGrH\nProlific — https://t.co/UXw9e1VHda\nCohere — https://t.co/xUpawkt7kF\nn8n — https://t.co/RI8LnYINnw\n\nLike & repost to help someone find their next remote opportunity!",
+      "created_time": "2026-12-05T02:47:00.000Z",
+      "canonical_url": "https://twitter.com/PRAKHARPANDEY31/status/2128851843551793628",
+      "learning_score": 2
+    },
+    {
+      "url": "https://x.com/StudentOffersHQ/status/2128988972453974518",
+      "author": "StudentOffersHQ",
+      "headline": "Grok is giving builders its __$200/month Ultra plan for free__, with early model access and a direct line to the team — devs, open source maintainers, and creators can apply now.",
+      "tweet_id": "42d1eba9-b6bc-8138-8fe1-f4711d52e914",
+      "source_text": "Grok is giving builders its $200/month Ultra plan for free. Applications are open.\n\nAccepted builders get:\n\n→ Ultra: Grok Build, the API, Imagine, Grok Bot\n→ Early access to new models and features\n→ A direct line to the Grok team\n\nDevs, open source maintainers, creators and teams can apply. Pick Builder or Creator if you're building something.\n\nApply in about a minute (name, email, X, GitHub, work links) 👇\nhttps://t.co/oz1YJ9QjQn\n\nThey review on a rolling basis and email you if it's a fit.",
+      "created_time": "2026-12-05T01:07:00.000Z",
+      "canonical_url": "https://twitter.com/StudentOffersHQ/status/2128988972453974518",
+      "learning_score": 2
+    },
+    {
+      "url": "https://x.com/ClaudeDevs/status/2128934718662172914",
+      "author": "ClaudeDevs",
+      "headline": "Claude Code now __drafts your CLAUDE.md for you__ and lets you edit it, memory, and settings.json directly inside the desktop app.",
+      "tweet_id": "42d1eba9-b6bc-815b-8346-d876a08600c4",
+      "source_text": "We've shipped many small improvements to the Claude Code desktop app lately! Here's what's new.\n\nFirst, Claude can now draft your CLAUDE.md for you, and you can edit it right in the app, along with memory and settings.json. On paid plans, for local folders. https://t.co/IUEmwSuh9q",
+      "created_time": "2026-12-05T01:07:00.000Z",
+      "canonical_url": "https://twitter.com/ClaudeDevs/status/2128934718662172914",
+      "learning_score": 2
+    },
+    {
+      "url": "https://x.com/chrislema/status/2129008693177881027",
+      "author": "chrislema",
+      "headline": "Chris Lema's software factory shipped __380 features at one every 1.7 minutes__ using just config and a pattern library — four failures across the whole run.",
+      "tweet_id": "42d1eba9-b6bc-81e1-8301-e4097512abdf",
+      "source_text": "I'm building a software factory that can assemble an app from a definition and pattern library already built, using just some config, and occasionally, a bit of custom code.\n\nIt just produced a feature ever 1.7 minutes. For all 380.\n\nI had 4 failures. But try 5 makes me happy. https://t.co/VHUlbSrhQF",
+      "created_time": "2026-12-05T00:37:00.000Z",
+      "canonical_url": "https://twitter.com/chrislema/status/2129008693177881027",
+      "learning_score": 2
+    }
+  ],
+  "community_headlines": [
+    {
+      "url": "https://github.com/elanklatif-boop/howsure",
+      "author": "elan_l",
+      "item_id": "hn:50774701",
+      "headline": "Howsure is an open-source tool for answering the question every CI pipeline ignores: __how many automated test runs does it actually take__ to trust a flaky result.",
+      "subreddit": null,
+      "source_text": "Show HN: Howsure – how many robot tests are enough to trust the result?",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-05T15:50:54+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://github.com/elanklatif-boop/howsure",
+      "learning_score": 2
+    },
+    {
+      "url": "https://articles.59.ca/doku.php?id=em:20482030",
+      "author": "upofadown",
+      "item_id": "hn:50774647",
+      "headline": "A detailed look at whether __2048-bit RSA will hold past 2030__ — and what the migration timeline should actually look like.",
+      "subreddit": null,
+      "source_text": "2048 Bit RSA and the Year 2030",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-05T15:45:24+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://articles.59.ca/doku.php?id=em%3A20482030",
+      "learning_score": 2
+    },
+    {
+      "url": "https://github.com/XInTheDark/packvcs",
+      "author": "XInTheDark",
+      "item_id": "hn:50774602",
+      "headline": "__Packvcs__ turns Google Drive — or any rclone remote — into a serverless Git hosting backend, no server required.",
+      "subreddit": null,
+      "source_text": "Show HN: Packvcs – serverless Git remote on Google Drive/any rclone remote",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-05T15:41:04+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://github.com/XInTheDark/packvcs",
+      "learning_score": 2
+    },
+    {
+      "url": "https://www.reuters.com/business/finance/new-us-chip-curbs-prompt-tighter-bank-scrutiny-asia-ai-data-centre-financing-2026-12-04/",
+      "author": "gwu78",
+      "item_id": "hn:50774575",
+      "headline": "New US chip export controls are pushing banks to __tighten scrutiny of Asian AI data centre loans__.",
+      "subreddit": null,
+      "source_text": "New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-05T15:38:15+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://reuters.com/business/finance/new-us-chip-curbs-prompt-tighter-bank-scrutiny-asia-ai-data-centre-financing-2026-12-04",
+      "learning_score": 2
+    },
+    {
+      "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+      "author": "ClearwayLaw",
+      "item_id": "hn:50774533",
+      "headline": "An __AI-powered cyberattack on the Government of Canada__ has defence contractors questioning how exposed they are.",
+      "subreddit": null,
+      "source_text": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-05T15:34:07+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada",
+      "learning_score": 2
+    },
+    {
+      "url": "https://github.com/pinak3748/mobile-app-checks",
+      "author": "pinak3748",
+      "item_id": "hn:50774505",
+      "headline": "A free, open-source set of __Claude Code skills that surface App Store rejection risks__ before you ever hit submit.",
+      "subreddit": null,
+      "source_text": "Show HN: Free Claude Code skills that catch App Store rejections",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-05T15:30:51+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://github.com/pinak3748/mobile-app-checks",
+      "learning_score": 2
+    },
+    {
+      "url": "https://www.fastcompany.com/91653501/homebuilders-land-ai-data-centers-are-paying-more-says-acres-com-ceo",
+      "author": "gwu78",
+      "item_id": "hn:50774430",
+      "headline": "AI data centres are paying __up to 20x more than homebuilders for land__, according to the CEO of acres.com.",
+      "subreddit": null,
+      "source_text": "AI data centers are paying up to 20x more than homebuilders for land",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-05T15:23:40+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://fastcompany.com/91653501/homebuilders-land-ai-data-centers-are-paying-more-says-acres-com-ceo",
+      "learning_score": 2
+    },
+    {
+      "url": "https://github.com/gfire-sigs/gvx",
+      "author": "lemonmint",
+      "item_id": "hn:50774390",
+      "headline": "__GVX__ brings unprivileged Linux containers via gVisor to macOS, Windows, and Android — no root access needed.",
+      "subreddit": null,
+      "source_text": "Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-05T15:20:15+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://github.com/gfire-sigs/gvx",
+      "learning_score": 2
+    },
+    {
+      "url": "https://github.com/svamja/wrkpanel",
+      "author": "svamja",
+      "item_id": "hn:50774367",
+      "headline": "__Wrkpanel__ is a UI for managing multiple parallel Claude Code sessions without losing context across any of them.",
+      "subreddit": null,
+      "source_text": "Show HN: Wrkpanel – multitask Claude Code sessions with a peace of mind",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-05T15:17:13+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://github.com/svamja/wrkpanel",
+      "learning_score": 2
+    },
+    {
+      "url": "https://github.com/hozaifa1/differentiable-silicon",
+      "author": "hozaifa01",
+      "item_id": "hn:50774303",
+      "headline": "__Differentiable Silicon__ pipes neural net gradients directly into a chip device simulator, blurring the line between ML and hardware design.",
+      "subreddit": null,
+      "source_text": "Show HN: Differentiable Silicon, neural net gradients into a device simulator",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-05T15:11:22+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://github.com/hozaifa1/differentiable-silicon",
+      "learning_score": 2
+    }
+  ],
+  "dev_headlines": [],
+  "human_items": [],
+  "build_meta": {
+    "generated_at": "2026-12-05T16:16:48.769254+00:00",
+    "source_window_hours": 24,
+    "use_sent": false,
+    "source": "sent_snapshot",
+    "cluster_log": [
+      {
+        "ids": [
+          11383
+        ],
+        "reason": "Nvidia SEC filing revealing board investigation details and internal control failures is a distinct new disclosure in the ongoing Huang/Megaspeed scandal.",
+        "badge_count": 1,
+        "is_update": true
+      },
+      {
+        "ids": [
+          11389
+        ],
+        "reason": "Trump's public stance on Huang after the Senate hearings is a distinct political event in the ongoing Nvidia scandal, separate from the SEC filing.",
+        "badge_count": 1,
+        "is_update": true
+      },
+      {
+        "ids": [
+          11384
+        ],
+        "reason": "Standalone report on OpenAI's revenue plateau and financial outlook.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11385
+        ],
+        "reason": "Standalone report on TSMC's expanded Arizona investment.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11388
+        ],
+        "reason": "Standalone podcast interview about Odyssey's approach to training robots with AI world models.",
+        "badge_count": 1,
+        "is_update": false
+      }
+    ],
+    "snapshot_meta": {
+      "created_by": "send_daily_email",
+      "send_mode": "production",
+      "send_started_at": "2026-12-05T16:17:24.749340",
+      "send_completed_at": "2026-12-05T16:17:30.016555",
+      "event_name": "schedule",
+      "github_run_id": "47540145989",
+      "github_run_attempt": "1",
+      "force_send": false,
+      "send_reason": ""
+    }
+  },
+  "content_hash": "61c29a90f23ad74759939271b02d1faf4d1a8be69178e3b45ff77d7bc2b02e0b"
+}
