@@ -1,0 +1,407 @@
+{
+  "schema_version": "digest-json-v1",
+  "digest_date": "2026-12-06",
+  "issue_id": "20261206",
+  "subject_line": "ISSUE 61206 · 4 STORIES · 11 MIN READ",
+  "intro": "The biggest story in AI today isn't about chatbots or image generators — it's about the locks on every door across the internet. OpenAI and Anthropic jointly revealed that their unreleased models independently discovered real weaknesses in the cryptographic standards underpinning much of modern digital security, sending shockwaves through the tech and crypto worlds. Also in today's digest: YouTube draws a line on AI-generated music royalties, Nvidia's CEO has a very forgetful day on Capitol Hill, and a Brooklyn arts venue learns the hard way that not every rental check is worth cashing.",
+  "article_count": 4,
+  "stories": [
+    {
+      "id": 11427,
+      "source": "The Verge AI",
+      "title": "OpenAI and Anthropic Reveal They Discovered Weaknesses in Internet Cryptography",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "OpenAI and Anthropic issued a joint statement on December 5, 2026, revealing that researchers at both companies independently discovered weaknesses in RSA and Elliptic Curve cryptography while testing unreleased AI models. They immediately disclosed the findings to the US government and confirmed they are the 'frontier SI companies' referenced in an NSA announcement recommending accelerated adoption of post-quantum cryptography standards. The companies said the weaknesses 'have always existed' and are not an immediate public threat, and do not affect NIST's post-quantum standards. Both are accelerating their own migration to post-quantum cryptography from a multi-year timeline to the first half of 2027, tightening security around advanced models, and withholding their discovery methods. Major tech companies including Amazon, Apple, Google, Meta, and Microsoft expressed support for accelerating the transition to post-quantum cryptography. Cloudflare's CEO stoked fears by suggesting anything using RSA or Elliptic Curve cryptography could be affected, triggering a cryptocurrency sell-off.",
+      "opinion": "The most consequential AI-adjacent story this cycle. Even if the threat is not immediate, the confirmation that frontier AI models can surface novel cryptographic weaknesses reshapes the timeline for post-quantum migration and raises hard questions about what future models will be capable of finding. Where coverage differs: TechCrunch reports the vulnerabilities were 'discovered by researchers at both companies'; The Verge specifies they were found 'while testing unreleased AI models'",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+      "published_at": "2026-12-05T19:49:32+00:00",
+      "fetched_at": "2026-12-06T16:10:28.31601+00:00",
+      "cluster": {
+        "sources": [
+          {
+            "id": 11427,
+            "source": "The Verge AI",
+            "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+          },
+          {
+            "id": 11406,
+            "source": "TechCrunch AI",
+            "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+            "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+          }
+        ],
+        "badge_count": 2,
+        "conflicts": [
+          "TechCrunch reports the vulnerabilities were 'discovered by researchers at both companies'; The Verge specifies they were found 'while testing unreleased AI models'"
+        ],
+        "is_update": false,
+        "reason": "Both cover the same OpenAI/Anthropic joint statement disclosing cryptography weaknesses discovered by their researchers and the resulting industry response."
+      }
+    },
+    {
+      "id": 11426,
+      "source": "The Verge AI",
+      "title": "Brooklyn Arts Venue Faces Backlash After Hosting Palantir Holiday Party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Pioneer Works, a non-profit arts venue in Brooklyn's Red Hook neighborhood, faced significant backlash after hosting a holiday party for Palantir, the government and military contractor known for its work with ICE. Most staff only learned about the booking as Palantir began setting up, leading to at least one employee resignation. Dozens of artists spoke out, with some canceling appearances and others ending installations early. The venue was forced to cancel its Press Play literary arts festival, and a security guard was arrested for assaulting a reporter covering protests outside. Pioneer Works issued an apology acknowledging Palantir's mission is 'misaligned with ours' and pledged to develop a formal rental policy.",
+      "opinion": "A vivid illustration of how defense-tech companies' cultural ambitions keep colliding with the communities they court. The incident will likely make other venues think twice about similar bookings.",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image.webp?quality=90&strip=all&crop=0%2C10.782006784713%2C100%2C78.435986430574&w=1200",
+      "published_at": "2026-12-05T22:46:47+00:00",
+      "fetched_at": "2026-12-06T16:10:28.249532+00:00"
+    },
+    {
+      "id": 11407,
+      "source": "TechCrunch AI",
+      "title": "YouTube to Exclude Fully AI-Generated Music from Subscription Revenue Payouts",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "YouTube announced it will exclude 'fully AI' generated music from subscription revenue payouts to artists, though it stopped short of removing such content or cutting off ad revenue. The platform is also introducing a tool allowing artists to scan for AI-generated simulations of their voice and request removal, and says it will prioritize human-made music in recommendations. The policy mirrors a similar move by Tidal, which banned fully AI tracks last month.",
+      "opinion": "A meaningful signal from the largest music platform that human creators will be economically prioritized, though keeping ad revenue flowing to AI tracks leaves a significant loophole.",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2024/07/youtube-music-icon.jpg?resize=1200,800",
+      "published_at": "2026-12-05T18:51:03+00:00",
+      "fetched_at": "2026-12-06T16:10:25.965231+00:00"
+    },
+    {
+      "id": 11408,
+      "source": "TechCrunch AI",
+      "title": "Jensen Huang Says 'I Do Not Recall' 138 Times in House Testimony",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Nvidia CEO Jensen Huang testified before the House Foreign Affairs Committee in a closed-door session where he said 'I do not recall' 138 times and 'I don't know' 122 times. Committee members questioned him about his national security clearance, Nvidia's relationship with Singaporean chip company Megaspeed, and his personal affair with Megaspeed executive Alice Huang. Committee Chairman Brian Mast and Select Committee Chairman John Moolenaar accused Huang of 'willful blindness' regarding national security risks and Chinese espionage concerns related to Nvidia's chip sales. The full transcript has been released publicly.",
+      "opinion": "Huang's stonewalling strategy before a second congressional committee signals the legal walls are going up. The public release of the transcript, with its eye-popping repetition counts, seems designed to build political pressure for further action.",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang-Senate-hearings.png?resize=1200,687",
+      "published_at": "2026-12-05T16:45:11+00:00",
+      "fetched_at": "2026-12-06T16:10:26.035894+00:00",
+      "cluster": {
+        "sources": [
+          {
+            "id": 11408,
+            "source": "TechCrunch AI",
+            "title": "Jensen Huang does not recall",
+            "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
+          }
+        ],
+        "badge_count": 1,
+        "conflicts": [],
+        "is_update": true,
+        "reason": "New testimony by Jensen Huang before the House Foreign Affairs Committee, extending the ongoing Nvidia investigation covered previously."
+      }
+    }
+  ],
+  "sections": [
+    {
+      "name": "Business, Deals & Funding",
+      "articles": [
+        {
+          "id": 11427,
+          "source": "The Verge AI",
+          "title": "OpenAI and Anthropic Reveal They Discovered Weaknesses in Internet Cryptography",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "OpenAI and Anthropic issued a joint statement on December 5, 2026, revealing that researchers at both companies independently discovered weaknesses in RSA and Elliptic Curve cryptography while testing unreleased AI models. They immediately disclosed the findings to the US government and confirmed they are the 'frontier SI companies' referenced in an NSA announcement recommending accelerated adoption of post-quantum cryptography standards. The companies said the weaknesses 'have always existed' and are not an immediate public threat, and do not affect NIST's post-quantum standards. Both are accelerating their own migration to post-quantum cryptography from a multi-year timeline to the first half of 2027, tightening security around advanced models, and withholding their discovery methods. Major tech companies including Amazon, Apple, Google, Meta, and Microsoft expressed support for accelerating the transition to post-quantum cryptography. Cloudflare's CEO stoked fears by suggesting anything using RSA or Elliptic Curve cryptography could be affected, triggering a cryptocurrency sell-off.",
+          "opinion": "The most consequential AI-adjacent story this cycle. Even if the threat is not immediate, the confirmation that frontier AI models can surface novel cryptographic weaknesses reshapes the timeline for post-quantum migration and raises hard questions about what future models will be capable of finding. Where coverage differs: TechCrunch reports the vulnerabilities were 'discovered by researchers at both companies'; The Verge specifies they were found 'while testing unreleased AI models'",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+          "published_at": "2026-12-05T19:49:32+00:00",
+          "fetched_at": "2026-12-06T16:10:28.31601+00:00",
+          "cluster": {
+            "sources": [
+              {
+                "id": 11427,
+                "source": "The Verge AI",
+                "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+                "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+              },
+              {
+                "id": 11406,
+                "source": "TechCrunch AI",
+                "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+                "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+              }
+            ],
+            "badge_count": 2,
+            "conflicts": [
+              "TechCrunch reports the vulnerabilities were 'discovered by researchers at both companies'; The Verge specifies they were found 'while testing unreleased AI models'"
+            ],
+            "is_update": false,
+            "reason": "Both cover the same OpenAI/Anthropic joint statement disclosing cryptography weaknesses discovered by their researchers and the resulting industry response."
+          }
+        },
+        {
+          "id": 11426,
+          "source": "The Verge AI",
+          "title": "Brooklyn Arts Venue Faces Backlash After Hosting Palantir Holiday Party",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Pioneer Works, a non-profit arts venue in Brooklyn's Red Hook neighborhood, faced significant backlash after hosting a holiday party for Palantir, the government and military contractor known for its work with ICE. Most staff only learned about the booking as Palantir began setting up, leading to at least one employee resignation. Dozens of artists spoke out, with some canceling appearances and others ending installations early. The venue was forced to cancel its Press Play literary arts festival, and a security guard was arrested for assaulting a reporter covering protests outside. Pioneer Works issued an apology acknowledging Palantir's mission is 'misaligned with ours' and pledged to develop a formal rental policy.",
+          "opinion": "A vivid illustration of how defense-tech companies' cultural ambitions keep colliding with the communities they court. The incident will likely make other venues think twice about similar bookings.",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image.webp?quality=90&strip=all&crop=0%2C10.782006784713%2C100%2C78.435986430574&w=1200",
+          "published_at": "2026-12-05T22:46:47+00:00",
+          "fetched_at": "2026-12-06T16:10:28.249532+00:00"
+        },
+        {
+          "id": 11407,
+          "source": "TechCrunch AI",
+          "title": "YouTube to Exclude Fully AI-Generated Music from Subscription Revenue Payouts",
+          "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "YouTube announced it will exclude 'fully AI' generated music from subscription revenue payouts to artists, though it stopped short of removing such content or cutting off ad revenue. The platform is also introducing a tool allowing artists to scan for AI-generated simulations of their voice and request removal, and says it will prioritize human-made music in recommendations. The policy mirrors a similar move by Tidal, which banned fully AI tracks last month.",
+          "opinion": "A meaningful signal from the largest music platform that human creators will be economically prioritized, though keeping ad revenue flowing to AI tracks leaves a significant loophole.",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2024/07/youtube-music-icon.jpg?resize=1200,800",
+          "published_at": "2026-12-05T18:51:03+00:00",
+          "fetched_at": "2026-12-06T16:10:25.965231+00:00"
+        },
+        {
+          "id": 11408,
+          "source": "TechCrunch AI",
+          "title": "Jensen Huang Says 'I Do Not Recall' 138 Times in House Testimony",
+          "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Nvidia CEO Jensen Huang testified before the House Foreign Affairs Committee in a closed-door session where he said 'I do not recall' 138 times and 'I don't know' 122 times. Committee members questioned him about his national security clearance, Nvidia's relationship with Singaporean chip company Megaspeed, and his personal affair with Megaspeed executive Alice Huang. Committee Chairman Brian Mast and Select Committee Chairman John Moolenaar accused Huang of 'willful blindness' regarding national security risks and Chinese espionage concerns related to Nvidia's chip sales. The full transcript has been released publicly.",
+          "opinion": "Huang's stonewalling strategy before a second congressional committee signals the legal walls are going up. The public release of the transcript, with its eye-popping repetition counts, seems designed to build political pressure for further action.",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang-Senate-hearings.png?resize=1200,687",
+          "published_at": "2026-12-05T16:45:11+00:00",
+          "fetched_at": "2026-12-06T16:10:26.035894+00:00",
+          "cluster": {
+            "sources": [
+              {
+                "id": 11408,
+                "source": "TechCrunch AI",
+                "title": "Jensen Huang does not recall",
+                "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
+              }
+            ],
+            "badge_count": 1,
+            "conflicts": [],
+            "is_update": true,
+            "reason": "New testimony by Jensen Huang before the House Foreign Affairs Committee, extending the ongoing Nvidia investigation covered previously."
+          }
+        }
+      ]
+    }
+  ],
+  "tweet_headlines": [],
+  "community_headlines": [
+    {
+      "url": "https://github.com/varveio/varve",
+      "author": "sagiba",
+      "item_id": "hn:50784808",
+      "headline": "__Varve__ maps inventory, costs, and tags across S3, GCS, Azure, and local filesystems in a single open-source tool.",
+      "subreddit": null,
+      "source_text": "Show HN: Varve – Inventory, du, costs and tags for S3/GCS/Azure and filesystems",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-06T15:56:19+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://github.com/varveio/varve",
+      "learning_score": 3
+    },
+    {
+      "url": "https://modelplane.ai/blog/decision-models-on-modelplane",
+      "author": "bassamtabbara",
+      "item_id": "hn:50784785",
+      "headline": "ModelPlane makes the case that __decision models can run for 96% less than Opus__ by routing the right tasks to smaller, purpose-built models.",
+      "subreddit": null,
+      "source_text": "Decision models for 96% less than Opus",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-06T15:53:53+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://modelplane.ai/blog/decision-models-on-modelplane",
+      "learning_score": 3
+    },
+    {
+      "url": "https://ihavenapkinthoughts.substack.com/p/one-million-evs-for-space-data-centers",
+      "author": "viraj_shah",
+      "item_id": "hn:50784743",
+      "headline": "One analysis puts the environmental cost of space-based data centers at __77,000 Starship launches__ — a number that reframes the whole conversation.",
+      "subreddit": null,
+      "source_text": "Space Data Centers – Environmental impact of 77,000 starship launches",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-06T15:50:15+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://ihavenapkinthoughts.substack.com/p/one-million-evs-for-space-data-centers",
+      "learning_score": 3
+    },
+    {
+      "url": "https://boringsql.com/posts/how-postgresql-branching/",
+      "author": "waximabbax",
+      "item_id": "hn:50784894",
+      "headline": "boringsql.com walks through __how PostgreSQL branching works__ under the hood — a thorough explainer for anyone building on Postgres.",
+      "subreddit": null,
+      "source_text": "One Postgres branch after another",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-06T16:06:46+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://boringsql.com/posts/how-postgresql-branching",
+      "learning_score": 2
+    },
+    {
+      "url": "https://kuber.studio/#/claude",
+      "author": "kuberwastaken",
+      "item_id": "hn:50784893",
+      "headline": "kuber.studio built a __static Unix-like site that runs Claude Code__, Codex, and Git — entirely client-side, no server required.",
+      "subreddit": null,
+      "source_text": "Show HN: A static Unix-like website that runs Claude Code, Codex and Git",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-06T16:06:43+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://kuber.studio",
+      "learning_score": 2
+    },
+    {
+      "url": "https://github.com/Eric-Lautanen/qw4",
+      "author": "peter_d_sherman",
+      "item_id": "hn:50784890",
+      "headline": "__Qw4__ is a CPU-only inference engine for Qwen4-35B-A3B written in C11 and hand-written assembly, targeting machines without a GPU.",
+      "subreddit": null,
+      "source_text": "Qw4 – CPU inference engine for Qwen4-35B-A3B in C11 and hand-written assembly",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-06T16:06:17+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://github.com/Eric-Lautanen/qw4",
+      "learning_score": 2
+    },
+    {
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "author": "iamjs",
+      "item_id": "hn:50784883",
+      "headline": "Tencent's HyMath is said to have __solved 65 previously unsolved math problems__ using open-weight models with verifiable reasoning traces.",
+      "subreddit": null,
+      "source_text": "Tencent solves 65 unsolved math problems with open-weight models and traces",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-06T16:04:41+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "learning_score": 2
+    },
+    {
+      "url": "https://www.cbsnews.com/news/gods-dont-give-gifts-first-fully-ai-movie-theaters/",
+      "author": "bookofjoe",
+      "item_id": "hn:50784817",
+      "headline": "The __first fully AI-generated film__ has hit theaters, and Hollywood is still working out how to respond.",
+      "subreddit": null,
+      "source_text": "First-ever fully AI movie hits theaters–Hollywood grapples w tech's growing use",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-06T15:57:19+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://cbsnews.com/news/gods-dont-give-gifts-first-fully-ai-movie-theaters",
+      "learning_score": 2
+    },
+    {
+      "url": "https://ufork.org/tutorial/index.html",
+      "author": "childintime",
+      "item_id": "hn:50784771",
+      "headline": "__UFork__ is a radical Actor-based machine architecture designed to be memory-safe, concurrent, and stateless by default.",
+      "subreddit": null,
+      "source_text": "UFork: radical Actor-based concurrent memory-safe machine architecture",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-06T15:52:56+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://ufork.org/tutorial/index.html",
+      "learning_score": 2
+    },
+    {
+      "url": "https://overloadmac.com/",
+      "author": "tudorbuildsai",
+      "item_id": "hn:50784763",
+      "headline": "__Overload__ tracks Mac battery drain from AI agents in real time, breaking down percentage consumption per hour across coding and agentic workloads.",
+      "subreddit": null,
+      "source_text": "Show HN: Overload – Mac battery manager showing AI agent usage in % per hour",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-06T15:52:05+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://overloadmac.com",
+      "learning_score": 2
+    },
+    {
+      "url": "https://news.lavx.hu/article/the-rss-ecosystem-quietly-exploded-in-2026-here-s-what-matters",
+      "author": "rapnie",
+      "item_id": "hn:50784753",
+      "headline": "The RSS ecosystem __quietly exploded in 2026__ — this piece digs into what actually changed, from protocol updates to new readers and publishers.",
+      "subreddit": null,
+      "source_text": "The RSS ecosystem quietly exploded in 2026",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-06T15:51:06+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://news.lavx.hu/article/the-rss-ecosystem-quietly-exploded-in-2026-here-s-what-matters",
+      "learning_score": 2
+    },
+    {
+      "url": "https://www.notebookcheck.net/Japanese-artist-baits-hackers-with-600-million-fake-identities.1469426.0.html",
+      "author": "iamnothere",
+      "item_id": "hn:50784540",
+      "headline": "A Japanese artist built __600 million fake online identities__ to honeypot hackers and drain their data-harvesting operations.",
+      "subreddit": null,
+      "source_text": "Japanese artist baits hackers with 600M fake identities",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-06T15:27:13+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://notebookcheck.net/Japanese-artist-baits-hackers-with-600-million-fake-identities.1469426.0.html",
+      "learning_score": 2
+    }
+  ],
+  "dev_headlines": [],
+  "human_items": [],
+  "build_meta": {
+    "generated_at": "2026-12-06T16:15:43.909120+00:00",
+    "source_window_hours": 24,
+    "use_sent": false,
+    "source": "sent_snapshot",
+    "cluster_log": [
+      {
+        "ids": [
+          11406,
+          11427
+        ],
+        "reason": "Both cover the same OpenAI/Anthropic joint statement disclosing cryptography weaknesses discovered by their researchers and the resulting industry response.",
+        "badge_count": 2,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11426
+        ],
+        "reason": "Standalone story about backlash against a Brooklyn arts venue for hosting a Palantir event.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11407
+        ],
+        "reason": "Standalone story about YouTube's new policy excluding fully AI-generated music from subscription revenue.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11408
+        ],
+        "reason": "New testimony by Jensen Huang before the House Foreign Affairs Committee, extending the ongoing Nvidia investigation covered previously.",
+        "badge_count": 1,
+        "is_update": true
+      }
+    ],
+    "snapshot_meta": {
+      "created_by": "send_daily_email",
+      "send_mode": "production",
+      "send_started_at": "2026-12-06T16:16:24.236824",
+      "send_completed_at": "2026-12-06T16:16:29.989556",
+      "event_name": "schedule",
+      "github_run_id": "47671309110",
+      "github_run_attempt": "1",
+      "force_send": false,
+      "send_reason": ""
+    }
+  },
+  "content_hash": "7c2b8f2e1f369ff6e7e9335de98eb7315705811abd9c06d0e803b4874a185468"
+}
