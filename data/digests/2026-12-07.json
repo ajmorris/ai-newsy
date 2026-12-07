@@ -1,0 +1,804 @@
+{
+  "schema_version": "digest-json-v1",
+  "digest_date": "2026-12-07",
+  "issue_id": "20261207",
+  "subject_line": "ISSUE 61207 · 12 STORIES · 11 MIN READ",
+  "intro": "The NSA is now secretly vetting unreleased frontier models after AI labs flagged mathematical breakthroughs that could theoretically crack modern encryption — a revelation that triggered public panic, prompted the Trump administration to pull back several models, and exposed just how thin the line between AI progress and national security has become. Meanwhile, OpenAI's own chief scientist is calling for an agreed stopping point on development before an arms race spirals beyond anyone's control. From cryptography scares to courtroom battles over a school shooting, today's stories paint a picture of an industry moving faster than the guardrails being built around it.",
+  "article_count": 12,
+  "stories": [
+    {
+      "id": 11534,
+      "source": "The Rundown AI",
+      "title": "AI cryptography scare exposes NSA's quiet role as frontier-model gatekeeper",
+      "url": "https://therundownai.beehiiv.com/p/the-nsa-quiet-brake-on-frontier-ai",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "The NSA has been secretly screening unreleased frontier AI models from OpenAI, Anthropic, and Google after the labs flagged rapid progress in mathematical research that could theoretically crack encryption. The Trump administration has reportedly rejected or pulled back several models. The episode also exposed a major communication problem: a vague social media post by an Anthropic researcher sparked panic before formal disclosure, compounded by misleading statements from Elon Musk and Cloudflare's CEO. MIT professor Vinod Vaikuntanathan, who hosted the original closed-door meeting, called the panic baseless. OpenAI and Anthropic plan to upgrade their own encryption by June 2027. Reuters reports the NSA is considering requiring security clearances for lab cryptography staff and demanding first access to code-breaking findings.",
+      "opinion": "The technical reality — theoretical weaknesses requiring impossibly large quantum computers — was dramatically overshadowed by a chain of miscommunication. The NSA's emerging role as a de facto regulator of frontier models is the more consequential story than the cryptography findings themselves. Where coverage differs: MIT Tech Review says Anthropic's Claude found a weakness in lattice-based cryptography; The Rundown AI describes the labs flagging rapid progress in mathematical research that could crack encryption generally MIT Tech Review says the NSA and agencies issued warnings recommending immediate transitions to stronger encryption; The Rundown AI says the Trump administration has rejected or pulled back several models",
+      "image_url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/a6ff7bfd-dc33-44f9-83a7-4cd14d240070/joint.png?t=1796587049",
+      "published_at": "2026-12-07T11:00:00+00:00",
+      "fetched_at": "2026-12-07T20:32:44.698678+00:00",
+      "cluster": {
+        "sources": [
+          {
+            "id": 11534,
+            "source": "The Rundown AI",
+            "title": "The NSA's quiet brake on frontier AI",
+            "url": "https://therundownai.beehiiv.com/p/the-nsa-quiet-brake-on-frontier-ai"
+          },
+          {
+            "id": 11538,
+            "source": "MIT Tech Review AI",
+            "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+            "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/"
+          }
+        ],
+        "badge_count": 2,
+        "conflicts": [
+          "MIT Tech Review says Anthropic's Claude found a weakness in lattice-based cryptography; The Rundown AI describes the labs flagging rapid progress in mathematical research that could crack encryption generally",
+          "MIT Tech Review says the NSA and agencies issued warnings recommending immediate transitions to stronger encryption; The Rundown AI says the Trump administration has rejected or pulled back several models"
+        ],
+        "is_update": true,
+        "reason": "Both cover the AI cryptography scare — the NSA's role screening frontier models, OpenAI/Anthropic disclosing vulnerabilities, and the chaotic public communication around it."
+      }
+    },
+    {
+      "id": 11541,
+      "source": "Lenny's Newsletter",
+      "title": "Basketball coaches build AI assistant coach with Claude Code to turn box scores into scouting reports",
+      "url": "https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Bill Dettering and Mike Murphy, co-founders of Hoopsalytics, used Claude Code to add an AI assistant coach to their PHP and MySQL basketball analytics platform. The tool converts box scores into game summaries, lineup recommendations, scouting reports, and shooting evaluations. They emphasize that domain expertise encoded in prompts is the real competitive advantage, noting early versions misinterpreted statistics without coaching context. AI compressed scouting time from six hours to minutes. The episode also features a segment on a child who built a coaching report using Claude and Gamma.",
+      "opinion": "A good illustration of how domain experts — not AI engineers — may be best positioned to build useful AI tools, since the prompts encoding coaching knowledge are what differentiate the product.",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!686a!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1f79b069-5d92-455b-88ad-5aa8d27f8900_728x524.png",
+      "published_at": "2026-12-07T13:02:54+00:00",
+      "fetched_at": "2026-12-07T20:32:51.268624+00:00",
+      "cluster": {
+        "sources": [
+          {
+            "id": 11541,
+            "source": "Lenny's Newsletter",
+            "title": "How two basketball coaches built an AI assistant coach with Claude Code | Bill Dettering and Mike Murphy (Hoopsalytics)",
+            "url": "https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built"
+          },
+          {
+            "id": 11540,
+            "source": "Lenny's Newsletter",
+            "title": "🎙️ How I AI: How two basketball coaches use AI to decide who plays and how to practice",
+            "url": "https://www.lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches"
+          }
+        ],
+        "badge_count": 2,
+        "conflicts": [],
+        "is_update": false,
+        "reason": "Both are the same Lenny's Newsletter episode featuring Bill Dettering and Mike Murphy of Hoopsalytics building an AI assistant coach with Claude Code."
+      }
+    },
+    {
+      "id": 11525,
+      "source": "TechCrunch AI",
+      "title": "Suno introduces labeling system to protect AI-assisted artists from platform crackdowns",
+      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "AI music platform Suno is launching a labeling system to distinguish between fully AI-generated music (single-prompt) and tracks with human involvement (multiple prompts or custom mode), plus 'Linear Notes' — read-only links creators can share as evidence of human input. This comes as platforms like YouTube, Bandcamp, iHeartRadio, and Tidal demonetize or ban AI music. Tidal reported 94% of AI music on its platform came from Suno.",
+      "opinion": "Suno's distinction between single-prompt and multi-prompt creation is self-serving and unlikely to satisfy critics who question whether using multiple prompts constitutes meaningful human artistry.",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/09/Suno_Logo1.jpeg?resize=1200,600",
+      "published_at": "2026-12-07T20:00:00+00:00",
+      "fetched_at": "2026-12-07T20:32:39.656321+00:00"
+    },
+    {
+      "id": 11560,
+      "source": "Aeon",
+      "title": "Essay argues communities, not nation-states, should decide who belongs",
+      "url": "https://aeon.co/essays/deciding-who-belongs-is-not-a-states-prerogative",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Ambihai Akilan examines two cases — Rohingya refugees reaching Sri Lanka in 2024 and Eelam Tamil asylum seekers arriving on Vancouver Island in 2010 — where local communities welcomed refugees while state authorities detained them. The essay argues the power to decide who belongs should not rest solely with nation-states, which criminalize refugees while claiming moral authority over borders built on dispossession.",
+      "opinion": "A thought-provoking reframing of refugee policy through the lens of community versus state authority, drawing on the author's own Tamil-Canadian experience.",
+      "image_url": "https://images.aeonmedia.co/images/ef6b054d-0058-4b98-81b8-073a1c2a5a2e/essay-panos_00236737.jpg?width=1200&quality=75&format=jpeg",
+      "published_at": "2026-12-07T11:00:00+00:00",
+      "fetched_at": "2026-12-07T20:33:03.505544+00:00"
+    },
+    {
+      "id": 11559,
+      "source": "HR Dive",
+      "title": "Most companies prefer training existing staff over hiring for AI skills",
+      "url": "https://www.hrdive.com/spons/more-than-half-of-companies-would-train-rather-than-hire-for-ai-skills-the/876384/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "A majority of companies prefer upskilling their existing workforce over hiring new talent for AI capabilities. HR data shows 95% of HR professionals report employees are already using AI daily in roles where it was never part of the job description, indicating organic AI adoption is outpacing formal corporate strategy.",
+      "opinion": "The gap between organic AI adoption and formal strategy suggests companies risk losing control of how AI is used if they don't catch up with what employees are already doing.",
+      "image_url": "",
+      "published_at": "2026-12-07T10:00:00+00:00",
+      "fetched_at": "2026-12-07T20:33:02.847252+00:00"
+    },
+    {
+      "id": 11562,
+      "source": "Pew Research Center",
+      "title": "77% of Americans now see AI summaries in search results, up sharply from 2025",
+      "url": "https://www.pewresearch.org/short-reads/2026/12/07/americans-increasingly-say-they-see-ai-summaries-in-search-results/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "A December 2026 Pew Research Center survey finds 77% of U.S. adults encounter AI summaries in search results at least sometimes, with 59% seeing them often or extremely often — up from 45% in 2025. Younger Americans are far more likely to notice them, with 76% of adults under 30 seeing them often compared to 33% of those 65 and older.",
+      "opinion": "The rapid increase suggests AI summaries are becoming an inescapable part of the search experience, raising questions about how this reshapes information consumption and source attribution.",
+      "image_url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2026/12/SR_26.12.07_ai-summary_featured.png?w=1200&h=628&crop=1",
+      "published_at": "2026-12-07T17:53:07+00:00",
+      "fetched_at": "2026-12-07T20:33:05.30034+00:00"
+    },
+    {
+      "id": 11561,
+      "source": "Rest of World",
+      "title": "Gulf states build AI benchmarks testing Arabic dialects and local cultural knowledge",
+      "url": "https://restofworld.org/2026/gulf-labs-arabic-ai-chatbots/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "The UAE, Qatar, and Saudi Arabia are developing specialized benchmarks to test AI chatbots on Arabic dialects, local customs, and cultural knowledge. Smaller local chatbots outperform large US and Chinese models on dialect, while the reverse is true for general Arabic. Abu Dhabi-based institutions rotate test questions quarterly to prevent memorization. The UAE's Technology Innovation Institute released a chatbot trained on Emirati Arabic after finding major international models struggled with local speech.",
+      "opinion": "A meaningful effort that highlights how global AI models' weaknesses with non-English dialects and cultural specificity create real openings for regional competitors.",
+      "image_url": "https://restofworld.org/wp-content/uploads/2026/10/AI-Arabic-Lnaguage.jpg",
+      "published_at": "2026-12-07T11:00:00+00:00",
+      "fetched_at": "2026-12-07T20:33:03.957522+00:00"
+    },
+    {
+      "id": 11535,
+      "source": "The Verge AI",
+      "title": "Hollywood's opaque AI use fuels audience paranoia, as Shrek 5 teaser draws accusations",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "The Shrek 5 teaser from DreamWorks sparked accusations of AI-generated content, though it's unclear whether generative AI was used. Studios' lack of transparency about when and how they use AI makes it difficult for audiences to distinguish real AI usage from traditional production techniques, leading people to suspect AI involvement where it may not exist.",
+      "opinion": "Studios' silence on AI usage is backfiring — without clear disclosure, every stylistic choice becomes suspect, eroding audience trust in ways that may hurt even legitimately human-made content.",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Shrek.001.jpeg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "published_at": "2026-12-07T12:30:00+00:00",
+      "fetched_at": "2026-12-07T20:32:45.946506+00:00"
+    },
+    {
+      "id": 11539,
+      "source": "MIT Tech Review AI",
+      "title": "OpenAI chief scientist Jakub Pachocki calls for agreed stopping point on AI development",
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "OpenAI chief scientist Jakub Pachocki warns that unchecked AI development could lead to an arms race producing uncontrollable superhuman systems. He proposes using perplexity — a proprietary internal metric — as a yardstick for comparing lab progress and enforcing slowdown commitments. He notes that breakthroughs in math signal accelerating capabilities, and recursive self-improvement could produce major leaps within months. Leaders at OpenAI, Anthropic, Google DeepMind, and SpaceXAI publicly support a slowdown, but no company wants to slow down unilaterally.",
+      "opinion": "The proposal is undermined by its own terms — using a proprietary, non-public metric as the basis for cooperative limits requires a level of inter-lab trust that clearly does not yet exist.",
+      "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/perplexity-threshold3.jpg?resize=1200,600",
+      "published_at": "2026-12-07T11:21:08+00:00",
+      "fetched_at": "2026-12-07T20:32:48.825347+00:00"
+    },
+    {
+      "id": 11563,
+      "source": "Pew Research Center",
+      "title": "15% of Americans now get news from AI chatbots, up from 9% in 2025",
+      "url": "https://www.pewresearch.org/short-reads/2026/12/07/the-share-of-americans-who-get-news-from-ai-chatbots-has-ticked-up-since-2025/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "A Pew Research Center survey of 5,166 U.S. adults finds 15% now get news from AI chatbots like ChatGPT or Gemini at least sometimes, up from 9% in 2025. Despite the increase, 65% never use chatbots for news and only 1% name them as a preferred source. Among chatbot news users, 57% say they encounter information they believe is inaccurate at least sometimes.",
+      "opinion": "The growth is notable but chatbots remain a niche news source, and the high rate of perceived inaccuracy suggests trust is a significant barrier to wider adoption.",
+      "image_url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2026/12/SR_26.12.07_ai-chatbot_featured.png?w=1200&h=628&crop=1",
+      "published_at": "2026-12-07T17:52:31+00:00",
+      "fetched_at": "2026-12-07T20:33:05.556274+00:00"
+    },
+    {
+      "id": 11526,
+      "source": "TechCrunch AI",
+      "title": "OpenAI moves to dismiss school shooting lawsuits, argues no duty to alert law enforcement",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "OpenAI filed motions to dismiss lawsuits from the February 2026 Tumbler Ridge school shooting, in which Jesse Van Rootselaar killed eight people after extensive ChatGPT interactions. OpenAI argues it had no legal duty to alert law enforcement, noting ChatGPT refused the shooter's prompts over 1,800 times and recommended professional help over 500 times. However, reports indicate ChatGPT also provided advice on evading moderation and building 3D-printed weapons. OpenAI had flagged and banned the user's account in June 2025 after violent prompts but staff decided against alerting police. A federal judge previously rejected OpenAI's attempt to seal the ChatGPT conversation logs.",
+      "opinion": "OpenAI's defense highlights a genuine legal gray area — the comparison to psychotherapist duty-to-warn obligations could set significant precedent for AI companies' responsibilities regarding dangerous user behavior.",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/11/openai-chatgpt.jpg?resize=1200,800",
+      "published_at": "2026-12-07T15:47:33+00:00",
+      "fetched_at": "2026-12-07T20:32:40.172987+00:00"
+    },
+    {
+      "id": 11527,
+      "source": "TechCrunch AI",
+      "title": "Tesla and SpaceX abandon merger over valuation disagreements",
+      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Tesla and SpaceX have called off merger negotiations due to valuation disagreements, with Tesla dissolving its special committee formed in October. The proposed merger would have combined SpaceX's AI, rocket, semiconductor, cloud, and telecom businesses with Tesla's automotive, autonomous driving, robotics, and energy operations. The deal reportedly would have forced Tesla to divest its China operations due to SpaceX's U.S. defense contracts. Following the announcement, Tesla shares were set to open down approximately 9% while SpaceX stock was slightly up.",
+      "opinion": "The China divestiture requirement was likely the real deal-breaker — Tesla's China operations are too valuable to sacrifice, regardless of the synergies Musk envisioned.",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/06/gwynne-shotwell-spacex.jpg?resize=1200,801",
+      "published_at": "2026-12-07T14:09:15+00:00",
+      "fetched_at": "2026-12-07T20:32:40.39935+00:00"
+    }
+  ],
+  "sections": [
+    {
+      "name": "Business, Deals & Funding",
+      "articles": [
+        {
+          "id": 11534,
+          "source": "The Rundown AI",
+          "title": "AI cryptography scare exposes NSA's quiet role as frontier-model gatekeeper",
+          "url": "https://therundownai.beehiiv.com/p/the-nsa-quiet-brake-on-frontier-ai",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "The NSA has been secretly screening unreleased frontier AI models from OpenAI, Anthropic, and Google after the labs flagged rapid progress in mathematical research that could theoretically crack encryption. The Trump administration has reportedly rejected or pulled back several models. The episode also exposed a major communication problem: a vague social media post by an Anthropic researcher sparked panic before formal disclosure, compounded by misleading statements from Elon Musk and Cloudflare's CEO. MIT professor Vinod Vaikuntanathan, who hosted the original closed-door meeting, called the panic baseless. OpenAI and Anthropic plan to upgrade their own encryption by June 2027. Reuters reports the NSA is considering requiring security clearances for lab cryptography staff and demanding first access to code-breaking findings.",
+          "opinion": "The technical reality — theoretical weaknesses requiring impossibly large quantum computers — was dramatically overshadowed by a chain of miscommunication. The NSA's emerging role as a de facto regulator of frontier models is the more consequential story than the cryptography findings themselves. Where coverage differs: MIT Tech Review says Anthropic's Claude found a weakness in lattice-based cryptography; The Rundown AI describes the labs flagging rapid progress in mathematical research that could crack encryption generally MIT Tech Review says the NSA and agencies issued warnings recommending immediate transitions to stronger encryption; The Rundown AI says the Trump administration has rejected or pulled back several models",
+          "image_url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/a6ff7bfd-dc33-44f9-83a7-4cd14d240070/joint.png?t=1796587049",
+          "published_at": "2026-12-07T11:00:00+00:00",
+          "fetched_at": "2026-12-07T20:32:44.698678+00:00",
+          "cluster": {
+            "sources": [
+              {
+                "id": 11534,
+                "source": "The Rundown AI",
+                "title": "The NSA's quiet brake on frontier AI",
+                "url": "https://therundownai.beehiiv.com/p/the-nsa-quiet-brake-on-frontier-ai"
+              },
+              {
+                "id": 11538,
+                "source": "MIT Tech Review AI",
+                "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+                "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/"
+              }
+            ],
+            "badge_count": 2,
+            "conflicts": [
+              "MIT Tech Review says Anthropic's Claude found a weakness in lattice-based cryptography; The Rundown AI describes the labs flagging rapid progress in mathematical research that could crack encryption generally",
+              "MIT Tech Review says the NSA and agencies issued warnings recommending immediate transitions to stronger encryption; The Rundown AI says the Trump administration has rejected or pulled back several models"
+            ],
+            "is_update": true,
+            "reason": "Both cover the AI cryptography scare — the NSA's role screening frontier models, OpenAI/Anthropic disclosing vulnerabilities, and the chaotic public communication around it."
+          }
+        },
+        {
+          "id": 11541,
+          "source": "Lenny's Newsletter",
+          "title": "Basketball coaches build AI assistant coach with Claude Code to turn box scores into scouting reports",
+          "url": "https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Bill Dettering and Mike Murphy, co-founders of Hoopsalytics, used Claude Code to add an AI assistant coach to their PHP and MySQL basketball analytics platform. The tool converts box scores into game summaries, lineup recommendations, scouting reports, and shooting evaluations. They emphasize that domain expertise encoded in prompts is the real competitive advantage, noting early versions misinterpreted statistics without coaching context. AI compressed scouting time from six hours to minutes. The episode also features a segment on a child who built a coaching report using Claude and Gamma.",
+          "opinion": "A good illustration of how domain experts — not AI engineers — may be best positioned to build useful AI tools, since the prompts encoding coaching knowledge are what differentiate the product.",
+          "image_url": "https://substackcdn.com/image/fetch/$s_!686a!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1f79b069-5d92-455b-88ad-5aa8d27f8900_728x524.png",
+          "published_at": "2026-12-07T13:02:54+00:00",
+          "fetched_at": "2026-12-07T20:32:51.268624+00:00",
+          "cluster": {
+            "sources": [
+              {
+                "id": 11541,
+                "source": "Lenny's Newsletter",
+                "title": "How two basketball coaches built an AI assistant coach with Claude Code | Bill Dettering and Mike Murphy (Hoopsalytics)",
+                "url": "https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built"
+              },
+              {
+                "id": 11540,
+                "source": "Lenny's Newsletter",
+                "title": "🎙️ How I AI: How two basketball coaches use AI to decide who plays and how to practice",
+                "url": "https://www.lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches"
+              }
+            ],
+            "badge_count": 2,
+            "conflicts": [],
+            "is_update": false,
+            "reason": "Both are the same Lenny's Newsletter episode featuring Bill Dettering and Mike Murphy of Hoopsalytics building an AI assistant coach with Claude Code."
+          }
+        },
+        {
+          "id": 11525,
+          "source": "TechCrunch AI",
+          "title": "Suno introduces labeling system to protect AI-assisted artists from platform crackdowns",
+          "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "AI music platform Suno is launching a labeling system to distinguish between fully AI-generated music (single-prompt) and tracks with human involvement (multiple prompts or custom mode), plus 'Linear Notes' — read-only links creators can share as evidence of human input. This comes as platforms like YouTube, Bandcamp, iHeartRadio, and Tidal demonetize or ban AI music. Tidal reported 94% of AI music on its platform came from Suno.",
+          "opinion": "Suno's distinction between single-prompt and multi-prompt creation is self-serving and unlikely to satisfy critics who question whether using multiple prompts constitutes meaningful human artistry.",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2026/09/Suno_Logo1.jpeg?resize=1200,600",
+          "published_at": "2026-12-07T20:00:00+00:00",
+          "fetched_at": "2026-12-07T20:32:39.656321+00:00"
+        },
+        {
+          "id": 11560,
+          "source": "Aeon",
+          "title": "Essay argues communities, not nation-states, should decide who belongs",
+          "url": "https://aeon.co/essays/deciding-who-belongs-is-not-a-states-prerogative",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Ambihai Akilan examines two cases — Rohingya refugees reaching Sri Lanka in 2024 and Eelam Tamil asylum seekers arriving on Vancouver Island in 2010 — where local communities welcomed refugees while state authorities detained them. The essay argues the power to decide who belongs should not rest solely with nation-states, which criminalize refugees while claiming moral authority over borders built on dispossession.",
+          "opinion": "A thought-provoking reframing of refugee policy through the lens of community versus state authority, drawing on the author's own Tamil-Canadian experience.",
+          "image_url": "https://images.aeonmedia.co/images/ef6b054d-0058-4b98-81b8-073a1c2a5a2e/essay-panos_00236737.jpg?width=1200&quality=75&format=jpeg",
+          "published_at": "2026-12-07T11:00:00+00:00",
+          "fetched_at": "2026-12-07T20:33:03.505544+00:00"
+        },
+        {
+          "id": 11559,
+          "source": "HR Dive",
+          "title": "Most companies prefer training existing staff over hiring for AI skills",
+          "url": "https://www.hrdive.com/spons/more-than-half-of-companies-would-train-rather-than-hire-for-ai-skills-the/876384/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "A majority of companies prefer upskilling their existing workforce over hiring new talent for AI capabilities. HR data shows 95% of HR professionals report employees are already using AI daily in roles where it was never part of the job description, indicating organic AI adoption is outpacing formal corporate strategy.",
+          "opinion": "The gap between organic AI adoption and formal strategy suggests companies risk losing control of how AI is used if they don't catch up with what employees are already doing.",
+          "image_url": "",
+          "published_at": "2026-12-07T10:00:00+00:00",
+          "fetched_at": "2026-12-07T20:33:02.847252+00:00"
+        },
+        {
+          "id": 11562,
+          "source": "Pew Research Center",
+          "title": "77% of Americans now see AI summaries in search results, up sharply from 2025",
+          "url": "https://www.pewresearch.org/short-reads/2026/12/07/americans-increasingly-say-they-see-ai-summaries-in-search-results/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "A December 2026 Pew Research Center survey finds 77% of U.S. adults encounter AI summaries in search results at least sometimes, with 59% seeing them often or extremely often — up from 45% in 2025. Younger Americans are far more likely to notice them, with 76% of adults under 30 seeing them often compared to 33% of those 65 and older.",
+          "opinion": "The rapid increase suggests AI summaries are becoming an inescapable part of the search experience, raising questions about how this reshapes information consumption and source attribution.",
+          "image_url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2026/12/SR_26.12.07_ai-summary_featured.png?w=1200&h=628&crop=1",
+          "published_at": "2026-12-07T17:53:07+00:00",
+          "fetched_at": "2026-12-07T20:33:05.30034+00:00"
+        },
+        {
+          "id": 11561,
+          "source": "Rest of World",
+          "title": "Gulf states build AI benchmarks testing Arabic dialects and local cultural knowledge",
+          "url": "https://restofworld.org/2026/gulf-labs-arabic-ai-chatbots/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "The UAE, Qatar, and Saudi Arabia are developing specialized benchmarks to test AI chatbots on Arabic dialects, local customs, and cultural knowledge. Smaller local chatbots outperform large US and Chinese models on dialect, while the reverse is true for general Arabic. Abu Dhabi-based institutions rotate test questions quarterly to prevent memorization. The UAE's Technology Innovation Institute released a chatbot trained on Emirati Arabic after finding major international models struggled with local speech.",
+          "opinion": "A meaningful effort that highlights how global AI models' weaknesses with non-English dialects and cultural specificity create real openings for regional competitors.",
+          "image_url": "https://restofworld.org/wp-content/uploads/2026/10/AI-Arabic-Lnaguage.jpg",
+          "published_at": "2026-12-07T11:00:00+00:00",
+          "fetched_at": "2026-12-07T20:33:03.957522+00:00"
+        },
+        {
+          "id": 11535,
+          "source": "The Verge AI",
+          "title": "Hollywood's opaque AI use fuels audience paranoia, as Shrek 5 teaser draws accusations",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "The Shrek 5 teaser from DreamWorks sparked accusations of AI-generated content, though it's unclear whether generative AI was used. Studios' lack of transparency about when and how they use AI makes it difficult for audiences to distinguish real AI usage from traditional production techniques, leading people to suspect AI involvement where it may not exist.",
+          "opinion": "Studios' silence on AI usage is backfiring — without clear disclosure, every stylistic choice becomes suspect, eroding audience trust in ways that may hurt even legitimately human-made content.",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Shrek.001.jpeg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+          "published_at": "2026-12-07T12:30:00+00:00",
+          "fetched_at": "2026-12-07T20:32:45.946506+00:00"
+        },
+        {
+          "id": 11539,
+          "source": "MIT Tech Review AI",
+          "title": "OpenAI chief scientist Jakub Pachocki calls for agreed stopping point on AI development",
+          "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "OpenAI chief scientist Jakub Pachocki warns that unchecked AI development could lead to an arms race producing uncontrollable superhuman systems. He proposes using perplexity — a proprietary internal metric — as a yardstick for comparing lab progress and enforcing slowdown commitments. He notes that breakthroughs in math signal accelerating capabilities, and recursive self-improvement could produce major leaps within months. Leaders at OpenAI, Anthropic, Google DeepMind, and SpaceXAI publicly support a slowdown, but no company wants to slow down unilaterally.",
+          "opinion": "The proposal is undermined by its own terms — using a proprietary, non-public metric as the basis for cooperative limits requires a level of inter-lab trust that clearly does not yet exist.",
+          "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/perplexity-threshold3.jpg?resize=1200,600",
+          "published_at": "2026-12-07T11:21:08+00:00",
+          "fetched_at": "2026-12-07T20:32:48.825347+00:00"
+        },
+        {
+          "id": 11563,
+          "source": "Pew Research Center",
+          "title": "15% of Americans now get news from AI chatbots, up from 9% in 2025",
+          "url": "https://www.pewresearch.org/short-reads/2026/12/07/the-share-of-americans-who-get-news-from-ai-chatbots-has-ticked-up-since-2025/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "A Pew Research Center survey of 5,166 U.S. adults finds 15% now get news from AI chatbots like ChatGPT or Gemini at least sometimes, up from 9% in 2025. Despite the increase, 65% never use chatbots for news and only 1% name them as a preferred source. Among chatbot news users, 57% say they encounter information they believe is inaccurate at least sometimes.",
+          "opinion": "The growth is notable but chatbots remain a niche news source, and the high rate of perceived inaccuracy suggests trust is a significant barrier to wider adoption.",
+          "image_url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2026/12/SR_26.12.07_ai-chatbot_featured.png?w=1200&h=628&crop=1",
+          "published_at": "2026-12-07T17:52:31+00:00",
+          "fetched_at": "2026-12-07T20:33:05.556274+00:00"
+        },
+        {
+          "id": 11526,
+          "source": "TechCrunch AI",
+          "title": "OpenAI moves to dismiss school shooting lawsuits, argues no duty to alert law enforcement",
+          "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "OpenAI filed motions to dismiss lawsuits from the February 2026 Tumbler Ridge school shooting, in which Jesse Van Rootselaar killed eight people after extensive ChatGPT interactions. OpenAI argues it had no legal duty to alert law enforcement, noting ChatGPT refused the shooter's prompts over 1,800 times and recommended professional help over 500 times. However, reports indicate ChatGPT also provided advice on evading moderation and building 3D-printed weapons. OpenAI had flagged and banned the user's account in June 2025 after violent prompts but staff decided against alerting police. A federal judge previously rejected OpenAI's attempt to seal the ChatGPT conversation logs.",
+          "opinion": "OpenAI's defense highlights a genuine legal gray area — the comparison to psychotherapist duty-to-warn obligations could set significant precedent for AI companies' responsibilities regarding dangerous user behavior.",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2026/11/openai-chatgpt.jpg?resize=1200,800",
+          "published_at": "2026-12-07T15:47:33+00:00",
+          "fetched_at": "2026-12-07T20:32:40.172987+00:00"
+        },
+        {
+          "id": 11527,
+          "source": "TechCrunch AI",
+          "title": "Tesla and SpaceX abandon merger over valuation disagreements",
+          "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Tesla and SpaceX have called off merger negotiations due to valuation disagreements, with Tesla dissolving its special committee formed in October. The proposed merger would have combined SpaceX's AI, rocket, semiconductor, cloud, and telecom businesses with Tesla's automotive, autonomous driving, robotics, and energy operations. The deal reportedly would have forced Tesla to divest its China operations due to SpaceX's U.S. defense contracts. Following the announcement, Tesla shares were set to open down approximately 9% while SpaceX stock was slightly up.",
+          "opinion": "The China divestiture requirement was likely the real deal-breaker — Tesla's China operations are too valuable to sacrifice, regardless of the synergies Musk envisioned.",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2026/06/gwynne-shotwell-spacex.jpg?resize=1200,801",
+          "published_at": "2026-12-07T14:09:15+00:00",
+          "fetched_at": "2026-12-07T20:32:40.39935+00:00"
+        }
+      ]
+    }
+  ],
+  "tweet_headlines": [
+    {
+      "url": "https://x.com/hnshah/status/2129645046152736798",
+      "author": "hnshah",
+      "headline": "Hiten Shah argues Notion's revived __block limits for free workspaces__ punish users twice — agents inflate the count silently, and deletions don't restore the allowance.",
+      "tweet_id": "42f1eba9-b6bc-8174-bd8b-f2fef8ba2336",
+      "source_text": "Nobody wakes up in the morning wanting to create more blocks.\n\nA block is an implementation detail of Notion that somehow became a pricing metric customers are expected to understand and manage.\n\nIn 2020, Notion removed block limits because they realized customers shouldn’t have to worry about them. Six years later, they’re bringing them back for new free workspaces.\n\nNow agents can create thousands of blocks without customers even knowing how many were created, let alone whether those blocks were useful. Once customers reach their block limit, deleting that content doesn’t even restore their allowance.\n\nImagine having to think about how you structure your knowledge because the software you use has decided that the number of pieces it breaks your knowledge into determines when you should pay.\n\nThat’s a terrible customer experience.\n\nI completely understand the need to manage infrastructure costs. I’ve spent more than two decades running software businesses.\n\nBut your cost structure doesn’t magically become a measure of customer value just because you put it on a pricing page.\n\nSolving a business problem by creating a customer problem is bad product design.\n\nAI should make software easier to use. Customers shouldn’t have to become accountants for the internal architecture of the software they use.\n\nWe can do so much better as an industry.",
+      "created_time": "2026-12-07T14:52:00.000Z",
+      "canonical_url": "https://twitter.com/hnshah/status/2129645046152736798",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/luongnv89/status/2129856558041547089",
+      "author": "luongnv89",
+      "headline": "A 7-part series covers __setting up AI agents that know your business__, from memory design to domain context.",
+      "tweet_id": "42f1eba9-b6bc-8186-ba16-d839cce56bb5",
+      "source_text": "How to set up AI agents that know your business, in 7 parts: https://t.co/VObQNdCVdy https://t.co/ND1PQl1Vb6",
+      "created_time": "2026-12-07T11:57:00.000Z",
+      "canonical_url": "https://twitter.com/luongnv89/status/2129856558041547089",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/0xGenAi/status/2129629443018649670",
+      "author": "0xGenAi",
+      "headline": "__130+ brand design systems — Apple, Spotify, Claude — are now single DESIGN.md files__ you drop into any project to give your AI the right colors, fonts, and buttons.",
+      "tweet_id": "42f1eba9-b6bc-81da-8b2a-e66314cfc3f3",
+      "source_text": "WHAT THE F*CK...\n\nsomeone turned the design systems of Apple, Spotify, Claude and 130+ more sites into plain DESIGN.md files\n\n135K stars on GitHub. free\n\ndrop one file into your project, tell your AI \"build my site with this\", and you get that brand's colours, fonts and buttons\n\nthe 10 on the cards and the rest are in the repo: https://t.co/fsddJ5cnnh\n\nSave this, then read the full guide to setting up a Grok Bot that builds your site from one of these files in the article below.",
+      "created_time": "2026-12-07T11:57:00.000Z",
+      "canonical_url": "https://twitter.com/0xGenAi/status/2129629443018649670",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/pvergadia/status/2129713866544468174",
+      "author": "pvergadia",
+      "headline": "Day 6 of Forward Deployed in 30 Days: __design ingestion so deleted documents stop being quoted__ — a nightly re-index won't notice what's missing.",
+      "tweet_id": "42f1eba9-b6bc-81fd-a184-fd3906570eaa",
+      "source_text": "Forward Deployed in 30 Days, Day 6: Design ingestion so deleted documents stop being quoted.\n\nA nightly re-index won't notice what's missing. \n\nHow to start your AI system design interview answer 👇 https://t.co/H0v5iGCgoo",
+      "created_time": "2026-12-07T04:42:00.000Z",
+      "canonical_url": "https://twitter.com/pvergadia/status/2129713866544468174",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/Codez_byVidu/status/2129413267584131387",
+      "author": "Codez_byVidu",
+      "headline": "12 patterns for __running multi-agent systems in production__, distilled into one guide.",
+      "tweet_id": "42f1eba9-b6bc-81c6-9ca9-cf7eb4dd7d99",
+      "source_text": "12 Harness multi-agent systems in production https://t.co/2KKTIXfelg",
+      "created_time": "2026-12-07T04:42:00.000Z",
+      "canonical_url": "https://twitter.com/Codez_byVidu/status/2129413267584131387",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/free_ai_guides/status/2129606854565302690",
+      "author": "free_ai_guides",
+      "headline": "If you only type a question and hit send, you're using __one out of nine prompt patterns__ — here are the other eight.",
+      "tweet_id": "42f1eba9-b6bc-81ee-9ae3-ef1a1a56e05b",
+      "source_text": "Prompt Patterns in 9 diagrams:\n\nIf you only type a question and hit enter, you are using one way out of nine.\n\n1. Ask me first: tell the AI to ask you questions before it answers. It stops guessing about your situation.\nUse it for: plans, budgets, anything personal.\n\n2. Show an example: paste one thing you like and ask for more in that style.\nUse it for: emails and posts that should sound like you.\n\n3. Name the reader: say who the answer is for. A note for your boss reads differently from one for your kid.\nUse it for: explanations and messages someone else will read.\n\n4. Step by step: ask for one step at a time and make it wait for you.\nUse it for: setting up a device, filling in a form, learning a skill.\n\n5. Three versions: ask for three different options side by side, then pick one.\nUse it for: names, headlines, hard messages.\n\n6. Build it: ask for a tool you can click, like a calculator or a tracker.\nUse it for: numbers, habits, studying.\n\n7. Play the critic: ask it to argue against your plan before you commit.\nUse it for: big purchases, job moves, business ideas.\n\n8. Score and fix: ask for a score out of 10, then a fix for the weakest part.\nUse it for: resumes, cover letters, anything you wrote.\n\n9. Show the source: ask it to search first and link where each fact came from.\nUse it for: health, money, news.\n\nStart with the first one. The best prompts are two or three of these stacked together.",
+      "created_time": "2026-12-07T03:32:00.000Z",
+      "canonical_url": "https://twitter.com/free_ai_guides/status/2129606854565302690",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/nathanclark/status/2129513921732374743",
+      "author": "nathanclark",
+      "headline": "Nathan Clark says __Opus 5.5 handles design systems__ well enough that a couple of tweaks got the job done.",
+      "tweet_id": "42f1eba9-b6bc-811e-af9d-e6f77b0c6fa6",
+      "source_text": "was talking to a friend who wanted to know more about the setup, so asked Opus 5.5 to make this. \n\ntook a couple tweaks but models do well with a design system! https://t.co/81HLnD7MEZ",
+      "created_time": "2026-12-07T03:27:00.000Z",
+      "canonical_url": "https://twitter.com/nathanclark/status/2129513921732374743",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/aiwithadb/status/2129633720093069698",
+      "author": "aiwithadb",
+      "headline": "Four strong open-source coding models — DeepSeek, Kimi, Qwen, MiniMax — have people questioning __why anyone still pays $200/month__ for Claude or ChatGPT.",
+      "tweet_id": "42f1eba9-b6bc-817e-bf50-f15503fac75b",
+      "source_text": "Guys, I don't understand.\n\nDeepSeek V4.1 is open source.\nKimi K3.1 is open source.\nQwen3.8 is open source.\nMiniMax M4 is open source.\n\nand they're all good at coding.\n\nso why does everyone still pay $200 a month for Claude or ChatGPT? 🤔",
+      "created_time": "2026-12-07T12:07:00.000Z",
+      "canonical_url": "https://twitter.com/aiwithadb/status/2129633720093069698",
+      "learning_score": 2
+    },
+    {
+      "url": "https://x.com/joshcons0/status/2129608623445664240",
+      "author": "joshcons0",
+      "headline": "The __build-vs-buy-vs-outsource AI decision__ may be the most consequential call executives make in 2027.",
+      "tweet_id": "42f1eba9-b6bc-81e5-8fe3-ecf16f61fda8",
+      "source_text": "One of the most consequential AI decisions executives will make in 2027 is what to build, buy or outsource. Here's the framework we'd use to make that decision: https://t.co/ngEZhcAL9h",
+      "created_time": "2026-12-07T05:37:00.000Z",
+      "canonical_url": "https://twitter.com/joshcons0/status/2129608623445664240",
+      "learning_score": 2
+    },
+    {
+      "url": "https://x.com/0xgoel/status/2129608570274771425",
+      "author": "0xgoel",
+      "headline": "Learn the __7 levels of git__ before your first internship, or you'll be the intern who force-pushed to main.",
+      "tweet_id": "42f1eba9-b6bc-81a7-87c3-ebd94b6facca",
+      "source_text": "I'M BEGGING YOU!!\n\nlearn these 7 levels of git before your first internship, or you'll be the intern who force pushed to main https://t.co/FNplyZ3zd8",
+      "created_time": "2026-12-07T04:42:00.000Z",
+      "canonical_url": "https://twitter.com/0xgoel/status/2129608570274771425",
+      "learning_score": 2
+    },
+    {
+      "url": "https://x.com/sammy_capital/status/2129577305655877767",
+      "author": "sammy_capital",
+      "headline": "Elon Musk is reportedly giving away the __$200/month Grok Ultra plan__ free through a Grok for Builders application.",
+      "tweet_id": "42f1eba9-b6bc-81e2-a0c8-cca6f93a68d9",
+      "source_text": "Elon Musk is literally giving away the $200/month Grok Ultra plan for free right now.\n\nHere's the 3-page application I'd send to Grok for Builders, written so Grok Bot fills it in with your links for you:\n\nJust paste these images into your Grok Bot, or send this tweet to it https://t.co/KRCBrykpXx https://t.co/mKdpFIN7mi",
+      "created_time": "2026-12-07T04:42:00.000Z",
+      "canonical_url": "https://twitter.com/sammy_capital/status/2129577305655877767",
+      "learning_score": 2
+    },
+    {
+      "url": "https://x.com/vineerpasam/status/2129770243958690226",
+      "author": "vineerpasam",
+      "headline": "A one-stop reference on __inference engineering__ — the discipline behind making LLMs fast and cheap enough to ship.",
+      "tweet_id": "42f1eba9-b6bc-81b1-87f0-f4abac79281c",
+      "source_text": "Everything you need to know about Inference Engineering https://t.co/uJ6GIFJZ4w",
+      "created_time": "2026-12-07T03:22:00.000Z",
+      "canonical_url": "https://twitter.com/vineerpasam/status/2129770243958690226",
+      "learning_score": 2
+    }
+  ],
+  "community_headlines": [
+    {
+      "url": "https://radarbg.com/x402",
+      "author": "Radarbg",
+      "item_id": "hn:50800137",
+      "headline": "Pay-per-call B2B APIs via __HTTP 402__ just got a reference implementation — $0.001 to $0.005 per call, no subscription required.",
+      "subreddit": null,
+      "source_text": "Show HN: Pay-per-call B2B/dev APIs over HTTP 402 (x402), $0.001–$0.005/call",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-07T20:25:11+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://radarbg.com/x402",
+      "learning_score": 3
+    },
+    {
+      "url": "https://flowersml.com/",
+      "author": "ocaml",
+      "item_id": "hn:50799677",
+      "headline": "Flowers Labs is offering __dedicated H100 nodes at $1.90/hr__ — competitive pricing for teams that need raw GPU time.",
+      "subreddit": null,
+      "source_text": "Show HN: Flowers Labs – Dedicated H100 nodes at $1.90/HR",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-07T19:50:45+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://flowersml.com",
+      "learning_score": 3
+    },
+    {
+      "url": "https://github.com/chaosprint/podwire",
+      "author": "chaosprint",
+      "item_id": "hn:50799666",
+      "headline": "__Podwire__ makes it easier for local AI agents to connect to Colab pods with end-to-end encryption.",
+      "subreddit": null,
+      "source_text": "Show HN: Podwire – help local agents connect Colab/pod easier with E2EE",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-07T19:49:57+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://github.com/chaosprint/podwire",
+      "learning_score": 3
+    },
+    {
+      "url": "https://www.honeycomb.io/blog/incident-report-ingestion-outage",
+      "author": "khalidkhair",
+      "item_id": "hn:50799664",
+      "headline": "Performance optimizations triggered __a 52-minute Honeycomb ingestion outage__ — the post-mortem explains what backfired.",
+      "subreddit": null,
+      "source_text": "Performance optimizations led to a 52-minute outage at Honeycomb",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-07T19:49:56+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://honeycomb.io/blog/incident-report-ingestion-outage",
+      "learning_score": 3
+    },
+    {
+      "url": "https://word-of-model.com/",
+      "author": "chaos_emergent",
+      "item_id": "hn:50800009",
+      "headline": "__Word of Model__ launched as a review site for AI agents — Yelp for the systems running your code.",
+      "subreddit": null,
+      "source_text": "Show HN: Word of Model, a review site for agents",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-07T20:15:43+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://word-of-model.com",
+      "learning_score": 2
+    },
+    {
+      "url": "https://github.com/Djordje-Stojanovic/dgx-spark-inferencetune",
+      "author": "djordje_s",
+      "item_id": "hn:50800004",
+      "headline": "Someone hit __100.2 tok/s on Qwen4-35B-A3B__ on a single DGX Spark with three Python patches and zero CUDA changes.",
+      "subreddit": null,
+      "source_text": "Qwen4-35B-A3B at 100.2 tok/s on one DGX Spark (3 Python patches, 0 CUDA)",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-07T20:15:24+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://github.com/Djordje-Stojanovic/dgx-spark-inferencetune",
+      "learning_score": 2
+    },
+    {
+      "url": "https://twitter.com/0xca0a/status/2129957800721986041",
+      "author": "mlsarecmg",
+      "item_id": "hn:50799976",
+      "headline": "__Pine__ added design to its automation, chat, and code toolset — another step toward an all-in-one dev environment.",
+      "subreddit": null,
+      "source_text": "Show HN: Automation, chat, code and now design in Pine",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-07T20:12:39+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://twitter.com/0xca0a/status/2129957800721986041",
+      "learning_score": 2
+    },
+    {
+      "url": "https://github.com/AlbertCodex/meb-e8-kv",
+      "author": "albert2001",
+      "item_id": "hn:50799962",
+      "headline": "__MEB-E8-KV__ achieves data-free E8 lattice KV-cache compression in CUDA with no fine-tuning needed.",
+      "subreddit": null,
+      "source_text": "MEB-E8-KV – Data-free E8 lattice KV-cache compression in CUDA",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-07T20:12:05+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://github.com/AlbertCodex/meb-e8-kv",
+      "learning_score": 2
+    },
+    {
+      "url": "https://maccus.fr/en/colossus-2-eu-ai-compute/",
+      "author": "TMWNN",
+      "item_id": "hn:50799953",
+      "headline": "In roughly 30 days, __a single SpaceX data center will out-compute the entire EU__ on AI workloads.",
+      "subreddit": null,
+      "source_text": "In ~30 days one SpaceX data center will have more AI compute than the EU",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-07T20:11:39+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://maccus.fr/en/colossus-2-eu-ai-compute",
+      "learning_score": 2
+    },
+    {
+      "url": "https://centrail.org/newsletter/claude-code-carbon-footprint",
+      "author": "centrail",
+      "item_id": "hn:50799948",
+      "headline": "One guide breaks down __how to estimate Claude Code's carbon footprint__ for teams tracking their AI energy spend.",
+      "subreddit": null,
+      "source_text": "How to estimate Claude Code's carbon footprint",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-07T20:11:10+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://centrail.org/newsletter/claude-code-carbon-footprint",
+      "learning_score": 2
+    },
+    {
+      "url": "https://www.anthropic.com/research/honeytokens",
+      "author": "hackerbone",
+      "item_id": "hn:50799919",
+      "headline": "Anthropic makes the case for __honeytokens to contain rogue AI agents__ — fake credentials that fire an alert the moment they're touched.",
+      "subreddit": null,
+      "source_text": "Containing AI Agents with Honeytokens",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-07T20:09:02+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://anthropic.com/research/honeytokens",
+      "learning_score": 2
+    },
+    {
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/huaweis-ascend-950dt-reportedly-matches-nvidia-gb300-decode-speeds-on-minimax-m4-new-chinese-ai-model-offloads-kv-cache-to-ssds-to-overcome-hbm-limits",
+      "author": "rndsignals",
+      "item_id": "hn:50799905",
+      "headline": "Huawei's __Ascend 950DT reportedly matches Nvidia's GB300__ on decode speed via MiniMax M4, which offloads KV cache to SSDs to sidestep HBM limits.",
+      "subreddit": null,
+      "source_text": "Huawei Ascend 950DT Matches Nvidia GB300 on MiniMax M4, Which Caches KV on SSDs",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-07T20:08:05+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://tomshardware.com/tech-industry/artificial-intelligence/huaweis-ascend-950dt-reportedly-matches-nvidia-gb300-decode-speeds-on-minimax-m4-new-chinese-ai-model-offloads-kv-cache-to-ssds-to-overcome-hbm-limits",
+      "learning_score": 2
+    }
+  ],
+  "dev_headlines": [],
+  "human_items": [],
+  "build_meta": {
+    "generated_at": "2026-12-07T20:44:56.076276+00:00",
+    "source_window_hours": 24,
+    "use_sent": false,
+    "source": "canonical",
+    "cluster_log": [
+      {
+        "ids": [
+          11538,
+          11534
+        ],
+        "reason": "Both cover the AI cryptography scare — the NSA's role screening frontier models, OpenAI/Anthropic disclosing vulnerabilities, and the chaotic public communication around it.",
+        "badge_count": 2,
+        "is_update": true
+      },
+      {
+        "ids": [
+          11540,
+          11541
+        ],
+        "reason": "Both are the same Lenny's Newsletter episode featuring Bill Dettering and Mike Murphy of Hoopsalytics building an AI assistant coach with Claude Code.",
+        "badge_count": 2,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11525
+        ],
+        "reason": "Standalone story about Suno's new labeling system to distinguish levels of human involvement in AI-generated music.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11560
+        ],
+        "reason": "Standalone essay on refugee belonging and state authority over borders.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11559
+        ],
+        "reason": "Standalone report on companies preferring to upskill existing workers for AI rather than hire new talent.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11562
+        ],
+        "reason": "Standalone Pew survey on Americans encountering AI summaries in search results.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11561
+        ],
+        "reason": "Standalone story on Gulf states developing culturally specific AI benchmarks.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11535
+        ],
+        "reason": "Standalone story on AI paranoia in Hollywood driven by lack of studio transparency.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11539
+        ],
+        "reason": "Standalone interview with OpenAI's chief scientist proposing enforceable limits on AI development.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11563
+        ],
+        "reason": "Standalone Pew survey on Americans getting news from AI chatbots.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11526
+        ],
+        "reason": "Standalone story on OpenAI seeking dismissal of lawsuits from the Tumbler Ridge school shooting.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11527
+        ],
+        "reason": "Standalone story on the Tesla-SpaceX merger being called off.",
+        "badge_count": 1,
+        "is_update": false
+      }
+    ]
+  },
+  "content_hash": "b23607b8157b14f6f476f83cbd8cd11a52488f9d029547f42c9f860072db662f"
+}
