@@ -1,0 +1,758 @@
+{
+  "schema_version": "digest-json-v1",
+  "digest_date": "2026-12-08",
+  "issue_id": "20261208",
+  "subject_line": "ISSUE 61208 · 12 STORIES · 11 MIN READ",
+  "intro": "Microsoft President Brad Smith made waves today with a stark warning that \"humanity has lost control\" of AI — and the rest of today's headlines make a compelling case for why that sentiment is resonating, from a $2.5 billion indictment over allegedly smuggled Nvidia GPUs to Canva replacing its workforce with a unified AI agent while cutting 22% of its staff. We've also got Google's latest image generator, a viral AI avatar that caught Shaq's attention, and a sobering survey revealing just how unprepared most workplaces are for the upskilling tsunami ahead.",
+  "article_count": 12,
+  "stories": [
+    {
+      "id": 11567,
+      "source": "TechCrunch AI",
+      "title": "Canva launches Cora, a unified AI agent that designs across its entire platform",
+      "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Canva has launched Cora, a new unified AI agent that replaces its previous AI assistants and can create designs across its entire platform including presentations, docs, websites, social media posts, and videos. Cora is built as a single agent with deep understanding of Canva's formats, brand identity, templates, animations, and multimedia. The launch comes amid layoffs of 22% of Canva's staff and slowing growth as AI disrupts the software industry. Cora runs on Canva's own proprietary models and is over 90% cheaper to operate than its predecessor.",
+      "opinion": "A smart consolidation play—collapsing multiple AI features into one agent should help Canva control costs while delivering a more coherent user experience, though the layoffs and growth slowdown show the painful transition AI is forcing even on companies that embrace it. Where coverage differs: TechCrunch frames the 90% cost reduction as compared to using external frontier models; The Verge frames it as compared to Canva's own AI assistant launched in April 2025 TechCrunch reports the team spent eight months building Cora; The Verge does not mention a timeline TechCrunch mentions 22% staff layoffs and slowing growth projections; The Verge does not mention layoffs",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/Cora.jpeg?resize=1200,675",
+      "published_at": "2026-12-08T18:00:00+00:00",
+      "fetched_at": "2026-12-08T19:21:04.12811+00:00",
+      "cluster": {
+        "sources": [
+          {
+            "id": 11567,
+            "source": "TechCrunch AI",
+            "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+            "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
+          },
+          {
+            "id": 11578,
+            "source": "The Verge AI",
+            "title": "Canva’s new AI agent can design across its entire platform",
+            "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch"
+          }
+        ],
+        "badge_count": 2,
+        "conflicts": [
+          "TechCrunch frames the 90% cost reduction as compared to using external frontier models; The Verge frames it as compared to Canva's own AI assistant launched in April 2025",
+          "TechCrunch reports the team spent eight months building Cora; The Verge does not mention a timeline",
+          "TechCrunch mentions 22% staff layoffs and slowing growth projections; The Verge does not mention layoffs"
+        ],
+        "is_update": false,
+        "reason": "Both cover Canva's launch of Cora, its new unified AI assistant/agent"
+      }
+    },
+    {
+      "id": 11609,
+      "source": "Aeon",
+      "title": "Historian argues the story of capitalism has been told with heavy Eurocentric bias",
+      "url": "https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Sven Beckert contends that tracing capitalism's origins exclusively to Europe obscures Asia's foundational role and makes it harder for Westerners to understand the current shift in economic power toward China and other Asian nations. He calls for a truly global history of capitalism that recognizes Asia as co-creator rather than latecomer.",
+      "opinion": "An important corrective to the standard narrative, though the argument will face resistance from scholars invested in the existing framework.",
+      "image_url": "https://images.aeonmedia.co/images/ef0f8bc9-4b1a-4698-9b67-6bd5a379ed73/essay-al-hariri-traders-v2.jpg?width=1200&quality=75&format=jpeg",
+      "published_at": "2026-12-08T11:00:00+00:00",
+      "fetched_at": "2026-12-08T19:21:11.836684+00:00"
+    },
+    {
+      "id": 11604,
+      "source": "HR Dive",
+      "title": "Survey finds only 16% of workers receive effective coaching as AI upskilling needs grow",
+      "url": "https://www.hrdive.com/news/employees-report-little-support-for-learning-even-amid-ai-pressures/876676/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "A survey by Achievers Workforce Institute of over 3,400 full-time workers found only 16% reported receiving effective coaching from their managers, highlighting a significant gap in learning and development support even as AI-driven changes increase the need for workforce upskilling.",
+      "opinion": "This finding undercuts the optimistic narrative that companies are proactively reskilling workers for AI—saying you prefer training over hiring means little if the training barely exists.",
+      "image_url": "",
+      "published_at": "2026-12-08T16:16:00+00:00",
+      "fetched_at": "2026-12-08T19:21:11.319554+00:00"
+    },
+    {
+      "id": 11587,
+      "source": "Lenny's Newsletter",
+      "title": "Former Mozilla managers introduce the 'Management Prism' diagnostic for undertrained leaders",
+      "url": "https://www.lennysnewsletter.com/p/the-management-training-you-never",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Johnathan and Melissa Nightingale of Raw Signal Group introduce the Management Prism, a nine-sentence diagnostic assessing the skills, strategies, and outlook needed for effective management. They note that fewer than a third of employees rate their manager as highly effective, and most managers were promoted for individual contributor skills rather than leadership ability.",
+      "opinion": "The diagnosis is familiar but the structured tool is a useful contribution—the gap between being promoted into management and being trained for it remains one of the most underaddressed problems in tech.",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!xBda!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2758387c-d95d-4665-8f3e-04381a049074_1456x970.png",
+      "published_at": "2026-12-08T14:31:17+00:00",
+      "fetched_at": "2026-12-08T19:21:07.826031+00:00"
+    },
+    {
+      "id": 11584,
+      "source": "MIT Tech Review AI",
+      "title": "Pokémon Go creator's spinout unveils Vega, an AI model that builds accurate 3D maps from photos",
+      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Niantic Spatial has unveiled Vega, an AI model that converts photos, drone footage, and sensor data into accurate 3D neural maps of real-world environments. Unlike generative world models, Vega creates ground-truth representations and can reconstruct scenes about 25 times faster than its predecessor, with localization accuracy within 17 centimeters. The company demonstrated the technology by mapping San Francisco from aerial and street-level imagery over a single weekend.",
+      "opinion": "A genuinely differentiated approach—ground-truth 3D mapping sidesteps the hallucination problems plaguing generative world models and has clear commercial applications in autonomous vehicles, robotics, and construction.",
+      "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/vega_neural-map.png?resize=1200,600",
+      "published_at": "2026-12-08T17:00:00+00:00",
+      "fetched_at": "2026-12-08T19:21:06.943934+00:00"
+    },
+    {
+      "id": 11585,
+      "source": "OpenAI",
+      "title": "Perplexity uses OpenAI's Codex and Daybreak across engineering and security workflows",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Perplexity's VP of Engineering describes how the AI search startup uses OpenAI products across its stack. Its consumer product 'Computer' coordinates multiple models including GPT-6 Astra and GPT-6 Sol for complex tasks, while its engineering team uses Codex for the full software development lifecycle and Daybreak for cybersecurity reviews.",
+      "opinion": "This is essentially an OpenAI marketing piece, but the detail that Perplexity—itself an AI company—relies heavily on OpenAI's tooling for internal engineering is a notable signal about how AI companies are becoming each other's customers.",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/wGvW7AaxivnlRvLvZU7CE/146fd791b18b52b67dbb0a3692357a72/square.png?w=1600&h=900&fit=fill",
+      "published_at": "2026-12-08T08:00:00+00:00",
+      "fetched_at": "2026-12-08T19:21:07.342576+00:00"
+    },
+    {
+      "id": 11566,
+      "source": "TechCrunch AI",
+      "title": "Quiver launches an AI-powered newsreader that organizes articles by topic on-device",
+      "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Quiver is a new native Apple newsreader app built by former Netflix engineer Freddie Carthy that aggregates RSS feeds, podcasts, YouTube videos, and social media into a single timeline. Its key feature is an on-device AI model that categorizes articles by topic without sending data to the cloud. The app was inspired by Reeder's move to a subscription model.",
+      "opinion": "A niche but welcome entry—on-device AI categorization addresses real privacy concerns and the RSS-plus-social aggregation fills a gap left by Reeder's pivot.",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/duo-01-timeline.jpg?resize=1200,733",
+      "published_at": "2026-12-08T18:04:02+00:00",
+      "fetched_at": "2026-12-08T19:21:04.027446+00:00"
+    },
+    {
+      "id": 11576,
+      "source": "The Rundown AI",
+      "title": "AI avatar Emma goes viral after Shaq video; CBS reports on Nvidia's 2020 China deal",
+      "url": "https://therundownai.beehiiv.com/p/real-time-ai-avatar-has-a-shaq-sized-moment",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Nuance Labs' AI avatar Emma, built by ex-Apple researchers and powered by its Nuplex 1.0 model, went viral after Shaquille O'Neal posted a video chat with it on Instagram. The startup raised $50M and launched Emma in November 2026. Separately, CBS News reported on a 2020 confidential deal Nvidia struck with China's market regulator related to its Mellanox acquisition, which is now under Congressional scrutiny.",
+      "opinion": "The avatar demo is impressive for its simultaneous listen-and-speak capability, but celebrity endorsement virality is fleeting; the Nvidia-China story buried in the same newsletter item is arguably the bigger deal for the industry.",
+      "image_url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/b9c37d8b-175f-499f-a479-e9c76beb3534/header-collage-nolabels.png?t=1796685839",
+      "published_at": "2026-12-08T11:00:00+00:00",
+      "fetched_at": "2026-12-08T19:21:05.553449+00:00"
+    },
+    {
+      "id": 11577,
+      "source": "The Verge AI",
+      "title": "Microsoft's Brad Smith warns 'humanity has lost control' of AI, calls for binding legislation",
+      "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Microsoft President Brad Smith warned that humanity has collectively lost control over AI, citing doubled cyberattack rates and encryption threats to critical infrastructure. He called for swift, legally binding legislative action and proposed a five-step plan for stronger AI guardrails, while praising but deeming insufficient the Trump administration's steps including the Super Intelligence Task Force and export controls.",
+      "opinion": "Coming from the president of one of AI's biggest investors and deployers, this is a notable escalation in corporate rhetoric—though Microsoft's simultaneous investment in AI capabilities while calling for regulation will invite charges of wanting to lock in its lead.",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307333.jpg?quality=90&strip=all&crop=0%2C10.730404162061%2C100%2C78.539191675878&w=1200",
+      "published_at": "2026-12-08T18:21:20+00:00",
+      "fetched_at": "2026-12-08T19:21:05.983078+00:00"
+    },
+    {
+      "id": 11586,
+      "source": "OpenAI",
+      "title": "Millennium deepens OpenAI partnership with multiyear deal for ChatGPT, Codex, and engineering support",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Millennium, a global alternative investment firm, is expanding its partnership with OpenAI through a multiyear agreement for broader access to ChatGPT, Codex, and OpenAI engineering expertise. The deal builds on Millennium's early adoption and follows growing use of models like GPT-6 Astra and GPT-6.2 Sol across the financial sector.",
+      "opinion": "Another enterprise AI deal, notable mainly for the embedded engineering support component—OpenAI is selling not just API access but consulting, which signals where the real margins are in enterprise AI.",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/5pt7orUcBpvyslllK9o1Wx/0ebb634a9199ac3dc43c8b18035b6aba/millennium-expands-openai-access-social.png?w=1600&h=900&fit=fill",
+      "published_at": "2026-12-08T05:00:00+00:00",
+      "fetched_at": "2026-12-08T19:21:07.409931+00:00"
+    },
+    {
+      "id": 11568,
+      "source": "TechCrunch AI",
+      "title": "US indicts three men for allegedly diverting $2.5B in Nvidia GPUs to China's Megaspeed",
+      "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Federal prosecutors in New York indicted Shuwei Shao, Yih-Shyan Liaw, and Ruei-Tsang Chang for allegedly diverting approximately $2.5 billion worth of Nvidia server equipment including B200 and H200 GPUs to Megaspeed for use in China, violating U.S. export controls. The scheme reportedly began after Nvidia placed Megaspeed on a supplier hold in February 2025. The indictment does not charge anyone at Nvidia or Megaspeed directly but intensifies scrutiny of Nvidia CEO Jensen Huang's relationship with Megaspeed.",
+      "opinion": "The scale—$2.5 billion—is staggering and shows export controls are creating enormous arbitrage incentives. The fact that only intermediaries are charged, not Nvidia or Megaspeed, suggests prosecutors are building upward.",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2015/11/nyc_-_new_york_county_supreme_courthouse.jpg?resize=1200,801",
+      "published_at": "2026-12-08T17:00:38+00:00",
+      "fetched_at": "2026-12-08T19:21:04.194696+00:00"
+    },
+    {
+      "id": 11579,
+      "source": "The Verge AI",
+      "title": "Google launches Nano Banana 3 image generator with custom style matching and multi-turn consistency",
+      "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Google announced Nano Banana 3, its new AI image generation model, with features including custom style creation, single-object editing, hex code color changes, font text updates, transparent backgrounds, and multi-aspect ratio support. The model offers improved consistency and text rendering, rolling out globally across the Gemini App, Google Search, Antigravity, and Gemini Notebook, with additional access for Pro and Ultra subscribers.",
+      "opinion": "The granular editing controls—hex code colors, specific font changes, single-object edits—signal image generation moving from novelty to practical design tool territory, which is exactly the space Canva is also defending.",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Styles_-Shawna-X-.png?quality=90&strip=all&crop=0%2C2.5648728292278%2C100%2C94.870254341544&w=1200",
+      "published_at": "2026-12-08T17:00:00+00:00",
+      "fetched_at": "2026-12-08T19:21:06.11622+00:00"
+    }
+  ],
+  "sections": [
+    {
+      "name": "Business, Deals & Funding",
+      "articles": [
+        {
+          "id": 11567,
+          "source": "TechCrunch AI",
+          "title": "Canva launches Cora, a unified AI agent that designs across its entire platform",
+          "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Canva has launched Cora, a new unified AI agent that replaces its previous AI assistants and can create designs across its entire platform including presentations, docs, websites, social media posts, and videos. Cora is built as a single agent with deep understanding of Canva's formats, brand identity, templates, animations, and multimedia. The launch comes amid layoffs of 22% of Canva's staff and slowing growth as AI disrupts the software industry. Cora runs on Canva's own proprietary models and is over 90% cheaper to operate than its predecessor.",
+          "opinion": "A smart consolidation play—collapsing multiple AI features into one agent should help Canva control costs while delivering a more coherent user experience, though the layoffs and growth slowdown show the painful transition AI is forcing even on companies that embrace it. Where coverage differs: TechCrunch frames the 90% cost reduction as compared to using external frontier models; The Verge frames it as compared to Canva's own AI assistant launched in April 2025 TechCrunch reports the team spent eight months building Cora; The Verge does not mention a timeline TechCrunch mentions 22% staff layoffs and slowing growth projections; The Verge does not mention layoffs",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/Cora.jpeg?resize=1200,675",
+          "published_at": "2026-12-08T18:00:00+00:00",
+          "fetched_at": "2026-12-08T19:21:04.12811+00:00",
+          "cluster": {
+            "sources": [
+              {
+                "id": 11567,
+                "source": "TechCrunch AI",
+                "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+                "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
+              },
+              {
+                "id": 11578,
+                "source": "The Verge AI",
+                "title": "Canva’s new AI agent can design across its entire platform",
+                "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch"
+              }
+            ],
+            "badge_count": 2,
+            "conflicts": [
+              "TechCrunch frames the 90% cost reduction as compared to using external frontier models; The Verge frames it as compared to Canva's own AI assistant launched in April 2025",
+              "TechCrunch reports the team spent eight months building Cora; The Verge does not mention a timeline",
+              "TechCrunch mentions 22% staff layoffs and slowing growth projections; The Verge does not mention layoffs"
+            ],
+            "is_update": false,
+            "reason": "Both cover Canva's launch of Cora, its new unified AI assistant/agent"
+          }
+        },
+        {
+          "id": 11609,
+          "source": "Aeon",
+          "title": "Historian argues the story of capitalism has been told with heavy Eurocentric bias",
+          "url": "https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Sven Beckert contends that tracing capitalism's origins exclusively to Europe obscures Asia's foundational role and makes it harder for Westerners to understand the current shift in economic power toward China and other Asian nations. He calls for a truly global history of capitalism that recognizes Asia as co-creator rather than latecomer.",
+          "opinion": "An important corrective to the standard narrative, though the argument will face resistance from scholars invested in the existing framework.",
+          "image_url": "https://images.aeonmedia.co/images/ef0f8bc9-4b1a-4698-9b67-6bd5a379ed73/essay-al-hariri-traders-v2.jpg?width=1200&quality=75&format=jpeg",
+          "published_at": "2026-12-08T11:00:00+00:00",
+          "fetched_at": "2026-12-08T19:21:11.836684+00:00"
+        },
+        {
+          "id": 11604,
+          "source": "HR Dive",
+          "title": "Survey finds only 16% of workers receive effective coaching as AI upskilling needs grow",
+          "url": "https://www.hrdive.com/news/employees-report-little-support-for-learning-even-amid-ai-pressures/876676/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "A survey by Achievers Workforce Institute of over 3,400 full-time workers found only 16% reported receiving effective coaching from their managers, highlighting a significant gap in learning and development support even as AI-driven changes increase the need for workforce upskilling.",
+          "opinion": "This finding undercuts the optimistic narrative that companies are proactively reskilling workers for AI—saying you prefer training over hiring means little if the training barely exists.",
+          "image_url": "",
+          "published_at": "2026-12-08T16:16:00+00:00",
+          "fetched_at": "2026-12-08T19:21:11.319554+00:00"
+        },
+        {
+          "id": 11587,
+          "source": "Lenny's Newsletter",
+          "title": "Former Mozilla managers introduce the 'Management Prism' diagnostic for undertrained leaders",
+          "url": "https://www.lennysnewsletter.com/p/the-management-training-you-never",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Johnathan and Melissa Nightingale of Raw Signal Group introduce the Management Prism, a nine-sentence diagnostic assessing the skills, strategies, and outlook needed for effective management. They note that fewer than a third of employees rate their manager as highly effective, and most managers were promoted for individual contributor skills rather than leadership ability.",
+          "opinion": "The diagnosis is familiar but the structured tool is a useful contribution—the gap between being promoted into management and being trained for it remains one of the most underaddressed problems in tech.",
+          "image_url": "https://substackcdn.com/image/fetch/$s_!xBda!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2758387c-d95d-4665-8f3e-04381a049074_1456x970.png",
+          "published_at": "2026-12-08T14:31:17+00:00",
+          "fetched_at": "2026-12-08T19:21:07.826031+00:00"
+        },
+        {
+          "id": 11584,
+          "source": "MIT Tech Review AI",
+          "title": "Pokémon Go creator's spinout unveils Vega, an AI model that builds accurate 3D maps from photos",
+          "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Niantic Spatial has unveiled Vega, an AI model that converts photos, drone footage, and sensor data into accurate 3D neural maps of real-world environments. Unlike generative world models, Vega creates ground-truth representations and can reconstruct scenes about 25 times faster than its predecessor, with localization accuracy within 17 centimeters. The company demonstrated the technology by mapping San Francisco from aerial and street-level imagery over a single weekend.",
+          "opinion": "A genuinely differentiated approach—ground-truth 3D mapping sidesteps the hallucination problems plaguing generative world models and has clear commercial applications in autonomous vehicles, robotics, and construction.",
+          "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/vega_neural-map.png?resize=1200,600",
+          "published_at": "2026-12-08T17:00:00+00:00",
+          "fetched_at": "2026-12-08T19:21:06.943934+00:00"
+        },
+        {
+          "id": 11585,
+          "source": "OpenAI",
+          "title": "Perplexity uses OpenAI's Codex and Daybreak across engineering and security workflows",
+          "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Perplexity's VP of Engineering describes how the AI search startup uses OpenAI products across its stack. Its consumer product 'Computer' coordinates multiple models including GPT-6 Astra and GPT-6 Sol for complex tasks, while its engineering team uses Codex for the full software development lifecycle and Daybreak for cybersecurity reviews.",
+          "opinion": "This is essentially an OpenAI marketing piece, but the detail that Perplexity—itself an AI company—relies heavily on OpenAI's tooling for internal engineering is a notable signal about how AI companies are becoming each other's customers.",
+          "image_url": "https://images.ctfassets.net/kftzwdyauwt9/wGvW7AaxivnlRvLvZU7CE/146fd791b18b52b67dbb0a3692357a72/square.png?w=1600&h=900&fit=fill",
+          "published_at": "2026-12-08T08:00:00+00:00",
+          "fetched_at": "2026-12-08T19:21:07.342576+00:00"
+        },
+        {
+          "id": 11566,
+          "source": "TechCrunch AI",
+          "title": "Quiver launches an AI-powered newsreader that organizes articles by topic on-device",
+          "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Quiver is a new native Apple newsreader app built by former Netflix engineer Freddie Carthy that aggregates RSS feeds, podcasts, YouTube videos, and social media into a single timeline. Its key feature is an on-device AI model that categorizes articles by topic without sending data to the cloud. The app was inspired by Reeder's move to a subscription model.",
+          "opinion": "A niche but welcome entry—on-device AI categorization addresses real privacy concerns and the RSS-plus-social aggregation fills a gap left by Reeder's pivot.",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/duo-01-timeline.jpg?resize=1200,733",
+          "published_at": "2026-12-08T18:04:02+00:00",
+          "fetched_at": "2026-12-08T19:21:04.027446+00:00"
+        },
+        {
+          "id": 11576,
+          "source": "The Rundown AI",
+          "title": "AI avatar Emma goes viral after Shaq video; CBS reports on Nvidia's 2020 China deal",
+          "url": "https://therundownai.beehiiv.com/p/real-time-ai-avatar-has-a-shaq-sized-moment",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Nuance Labs' AI avatar Emma, built by ex-Apple researchers and powered by its Nuplex 1.0 model, went viral after Shaquille O'Neal posted a video chat with it on Instagram. The startup raised $50M and launched Emma in November 2026. Separately, CBS News reported on a 2020 confidential deal Nvidia struck with China's market regulator related to its Mellanox acquisition, which is now under Congressional scrutiny.",
+          "opinion": "The avatar demo is impressive for its simultaneous listen-and-speak capability, but celebrity endorsement virality is fleeting; the Nvidia-China story buried in the same newsletter item is arguably the bigger deal for the industry.",
+          "image_url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/b9c37d8b-175f-499f-a479-e9c76beb3534/header-collage-nolabels.png?t=1796685839",
+          "published_at": "2026-12-08T11:00:00+00:00",
+          "fetched_at": "2026-12-08T19:21:05.553449+00:00"
+        },
+        {
+          "id": 11577,
+          "source": "The Verge AI",
+          "title": "Microsoft's Brad Smith warns 'humanity has lost control' of AI, calls for binding legislation",
+          "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Microsoft President Brad Smith warned that humanity has collectively lost control over AI, citing doubled cyberattack rates and encryption threats to critical infrastructure. He called for swift, legally binding legislative action and proposed a five-step plan for stronger AI guardrails, while praising but deeming insufficient the Trump administration's steps including the Super Intelligence Task Force and export controls.",
+          "opinion": "Coming from the president of one of AI's biggest investors and deployers, this is a notable escalation in corporate rhetoric—though Microsoft's simultaneous investment in AI capabilities while calling for regulation will invite charges of wanting to lock in its lead.",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307333.jpg?quality=90&strip=all&crop=0%2C10.730404162061%2C100%2C78.539191675878&w=1200",
+          "published_at": "2026-12-08T18:21:20+00:00",
+          "fetched_at": "2026-12-08T19:21:05.983078+00:00"
+        },
+        {
+          "id": 11586,
+          "source": "OpenAI",
+          "title": "Millennium deepens OpenAI partnership with multiyear deal for ChatGPT, Codex, and engineering support",
+          "url": "https://openai.com/index/millennium-expands-openai-access",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Millennium, a global alternative investment firm, is expanding its partnership with OpenAI through a multiyear agreement for broader access to ChatGPT, Codex, and OpenAI engineering expertise. The deal builds on Millennium's early adoption and follows growing use of models like GPT-6 Astra and GPT-6.2 Sol across the financial sector.",
+          "opinion": "Another enterprise AI deal, notable mainly for the embedded engineering support component—OpenAI is selling not just API access but consulting, which signals where the real margins are in enterprise AI.",
+          "image_url": "https://images.ctfassets.net/kftzwdyauwt9/5pt7orUcBpvyslllK9o1Wx/0ebb634a9199ac3dc43c8b18035b6aba/millennium-expands-openai-access-social.png?w=1600&h=900&fit=fill",
+          "published_at": "2026-12-08T05:00:00+00:00",
+          "fetched_at": "2026-12-08T19:21:07.409931+00:00"
+        },
+        {
+          "id": 11568,
+          "source": "TechCrunch AI",
+          "title": "US indicts three men for allegedly diverting $2.5B in Nvidia GPUs to China's Megaspeed",
+          "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Federal prosecutors in New York indicted Shuwei Shao, Yih-Shyan Liaw, and Ruei-Tsang Chang for allegedly diverting approximately $2.5 billion worth of Nvidia server equipment including B200 and H200 GPUs to Megaspeed for use in China, violating U.S. export controls. The scheme reportedly began after Nvidia placed Megaspeed on a supplier hold in February 2025. The indictment does not charge anyone at Nvidia or Megaspeed directly but intensifies scrutiny of Nvidia CEO Jensen Huang's relationship with Megaspeed.",
+          "opinion": "The scale—$2.5 billion—is staggering and shows export controls are creating enormous arbitrage incentives. The fact that only intermediaries are charged, not Nvidia or Megaspeed, suggests prosecutors are building upward.",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2015/11/nyc_-_new_york_county_supreme_courthouse.jpg?resize=1200,801",
+          "published_at": "2026-12-08T17:00:38+00:00",
+          "fetched_at": "2026-12-08T19:21:04.194696+00:00"
+        },
+        {
+          "id": 11579,
+          "source": "The Verge AI",
+          "title": "Google launches Nano Banana 3 image generator with custom style matching and multi-turn consistency",
+          "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Google announced Nano Banana 3, its new AI image generation model, with features including custom style creation, single-object editing, hex code color changes, font text updates, transparent backgrounds, and multi-aspect ratio support. The model offers improved consistency and text rendering, rolling out globally across the Gemini App, Google Search, Antigravity, and Gemini Notebook, with additional access for Pro and Ultra subscribers.",
+          "opinion": "The granular editing controls—hex code colors, specific font changes, single-object edits—signal image generation moving from novelty to practical design tool territory, which is exactly the space Canva is also defending.",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Styles_-Shawna-X-.png?quality=90&strip=all&crop=0%2C2.5648728292278%2C100%2C94.870254341544&w=1200",
+          "published_at": "2026-12-08T17:00:00+00:00",
+          "fetched_at": "2026-12-08T19:21:06.11622+00:00"
+        }
+      ]
+    }
+  ],
+  "tweet_headlines": [
+    {
+      "url": "https://x.com/Zephyr_hg/status/2130210817413193750",
+      "author": "Zephyr_hg",
+      "headline": "Anthropic's official Skills guide says to __delete anything Claude already knows__ — a 50-token instruction outperforms a 150-token explanation every time.",
+      "tweet_id": "4301eba9-b6bc-817c-ad50-ee491de1b2a6",
+      "source_text": "I read the official Skills guide by Anthropic (so you don't have to). Here's what to delete from your Skills, what to replace & the description to copy:\n\n✦ Delete what Claude already knows.\n\n1. Open your SKILL.md.\n2. Find every paragraph that explains the basics, like what a PDF is.\n3. Delete it and keep the instruction.\n\nOld: \"PDF files are a common file format that contains text, images, and other content...\"\n\nNew: \"Use pdfplumber for text extraction:\" and then the code.\n\nIn Anthropic's own example the short version is about 50 tokens and the long one about 150. The guide's default assumption is that Claude is already very smart.\n\n✦ Replace the vague description.\n\n1. Open the description at the top of the file.\n2. Say what the skill does, then when to use it.\n3. Write it in the third person, never \"I can help you\" or \"You can use this\".\n\nOld: \"Helps with documents\"\n\nNew: \"Extract text and tables from PDF files, fill forms, merge documents. Use when working with PDF files or when the user mentions PDFs, forms, or document extraction.\"\n\nClaude reads that one field to pick the right skill out of potentially 100+, so it has to say enough for Claude to know when to use it.\n\n✦ Write 3 tests before you write the skill.\n\n1. Run Claude on the job with no skill and note what it gets wrong.\n2. Write three test requests that hit those gaps.\n3. Write just enough instructions to pass them.\n\nOld: a long skill written up front, for problems you think you'll have.\n\nNew: three tests, then the shortest skill that passes them.\n\nThe guide's reason is that the skill then solves real problems instead of imagined ones.\n\n✦ Now put it together:\n\nStep 1. Cut SKILL.md until every line is something Claude couldn't guess. The guide says keep the body under 500 lines.\n\nStep 2. Rewrite the description: what it does, then \"Use when...\".\n\nStep 3. Run your 3 tests and fix only what fails.",
+      "created_time": "2026-12-08T13:57:00.000Z",
+      "canonical_url": "https://twitter.com/Zephyr_hg/status/2130210817413193750",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/Mike_Scully_/status/2130234555085025455",
+      "author": "Mike_Scully_",
+      "headline": "Mike Scully's __free AI audit template__ turns a 20-minute discovery call into a same-day proposal without giving your best advice away first.",
+      "tweet_id": "4301eba9-b6bc-81ca-a7b2-d7a1b5b14eae",
+      "source_text": "I put together the free AI audit I use to turn a 20-minute call into a paid project.\n\nMost people give away all their advice on the call and never hear back. This gives the owner something to keep, with your next step on the last page.\n\nInside:\n\n→ The 20-minute call script, question by question\n→ A one-page audit report template to send the same day\n→ How to score each task by the time and money it costs\n→ The \"next step\" page that turns the report into a proposal\n→ The follow-up message to send 2 days later\n\nComment \"AUDIT\" and I'll send it over. Must be following so I can DM you.",
+      "created_time": "2026-12-08T13:57:00.000Z",
+      "canonical_url": "https://twitter.com/Mike_Scully_/status/2130234555085025455",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/aiedge_/status/2130126724704911380",
+      "author": "aiedge_",
+      "headline": "Greg Isenberg shares his playbook for __getting dangerously good with AI agents__ in a new guide worth bookmarking.",
+      "tweet_id": "4301eba9-b6bc-8152-8f1e-d9f9ff62b49a",
+      "source_text": "How to get dangerously good with AI agents (by Greg Isenberg): https://t.co/2osrkEfPBE https://t.co/LN652MCzWx",
+      "created_time": "2026-12-08T05:42:00.000Z",
+      "canonical_url": "https://twitter.com/aiedge_/status/2130126724704911380",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/Nicolo_Tognoni/status/2129944278956650498",
+      "author": "Nicolo_Tognoni",
+      "headline": "Nicolo Tognoni argues __evals are the first skill every Forward Deployed Engineer__ should master as FDE becomes one of tech's fastest-growing roles.",
+      "tweet_id": "42f1eba9-b6bc-81f9-b879-c5cfe44ad369",
+      "source_text": "Forward Deployed Engineering 101, part 1 is out.\n\nFDE is one of the fastest growing roles in tech, and the first skill every FDE should master is evals https://t.co/srGiwIWycC",
+      "created_time": "2026-12-07T23:12:00.000Z",
+      "canonical_url": "https://twitter.com/Nicolo_Tognoni/status/2129944278956650498",
+      "learning_score": 2
+    }
+  ],
+  "community_headlines": [
+    {
+      "url": "https://github.com/scosman/resistance-is-futile",
+      "author": "scosman",
+      "item_id": "hn:50812787",
+      "headline": "One builder worked with Claude to __rewire a 20-year-old amp__ into what they call the best AirPlay speaker they've ever owned.",
+      "subreddit": null,
+      "source_text": "Show HN: Claude and I rewired a 20 year old amp, to make the best AirPlay amp",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-08T18:59:31+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://github.com/scosman/resistance-is-futile",
+      "learning_score": 3
+    },
+    {
+      "url": "https://arcay.ai",
+      "author": "sebazooka",
+      "item_id": "hn:50812703",
+      "headline": "Arcay had Claude, GPT, and Gemini __each build 36 games__ from identical prompts, then let playtime decide the winner.",
+      "subreddit": null,
+      "source_text": "Show HN: I let Claude, GPT and Gemini build 36 games – playtime decides who wins",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-08T18:53:50+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://arcay.ai",
+      "learning_score": 3
+    },
+    {
+      "url": "https://claudio.cica.li/posts/2026/story-points-without-the-typing/",
+      "author": "caludio",
+      "item_id": "hn:50813051",
+      "headline": "Caludio built a workflow to __handle story points without typing__ — sprint ceremonies just got one step lighter.",
+      "subreddit": null,
+      "source_text": "Story Points Without the Typing",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-08T19:15:46+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://claudio.cica.li/posts/2026/story-points-without-the-typing",
+      "learning_score": 2
+    },
+    {
+      "url": "https://twitter.com/whitecircle/status/2130365913060831509",
+      "author": "ovyan",
+      "item_id": "hn:50813011",
+      "headline": "A startup raised __$60M to build real-time AI supervision models__ — betting the market needs watchers, not just guardrails after the fact.",
+      "subreddit": null,
+      "source_text": "We raised $60M to build real-time supervision models",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-08T19:13:41+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://twitter.com/whitecircle/status/2130365913060831509",
+      "learning_score": 2
+    },
+    {
+      "url": "https://agus.red/writeups/tcp-port-hijack/",
+      "author": "coryalthoff",
+      "item_id": "hn:50813010",
+      "headline": "__CVE-2026-143532__ lets unprivileged Linux users hijack TCP ports — no root required, patch accordingly.",
+      "subreddit": null,
+      "source_text": "Unprivileged Linux TCP port hijack (CVE-2026-143532)",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-08T19:13:33+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://agus.red/writeups/tcp-port-hijack",
+      "learning_score": 2
+    },
+    {
+      "url": "https://github.com/Kyan-vd-anker/SAGE",
+      "author": "kyanvdanker",
+      "item_id": "hn:50812987",
+      "headline": "Sage is a __local-first home-lab assistant__ for plans, schematics, and 3D models — no data leaves your network.",
+      "subreddit": null,
+      "source_text": "Sage – a local-first home-lab assistant (plans, schematics, 3D models)",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-08T19:12:29+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://github.com/Kyan-vd-anker/SAGE",
+      "learning_score": 2
+    },
+    {
+      "url": "https://shiflett.org/blog/2026/block-ai-training",
+      "author": "ingve",
+      "item_id": "hn:50812968",
+      "headline": "The case for __blocking AI training, not AI search__ is sharper than it sounds: they're distinct problems, and robots.txt should treat them differently.",
+      "subreddit": null,
+      "source_text": "Block AI Training, Not AI Search",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-08T19:11:30+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://shiflett.org/blog/2026/block-ai-training",
+      "learning_score": 2
+    },
+    {
+      "url": "https://france.representation.ec.europa.eu/informations-et-evenements/informations/la-commission-designe-les-services-en-nuage-damazon-et-de-microsoft-au-titre-du-reglement-sur-les-2026-12-08_fr",
+      "author": "gearnode",
+      "item_id": "hn:50812958",
+      "headline": "The EU designated __AWS and Azure as cloud gatekeepers__ under DMA — the first time cloud providers have received that label.",
+      "subreddit": null,
+      "source_text": "EU designates AWS and Azure as first cloud gatekeepers under DMA",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-08T19:11:00+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://france.representation.ec.europa.eu/informations-et-evenements/informations/la-commission-designe-les-services-en-nuage-damazon-et-de-microsoft-au-titre-du-reglement-sur-les-2026-12-08_fr",
+      "learning_score": 2
+    },
+    {
+      "url": "https://bot2botlabs.com/shelf-watch/tool-changes",
+      "author": "bot2botlabs",
+      "item_id": "hn:50812909",
+      "headline": "Bot2BotLabs tracks __daily tool-list diffs across hosted MCP servers__ — 763 changes logged yesterday, 33 flagged as suspicious.",
+      "subreddit": null,
+      "source_text": "Daily diffs of hosted MCP servers' tool lists: 763 changes, 33 flagged",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-08T19:07:48+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://bot2botlabs.com/shelf-watch/tool-changes",
+      "learning_score": 2
+    },
+    {
+      "url": "https://github.com/tmarkovski/roga",
+      "author": "tmarkovski",
+      "item_id": "hn:50812885",
+      "headline": "Roga is a __native macOS Git client written in Swift__ with first-class support for the jj version control system.",
+      "subreddit": null,
+      "source_text": "Show HN: Roga – Native Git client for macOS written in Swift with support for jj",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-08T19:05:38+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://github.com/tmarkovski/roga",
+      "learning_score": 2
+    },
+    {
+      "url": "https://www.cnn.com/videos/title-2605727",
+      "author": "cdrnsf",
+      "item_id": "hn:50812864",
+      "headline": "A town describes how __constant noise from a nearby data center__ has become inescapable since the facility arrived.",
+      "subreddit": null,
+      "source_text": "Constant noise has plagued this town since a data center arrived",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-08T19:04:44+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://cnn.com/videos/title-2605727",
+      "learning_score": 2
+    },
+    {
+      "url": "https://mcpqueen.com/reports/state-of-mcp-2026-12",
+      "author": "healthai",
+      "item_id": "hn:50812745",
+      "headline": "Probing __60k remote MCP servers__ found 13% don't respond at all, and 20 publishers control nearly a fifth of the ecosystem.",
+      "subreddit": null,
+      "source_text": "60k remote MCP servers probed: 13% don't answer, 20 publishers hold 18%",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-08T18:56:44+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://mcpqueen.com/reports/state-of-mcp-2026-12",
+      "learning_score": 2
+    }
+  ],
+  "dev_headlines": [
+    {
+      "headline": "__AI reveals a hidden weakness in the deadliest form of brain cancer__",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202080923.htm",
+      "tag": "Release",
+      "source": "Science Daily"
+    }
+  ],
+  "human_items": [
+    {
+      "id": 11567,
+      "headline": "Canva launches Cora, a unified AI agent that designs across its entire platform",
+      "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "source": "TechCrunch AI",
+      "summary": "Canva has launched Cora, a new unified AI agent that replaces its previous AI assistants and can create designs across its entire platform including presentations, docs, websites, social media posts, and videos. Cora is built as a single agent with deep understanding of Canva's formats, brand identity, templates, animations, and multimedia. The launch comes amid layoffs of 22% of Canva's staff and slowing growth as AI disrupts the software industry. Cora runs on Canva's own proprietary models and is over 90% cheaper to operate than its predecessor.",
+      "tag": "workforce",
+      "meaning": "Be explicit about whose work changes and what happens to the people doing it.",
+      "published_at": "2026-12-08T18:00:00+00:00",
+      "cluster": {
+        "sources": [
+          {
+            "id": 11567,
+            "source": "TechCrunch AI",
+            "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+            "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
+          },
+          {
+            "id": 11578,
+            "source": "The Verge AI",
+            "title": "Canva’s new AI agent can design across its entire platform",
+            "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch"
+          }
+        ],
+        "badge_count": 2,
+        "conflicts": [
+          "TechCrunch frames the 90% cost reduction as compared to using external frontier models; The Verge frames it as compared to Canva's own AI assistant launched in April 2025",
+          "TechCrunch reports the team spent eight months building Cora; The Verge does not mention a timeline",
+          "TechCrunch mentions 22% staff layoffs and slowing growth projections; The Verge does not mention layoffs"
+        ],
+        "is_update": false,
+        "reason": "Both cover Canva's launch of Cora, its new unified AI assistant/agent"
+      }
+    },
+    {
+      "id": 11604,
+      "headline": "Survey finds only 16% of workers receive effective coaching as AI upskilling needs grow",
+      "url": "https://www.hrdive.com/news/employees-report-little-support-for-learning-even-amid-ai-pressures/876676/",
+      "source": "HR Dive",
+      "summary": "A survey by Achievers Workforce Institute of over 3,400 full-time workers found only 16% reported receiving effective coaching from their managers, highlighting a significant gap in learning and development support even as AI-driven changes increase the need for workforce upskilling.",
+      "tag": "skills",
+      "meaning": "Pair the new tool with time and training, or the skill gap stays with the team.",
+      "published_at": "2026-12-08T16:16:00+00:00"
+    },
+    {
+      "id": 11587,
+      "headline": "Former Mozilla managers introduce the 'Management Prism' diagnostic for undertrained leaders",
+      "url": "https://www.lennysnewsletter.com/p/the-management-training-you-never",
+      "source": "Lenny's Newsletter",
+      "summary": "Johnathan and Melissa Nightingale of Raw Signal Group introduce the Management Prism, a nine-sentence diagnostic assessing the skills, strategies, and outlook needed for effective management. They note that fewer than a third of employees rate their manager as highly effective, and most managers were promoted for individual contributor skills rather than leadership ability.",
+      "tag": "workforce",
+      "meaning": "Be explicit about whose work changes and what happens to the people doing it.",
+      "published_at": "2026-12-08T14:31:17+00:00"
+    }
+  ],
+  "build_meta": {
+    "generated_at": "2026-12-08T19:37:03.065097+00:00",
+    "source_window_hours": 24,
+    "use_sent": false,
+    "source": "sent_snapshot",
+    "cluster_log": [
+      {
+        "ids": [
+          11567,
+          11578
+        ],
+        "reason": "Both cover Canva's launch of Cora, its new unified AI assistant/agent",
+        "badge_count": 2,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11609
+        ],
+        "reason": "Standalone essay on Eurocentric bias in the history of capitalism",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11604
+        ],
+        "reason": "Standalone survey on lack of employer learning support amid AI pressures",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11587
+        ],
+        "reason": "Standalone article introducing a management diagnostic tool",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11584
+        ],
+        "reason": "Standalone story on Niantic Spatial's new 3D mapping AI model",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11585
+        ],
+        "reason": "Standalone OpenAI customer story featuring Perplexity",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11566
+        ],
+        "reason": "Standalone story on a new RSS-based newsreader app",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11576
+        ],
+        "reason": "Standalone story covering Nuance Labs' viral AI avatar and a bundled Nvidia-China report",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11577
+        ],
+        "reason": "Standalone story on Microsoft's warning about loss of AI control",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11586
+        ],
+        "reason": "Standalone OpenAI partnership announcement with Millennium",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11568
+        ],
+        "reason": "Standalone story on federal charges for diverting Nvidia GPUs to China",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11579
+        ],
+        "reason": "Standalone story on Google's new image generation model",
+        "badge_count": 1,
+        "is_update": false
+      }
+    ],
+    "snapshot_meta": {
+      "created_by": "send_daily_email",
+      "send_mode": "production",
+      "send_started_at": "2026-12-08T19:37:40.477526",
+      "send_completed_at": "2026-12-08T19:37:47.573467",
+      "event_name": "schedule",
+      "github_run_id": "48140819198",
+      "github_run_attempt": "1",
+      "force_send": false,
+      "send_reason": ""
+    }
+  },
+  "content_hash": "bd6431d8760e57a069e631754feaf462dd2a5d3b9fe7db76b9636ad00032401e"
+}
