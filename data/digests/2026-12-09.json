@@ -1,0 +1,926 @@
+{
+  "schema_version": "digest-json-v1",
+  "digest_date": "2026-12-09",
+  "issue_id": "20261209",
+  "subject_line": "ISSUE 61209 · 14 STORIES · 11 MIN READ",
+  "intro": "The internet's security foundations are shaking today as AI labs' cryptographic discoveries have the NSA urging an \"immediate\" shift to post-quantum standards, Cloudflare's CEO hinting at Bitcoin vulnerabilities (cue the crypto community meltdown), and frustrated cryptographers demanding proper scientific disclosure over marketing theatrics. It's a day of big reveals across the board — Google dropped both a benchmark-topping image model and a globally available AI work agent, Pew confirmed Americans are souring on AI even as adoption surges, and that eerily accurate \"AI 2027\" doom report? MIT says its technical predictions are running ahead of schedule. Buckle in.",
+  "article_count": 14,
+  "stories": [
+    {
+      "id": 11621,
+      "source": "The Rundown AI",
+      "title": "Google releases Nano Banana 3 with advanced editing and layer support",
+      "url": "https://therundownai.beehiiv.com/p/google-new-banana-brings-editing-to-the-forefront",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Google released Nano Banana 3, an image generation model focused on editing capabilities including layers, transparency, granular object manipulation, hex code color inputs, and font name support. It outperforms OpenAI's GPT-Image-2.5 Sunburst in most benchmarks and is available across Google's ecosystem at $0.034 per 1K-resolution image. Separately, Anthropic math researcher Levent Alpöge announced using Claude to solve multiple major unsolved number theory problems.",
+      "opinion": "The layered editing and precise control features position Banana 3 as a serious production tool rather than just a generation toy. The Anthropic math claim, if verified, would be a landmark moment for AI-assisted scientific discovery. Where coverage differs: The Verge reports rolling out across Gemini App, Google Search, Antigravity, and Gemini Notebook with Pro/Ultra subscriber extras; The Rundown AI emphasizes benchmark superiority over GPT-Image-2.5 Sunburst and quotes a price of $0.034 per 1K-resolution image",
+      "image_url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/20815db8-92b8-472a-b02d-ecae78cea083/Screenshot_2026-12-08_at_2.30.13_PM.png?t=1796761849",
+      "published_at": "2026-12-09T11:00:00+00:00",
+      "fetched_at": "2026-12-09T22:07:29.619819+00:00",
+      "cluster": {
+        "sources": [
+          {
+            "id": 11621,
+            "source": "The Rundown AI",
+            "title": "Google’s new Banana brings editing to the forefront",
+            "url": "https://therundownai.beehiiv.com/p/google-new-banana-brings-editing-to-the-forefront"
+          }
+        ],
+        "badge_count": 1,
+        "conflicts": [
+          "The Verge reports rolling out across Gemini App, Google Search, Antigravity, and Gemini Notebook with Pro/Ultra subscriber extras; The Rundown AI emphasizes benchmark superiority over GPT-Image-2.5 Sunburst and quotes a price of $0.034 per 1K-resolution image"
+        ],
+        "is_update": true,
+        "reason": "Same event as yesterday:11 — both cover Google's Nano Banana 3 image generation model launch and its editing capabilities."
+      }
+    },
+    {
+      "id": 11623,
+      "source": "The Verge AI",
+      "title": "AI labs' secretive cryptography findings spark crypto backlash and post-quantum urgency",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "OpenAI and Anthropic announced discoveries of weaknesses in internet cryptography, triggering two distinct reactions. Cloudflare CEO Matthew Prince vaguely suggested Bitcoin's cryptographic flaws don't even require quantum computers to exploit, sparking backlash from the crypto community on X — with accusations of market manipulation amid a 32% Bitcoin decline over the past month. Meanwhile, the NSA released guidance to 'immediately accelerate' the transition to post-quantum cryptographic standards, and experts describe the overhaul as akin to ripping out and redoing all the plumbing in a house. Cryptographers are frustrated that the AI labs are announcing potentially significant findings more like marketing material than proper scientific disclosure.",
+      "opinion": "The secrecy around these findings is counterproductive — it fuels speculation and market manipulation accusations while leaving the security community unable to assess the actual threat. Responsible disclosure norms exist for a reason. Where coverage differs: The Verge (Prince story) reports Bitcoin down 32% over the past month from nearly $75,000 to around $51,000; The Verge (crypto article) describes the AI findings as adding 'new urgency and confusion' to a decades-old known threat",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25299198/STK453_Privacy_A_CVirginia.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+      "published_at": "2026-12-09T17:34:17+00:00",
+      "fetched_at": "2026-12-09T22:07:30.159824+00:00",
+      "cluster": {
+        "sources": [
+          {
+            "id": 11623,
+            "source": "The Verge AI",
+            "title": "The transition to post-quantum cryptography is urgent but confusing",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing"
+          },
+          {
+            "id": 11622,
+            "source": "The Verge AI",
+            "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
+            "url": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare"
+          }
+        ],
+        "badge_count": 2,
+        "conflicts": [
+          "The Verge (Prince story) reports Bitcoin down 32% over the past month from nearly $75,000 to around $51,000; The Verge (crypto article) describes the AI findings as adding 'new urgency and confusion' to a decades-old known threat"
+        ],
+        "is_update": false,
+        "reason": "Both articles stem from the same event: AI companies (OpenAI and Anthropic) announcing discoveries of weaknesses in internet cryptography, with one covering the social media backlash and Bitcoin price impact and the other covering the technical urgency of the post-quantum transition."
+      }
+    },
+    {
+      "id": 11628,
+      "source": "Ars Technica AI",
+      "title": "Backblaze caught sending customer file names to LinkedIn via tracking pixel",
+      "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "A security researcher discovered that Backblaze's B2 cloud storage file browsing interface included a LinkedIn tracking pixel that sent file names and metadata to LinkedIn's ad platform. Backblaze CEO confirmed the tracker has been removed, calling it unintentional. This is the second such incident — a Facebook pixel similarly exposed file metadata in 2021. Backblaze has committed to updating its privacy policy.",
+      "opinion": "Two tracking pixel incidents exposing customer file metadata in five years suggests a systemic problem with how Backblaze manages third-party scripts on authenticated pages, not isolated accidents.",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2213358269-1024x648.jpg",
+      "published_at": "2026-12-09T19:24:38+00:00",
+      "fetched_at": "2026-12-09T22:07:30.672175+00:00"
+    },
+    {
+      "id": 11649,
+      "source": "Harvard Business Review",
+      "title": "HBR outlines four strategies for AI-era sales team transformation",
+      "url": "/2026/12/is-your-sales-team-built-for-the-ai-era",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Harvard Business Review discusses four strategies for sales leaders to adapt their teams for AI: changes in hiring practices, onboarding processes, coaching methods, and employee retention approaches.",
+      "opinion": "A lightweight framework piece — useful as a conversation starter for sales leadership but light on specific implementation detail.",
+      "image_url": "",
+      "published_at": "2026-12-09T13:15:57+00:00",
+      "fetched_at": "2026-12-09T22:07:36.101548+00:00"
+    },
+    {
+      "id": 11640,
+      "source": "Lenny's Newsletter",
+      "title": "Metaview CTO describes path to 90% company-wide AI adoption",
+      "url": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Metaview CTO Nick Mayhew describes how his company went from sub-20% to nearly 90% AI adoption in under a year by wrapping an analytics database in an MCP so anyone can query live data in plain English using Claude Code. They built Rook, an internal Slack-based coding agent with over 3,500 sessions and 1,600 merged PRs. The head of finance started shipping PRs. Mayhew tracks adoption by tool rather than just license count and sees 2027 as the year of agent cost optimization.",
+      "opinion": "The MCP-wrapped analytics database letting non-engineers query data in plain English is one of the most compelling practical AI adoption stories — it shows how infrastructure choices, not just tool access, drive real adoption.",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!GcNL!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd55e13d8-1952-43ee-9276-3f4cbee0d853_728x524.png",
+      "published_at": "2026-12-09T13:02:44+00:00",
+      "fetched_at": "2026-12-09T22:07:32.621911+00:00"
+    },
+    {
+      "id": 11630,
+      "source": "MIT Tech Review AI",
+      "title": "MIT Tech Review finds 'AI 2027' doom report's technical predictions broadly on track",
+      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "MIT Technology Review examined the April 2025 'AI 2027' report by Daniel Kokotajlo and the AI Futures Project, which predicted AI development through 2027 ending in scenarios from managed utopia to extinction. As of December 2026, the report's technical forecasts — revenue, power usage, data center spending, coding/hacking capabilities — have proven broadly accurate, with math and hacking capabilities running ahead of schedule. However, the report has been less accurate at predicting societal effects. An independent tracker broke the scenario into 66 testable hypotheses.",
+      "opinion": "The divergence between accurate technical predictions and inaccurate societal ones is itself informative — it suggests AI capabilities advance more predictably than human institutions respond, which is arguably the more dangerous finding.",
+      "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/predictions1b.jpg?resize=1200,600",
+      "published_at": "2026-12-09T14:54:05+00:00",
+      "fetched_at": "2026-12-09T22:07:31.14583+00:00"
+    },
+    {
+      "id": 11632,
+      "source": "OpenAI",
+      "title": "OpenAI and Moonshot introduce escalating ChatGPT interventions to prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "OpenAI partnered with violence prevention organization Moonshot to add automated interventions in ChatGPT for users showing persistent interest in violence. Measures escalate from in-chat warnings to displaying crisis support resources (with teen-specific messaging) to temporarily pausing account access for 24 hours. The interventions target conversations showing persistent concerning patterns, not general discussions about violence like news events.",
+      "opinion": "The escalating intervention model is a sensible graduated approach. The teen-specific messaging suggesting trusted adults shows thoughtful design, though the 24-hour pause mechanism will inevitably generate false positive frustrations.",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/6DVsyPAAqIbAIekonBYrY7/c3feed6f527e0580b14a9b3c8061d0b7/violence-interventions-in-chatgpt-social.png?w=1600&h=900&fit=fill",
+      "published_at": "2026-12-09T18:00:00+00:00",
+      "fetched_at": "2026-12-09T22:07:31.654253+00:00"
+    },
+    {
+      "id": 11662,
+      "source": "Pew Research Center",
+      "title": "Pew Research finds Americans' views of AI turned more negative in 2026",
+      "url": "https://www.pewresearch.org/internet/2026/12/09/ai-attitudes-appendix-detailed-tables/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Pew Research Center published a report finding that Americans' views of AI turned more negative in 2026. Related findings include that Americans increasingly see AI summaries in search results, the share getting news from AI chatbots has risen since 2025, and Americans are open to AI in healthcare but want humans making final calls.",
+      "opinion": "The growing negativity alongside rising usage suggests a familiarity-breeds-contempt dynamic — people are using AI more but liking it less, which could shape regulatory appetite heading into 2027.",
+      "image_url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2026/12/PI_2026.12.09_ai-attitudes_featured.png?w=1200&h=628&crop=1",
+      "published_at": "2026-12-09T14:59:46+00:00",
+      "fetched_at": "2026-12-09T22:07:37.800729+00:00"
+    },
+    {
+      "id": 11610,
+      "source": "TechCrunch AI",
+      "title": "Nvidia reduces CEO Jensen Huang's salary to $1 through fiscal 2028",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Nvidia reduced CEO Jensen Huang's annual base salary to $1 through fiscal year 2028, with no cash incentive plan or new equity awards during that period. The change follows Huang's reinstatement as President and CEO after CFO Colette Kress served as interim CEO. Kress received a $250,000 cash stipend and $20 million in stock for her interim service.",
+      "opinion": "The $1 salary is a governance signal in a turbulent period for Nvidia — between the GPU diversion indictments and Congressional scrutiny, Huang is signaling alignment with shareholders at a moment when the company needs to project stability.",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/01/GettyImages-2256813240.jpg?resize=1200,800",
+      "published_at": "2026-12-09T21:48:56+00:00",
+      "fetched_at": "2026-12-09T22:07:27.427024+00:00"
+    },
+    {
+      "id": 11633,
+      "source": "OpenAI",
+      "title": "Mazda and OpenAI use Astra AI agent to optimize automotive crash safety and aerodynamics",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Mazda and OpenAI collaborated using Astra, an AI agent system built on Codex, to optimize automotive components. Astra designed a crash can absorbing nearly twice the energy of a rectangular blank while weighing less. For aerodynamics, it found a face panel with 12.8% lower local pressure deficit, though full-vehicle simulations showed localized improvements didn't always translate to overall drag reduction.",
+      "opinion": "The finding that localized aerodynamic improvements didn't translate to full-vehicle gains is the most honest and valuable part of this story — it shows AI as a tool that reveals design trade-offs rather than just generating better numbers.",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/1bnaBYCERiCxW37ZXdSIFr/77e342c3a6ef97573d2b02a24a586029/mazda-openai-automotive-design-astra-social.png?w=1600&h=900&fit=fill",
+      "published_at": "2026-12-09T16:00:00+00:00",
+      "fetched_at": "2026-12-09T22:07:31.718581+00:00"
+    },
+    {
+      "id": 11611,
+      "source": "TechCrunch AI",
+      "title": "World Mechanics launches with $30M to build interpretability tools for physical AI models",
+      "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "World Mechanics launched with $30 million in pre-seed funding led by a16z to focus on interpretability for physical AI models controlling robots and machines. Co-founded by Sonia Joseph (ex-Meta AI), Constantin Venhoff (ex-Meta/Anthropic), and Ananya Kachru (ex-Incandescent), the company aims to apply interpretability techniques to understand what physical AI models process — video, sensor data, tactile information — rather than relying on language-based reasoning traces. They discovered one model represents direction as a 60-dimensional hypersphere with MLP neurons acting like a compass.",
+      "opinion": "Applying interpretability to physical AI is a compelling and underexplored direction. The 60-dimensional compass finding suggests these models develop surprisingly structured internal representations worth understanding before deploying them in safety-critical robotics.",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303423320.jpg?resize=1200,800",
+      "published_at": "2026-12-09T21:17:22+00:00",
+      "fetched_at": "2026-12-09T22:07:27.603461+00:00"
+    },
+    {
+      "id": 11634,
+      "source": "OpenAI",
+      "title": "OpenAI publishes first detailed study of ChatGPT's energy, water, and emissions footprint",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "OpenAI published research estimating ChatGPT and Codex resource usage for July 2026. A median query uses 0.33 watt-hours of electricity and 0.002 mL of data center water; averages are much higher due to demanding tasks like Codex coding jobs (2.9 Wh electricity, 0.97 mL data center water). Emissions average 1.5 grams CO2 per query. OpenAI claims this is the first industry study reporting both direct and indirect resource usage, noting prior estimates varied widely due to inconsistent measurement.",
+      "opinion": "Publishing actual numbers is commendable transparency, though the gap between median and average values — nearly 9x for electricity — shows how much heavy workloads like Codex dominate resource consumption. The real question is what happens as agent-style workloads become the norm.",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/7Aae6wokZ2a4HDnvg2n2sD/a3684220c0b37e946e680650fa819426/how-much-water-and-electricity-does-ai-use-social.png?w=1600&h=900&fit=fill",
+      "published_at": "2026-12-09T09:00:00+00:00",
+      "fetched_at": "2026-12-09T22:07:31.804558+00:00"
+    },
+    {
+      "id": 11612,
+      "source": "TechCrunch AI",
+      "title": "Senator Hawley introduces first Republican data center moratorium bill",
+      "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Senator Josh Hawley (R-MO) introduced the Moratorium on AI Data Centers Act, the first such bill from a Republican senator. It would impose a one-year halt on construction unless facilities cover all utility costs, disclose financial incentives, allow community input, avoid NDAs, and pay 150% of market value for land taken via eminent domain. Only 1 in 9 Americans support local data center construction, and just 1 of 47 November ballot initiatives favored data center buildouts.",
+      "opinion": "The bipartisan nature of data center backlash — a Republican senator now joining the push — suggests this will become a real constraint on AI infrastructure buildout regardless of which party controls Congress.",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2297953416.jpg?resize=1200,800",
+      "published_at": "2026-12-09T20:53:13+00:00",
+      "fetched_at": "2026-12-09T22:07:27.672635+00:00"
+    },
+    {
+      "id": 11624,
+      "source": "The Verge AI",
+      "title": "Google globally rolls out Gemini AI agent for Workspace with customizable 'Minis'",
+      "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Google is globally rolling out its Gemini AI agent, a cloud-based work assistant operating across Google Workspace and connected services like Slack. It can pull from email, documents, and calendars to complete tasks across devices. Google is also introducing 'Minis' — specialized AI agents individuals or teams can create for specific functions. The agent is built on Google's Gemini 4 Neon model but also supports Claude Opus 5.5, Sonnet 5.5, and soon OpenAI models.",
+      "opinion": "Supporting third-party models including Claude and OpenAI inside a Google product is a notable strategic shift — Google is positioning Workspace as a platform rather than a walled garden, betting that ecosystem lock-in matters more than model exclusivity.",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "published_at": "2026-12-09T14:30:00+00:00",
+      "fetched_at": "2026-12-09T22:07:30.228386+00:00"
+    }
+  ],
+  "sections": [
+    {
+      "name": "Business, Deals & Funding",
+      "articles": [
+        {
+          "id": 11621,
+          "source": "The Rundown AI",
+          "title": "Google releases Nano Banana 3 with advanced editing and layer support",
+          "url": "https://therundownai.beehiiv.com/p/google-new-banana-brings-editing-to-the-forefront",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Google released Nano Banana 3, an image generation model focused on editing capabilities including layers, transparency, granular object manipulation, hex code color inputs, and font name support. It outperforms OpenAI's GPT-Image-2.5 Sunburst in most benchmarks and is available across Google's ecosystem at $0.034 per 1K-resolution image. Separately, Anthropic math researcher Levent Alpöge announced using Claude to solve multiple major unsolved number theory problems.",
+          "opinion": "The layered editing and precise control features position Banana 3 as a serious production tool rather than just a generation toy. The Anthropic math claim, if verified, would be a landmark moment for AI-assisted scientific discovery. Where coverage differs: The Verge reports rolling out across Gemini App, Google Search, Antigravity, and Gemini Notebook with Pro/Ultra subscriber extras; The Rundown AI emphasizes benchmark superiority over GPT-Image-2.5 Sunburst and quotes a price of $0.034 per 1K-resolution image",
+          "image_url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/20815db8-92b8-472a-b02d-ecae78cea083/Screenshot_2026-12-08_at_2.30.13_PM.png?t=1796761849",
+          "published_at": "2026-12-09T11:00:00+00:00",
+          "fetched_at": "2026-12-09T22:07:29.619819+00:00",
+          "cluster": {
+            "sources": [
+              {
+                "id": 11621,
+                "source": "The Rundown AI",
+                "title": "Google’s new Banana brings editing to the forefront",
+                "url": "https://therundownai.beehiiv.com/p/google-new-banana-brings-editing-to-the-forefront"
+              }
+            ],
+            "badge_count": 1,
+            "conflicts": [
+              "The Verge reports rolling out across Gemini App, Google Search, Antigravity, and Gemini Notebook with Pro/Ultra subscriber extras; The Rundown AI emphasizes benchmark superiority over GPT-Image-2.5 Sunburst and quotes a price of $0.034 per 1K-resolution image"
+            ],
+            "is_update": true,
+            "reason": "Same event as yesterday:11 — both cover Google's Nano Banana 3 image generation model launch and its editing capabilities."
+          }
+        },
+        {
+          "id": 11623,
+          "source": "The Verge AI",
+          "title": "AI labs' secretive cryptography findings spark crypto backlash and post-quantum urgency",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "OpenAI and Anthropic announced discoveries of weaknesses in internet cryptography, triggering two distinct reactions. Cloudflare CEO Matthew Prince vaguely suggested Bitcoin's cryptographic flaws don't even require quantum computers to exploit, sparking backlash from the crypto community on X — with accusations of market manipulation amid a 32% Bitcoin decline over the past month. Meanwhile, the NSA released guidance to 'immediately accelerate' the transition to post-quantum cryptographic standards, and experts describe the overhaul as akin to ripping out and redoing all the plumbing in a house. Cryptographers are frustrated that the AI labs are announcing potentially significant findings more like marketing material than proper scientific disclosure.",
+          "opinion": "The secrecy around these findings is counterproductive — it fuels speculation and market manipulation accusations while leaving the security community unable to assess the actual threat. Responsible disclosure norms exist for a reason. Where coverage differs: The Verge (Prince story) reports Bitcoin down 32% over the past month from nearly $75,000 to around $51,000; The Verge (crypto article) describes the AI findings as adding 'new urgency and confusion' to a decades-old known threat",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25299198/STK453_Privacy_A_CVirginia.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+          "published_at": "2026-12-09T17:34:17+00:00",
+          "fetched_at": "2026-12-09T22:07:30.159824+00:00",
+          "cluster": {
+            "sources": [
+              {
+                "id": 11623,
+                "source": "The Verge AI",
+                "title": "The transition to post-quantum cryptography is urgent but confusing",
+                "url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing"
+              },
+              {
+                "id": 11622,
+                "source": "The Verge AI",
+                "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
+                "url": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare"
+              }
+            ],
+            "badge_count": 2,
+            "conflicts": [
+              "The Verge (Prince story) reports Bitcoin down 32% over the past month from nearly $75,000 to around $51,000; The Verge (crypto article) describes the AI findings as adding 'new urgency and confusion' to a decades-old known threat"
+            ],
+            "is_update": false,
+            "reason": "Both articles stem from the same event: AI companies (OpenAI and Anthropic) announcing discoveries of weaknesses in internet cryptography, with one covering the social media backlash and Bitcoin price impact and the other covering the technical urgency of the post-quantum transition."
+          }
+        },
+        {
+          "id": 11628,
+          "source": "Ars Technica AI",
+          "title": "Backblaze caught sending customer file names to LinkedIn via tracking pixel",
+          "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "A security researcher discovered that Backblaze's B2 cloud storage file browsing interface included a LinkedIn tracking pixel that sent file names and metadata to LinkedIn's ad platform. Backblaze CEO confirmed the tracker has been removed, calling it unintentional. This is the second such incident — a Facebook pixel similarly exposed file metadata in 2021. Backblaze has committed to updating its privacy policy.",
+          "opinion": "Two tracking pixel incidents exposing customer file metadata in five years suggests a systemic problem with how Backblaze manages third-party scripts on authenticated pages, not isolated accidents.",
+          "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2213358269-1024x648.jpg",
+          "published_at": "2026-12-09T19:24:38+00:00",
+          "fetched_at": "2026-12-09T22:07:30.672175+00:00"
+        },
+        {
+          "id": 11649,
+          "source": "Harvard Business Review",
+          "title": "HBR outlines four strategies for AI-era sales team transformation",
+          "url": "/2026/12/is-your-sales-team-built-for-the-ai-era",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Harvard Business Review discusses four strategies for sales leaders to adapt their teams for AI: changes in hiring practices, onboarding processes, coaching methods, and employee retention approaches.",
+          "opinion": "A lightweight framework piece — useful as a conversation starter for sales leadership but light on specific implementation detail.",
+          "image_url": "",
+          "published_at": "2026-12-09T13:15:57+00:00",
+          "fetched_at": "2026-12-09T22:07:36.101548+00:00"
+        },
+        {
+          "id": 11640,
+          "source": "Lenny's Newsletter",
+          "title": "Metaview CTO describes path to 90% company-wide AI adoption",
+          "url": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Metaview CTO Nick Mayhew describes how his company went from sub-20% to nearly 90% AI adoption in under a year by wrapping an analytics database in an MCP so anyone can query live data in plain English using Claude Code. They built Rook, an internal Slack-based coding agent with over 3,500 sessions and 1,600 merged PRs. The head of finance started shipping PRs. Mayhew tracks adoption by tool rather than just license count and sees 2027 as the year of agent cost optimization.",
+          "opinion": "The MCP-wrapped analytics database letting non-engineers query data in plain English is one of the most compelling practical AI adoption stories — it shows how infrastructure choices, not just tool access, drive real adoption.",
+          "image_url": "https://substackcdn.com/image/fetch/$s_!GcNL!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd55e13d8-1952-43ee-9276-3f4cbee0d853_728x524.png",
+          "published_at": "2026-12-09T13:02:44+00:00",
+          "fetched_at": "2026-12-09T22:07:32.621911+00:00"
+        },
+        {
+          "id": 11630,
+          "source": "MIT Tech Review AI",
+          "title": "MIT Tech Review finds 'AI 2027' doom report's technical predictions broadly on track",
+          "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "MIT Technology Review examined the April 2025 'AI 2027' report by Daniel Kokotajlo and the AI Futures Project, which predicted AI development through 2027 ending in scenarios from managed utopia to extinction. As of December 2026, the report's technical forecasts — revenue, power usage, data center spending, coding/hacking capabilities — have proven broadly accurate, with math and hacking capabilities running ahead of schedule. However, the report has been less accurate at predicting societal effects. An independent tracker broke the scenario into 66 testable hypotheses.",
+          "opinion": "The divergence between accurate technical predictions and inaccurate societal ones is itself informative — it suggests AI capabilities advance more predictably than human institutions respond, which is arguably the more dangerous finding.",
+          "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/predictions1b.jpg?resize=1200,600",
+          "published_at": "2026-12-09T14:54:05+00:00",
+          "fetched_at": "2026-12-09T22:07:31.14583+00:00"
+        },
+        {
+          "id": 11632,
+          "source": "OpenAI",
+          "title": "OpenAI and Moonshot introduce escalating ChatGPT interventions to prevent violence-related harm",
+          "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "OpenAI partnered with violence prevention organization Moonshot to add automated interventions in ChatGPT for users showing persistent interest in violence. Measures escalate from in-chat warnings to displaying crisis support resources (with teen-specific messaging) to temporarily pausing account access for 24 hours. The interventions target conversations showing persistent concerning patterns, not general discussions about violence like news events.",
+          "opinion": "The escalating intervention model is a sensible graduated approach. The teen-specific messaging suggesting trusted adults shows thoughtful design, though the 24-hour pause mechanism will inevitably generate false positive frustrations.",
+          "image_url": "https://images.ctfassets.net/kftzwdyauwt9/6DVsyPAAqIbAIekonBYrY7/c3feed6f527e0580b14a9b3c8061d0b7/violence-interventions-in-chatgpt-social.png?w=1600&h=900&fit=fill",
+          "published_at": "2026-12-09T18:00:00+00:00",
+          "fetched_at": "2026-12-09T22:07:31.654253+00:00"
+        },
+        {
+          "id": 11662,
+          "source": "Pew Research Center",
+          "title": "Pew Research finds Americans' views of AI turned more negative in 2026",
+          "url": "https://www.pewresearch.org/internet/2026/12/09/ai-attitudes-appendix-detailed-tables/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Pew Research Center published a report finding that Americans' views of AI turned more negative in 2026. Related findings include that Americans increasingly see AI summaries in search results, the share getting news from AI chatbots has risen since 2025, and Americans are open to AI in healthcare but want humans making final calls.",
+          "opinion": "The growing negativity alongside rising usage suggests a familiarity-breeds-contempt dynamic — people are using AI more but liking it less, which could shape regulatory appetite heading into 2027.",
+          "image_url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2026/12/PI_2026.12.09_ai-attitudes_featured.png?w=1200&h=628&crop=1",
+          "published_at": "2026-12-09T14:59:46+00:00",
+          "fetched_at": "2026-12-09T22:07:37.800729+00:00"
+        },
+        {
+          "id": 11610,
+          "source": "TechCrunch AI",
+          "title": "Nvidia reduces CEO Jensen Huang's salary to $1 through fiscal 2028",
+          "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Nvidia reduced CEO Jensen Huang's annual base salary to $1 through fiscal year 2028, with no cash incentive plan or new equity awards during that period. The change follows Huang's reinstatement as President and CEO after CFO Colette Kress served as interim CEO. Kress received a $250,000 cash stipend and $20 million in stock for her interim service.",
+          "opinion": "The $1 salary is a governance signal in a turbulent period for Nvidia — between the GPU diversion indictments and Congressional scrutiny, Huang is signaling alignment with shareholders at a moment when the company needs to project stability.",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2026/01/GettyImages-2256813240.jpg?resize=1200,800",
+          "published_at": "2026-12-09T21:48:56+00:00",
+          "fetched_at": "2026-12-09T22:07:27.427024+00:00"
+        },
+        {
+          "id": 11633,
+          "source": "OpenAI",
+          "title": "Mazda and OpenAI use Astra AI agent to optimize automotive crash safety and aerodynamics",
+          "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Mazda and OpenAI collaborated using Astra, an AI agent system built on Codex, to optimize automotive components. Astra designed a crash can absorbing nearly twice the energy of a rectangular blank while weighing less. For aerodynamics, it found a face panel with 12.8% lower local pressure deficit, though full-vehicle simulations showed localized improvements didn't always translate to overall drag reduction.",
+          "opinion": "The finding that localized aerodynamic improvements didn't translate to full-vehicle gains is the most honest and valuable part of this story — it shows AI as a tool that reveals design trade-offs rather than just generating better numbers.",
+          "image_url": "https://images.ctfassets.net/kftzwdyauwt9/1bnaBYCERiCxW37ZXdSIFr/77e342c3a6ef97573d2b02a24a586029/mazda-openai-automotive-design-astra-social.png?w=1600&h=900&fit=fill",
+          "published_at": "2026-12-09T16:00:00+00:00",
+          "fetched_at": "2026-12-09T22:07:31.718581+00:00"
+        },
+        {
+          "id": 11611,
+          "source": "TechCrunch AI",
+          "title": "World Mechanics launches with $30M to build interpretability tools for physical AI models",
+          "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "World Mechanics launched with $30 million in pre-seed funding led by a16z to focus on interpretability for physical AI models controlling robots and machines. Co-founded by Sonia Joseph (ex-Meta AI), Constantin Venhoff (ex-Meta/Anthropic), and Ananya Kachru (ex-Incandescent), the company aims to apply interpretability techniques to understand what physical AI models process — video, sensor data, tactile information — rather than relying on language-based reasoning traces. They discovered one model represents direction as a 60-dimensional hypersphere with MLP neurons acting like a compass.",
+          "opinion": "Applying interpretability to physical AI is a compelling and underexplored direction. The 60-dimensional compass finding suggests these models develop surprisingly structured internal representations worth understanding before deploying them in safety-critical robotics.",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303423320.jpg?resize=1200,800",
+          "published_at": "2026-12-09T21:17:22+00:00",
+          "fetched_at": "2026-12-09T22:07:27.603461+00:00"
+        },
+        {
+          "id": 11634,
+          "source": "OpenAI",
+          "title": "OpenAI publishes first detailed study of ChatGPT's energy, water, and emissions footprint",
+          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "OpenAI published research estimating ChatGPT and Codex resource usage for July 2026. A median query uses 0.33 watt-hours of electricity and 0.002 mL of data center water; averages are much higher due to demanding tasks like Codex coding jobs (2.9 Wh electricity, 0.97 mL data center water). Emissions average 1.5 grams CO2 per query. OpenAI claims this is the first industry study reporting both direct and indirect resource usage, noting prior estimates varied widely due to inconsistent measurement.",
+          "opinion": "Publishing actual numbers is commendable transparency, though the gap between median and average values — nearly 9x for electricity — shows how much heavy workloads like Codex dominate resource consumption. The real question is what happens as agent-style workloads become the norm.",
+          "image_url": "https://images.ctfassets.net/kftzwdyauwt9/7Aae6wokZ2a4HDnvg2n2sD/a3684220c0b37e946e680650fa819426/how-much-water-and-electricity-does-ai-use-social.png?w=1600&h=900&fit=fill",
+          "published_at": "2026-12-09T09:00:00+00:00",
+          "fetched_at": "2026-12-09T22:07:31.804558+00:00"
+        },
+        {
+          "id": 11612,
+          "source": "TechCrunch AI",
+          "title": "Senator Hawley introduces first Republican data center moratorium bill",
+          "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Senator Josh Hawley (R-MO) introduced the Moratorium on AI Data Centers Act, the first such bill from a Republican senator. It would impose a one-year halt on construction unless facilities cover all utility costs, disclose financial incentives, allow community input, avoid NDAs, and pay 150% of market value for land taken via eminent domain. Only 1 in 9 Americans support local data center construction, and just 1 of 47 November ballot initiatives favored data center buildouts.",
+          "opinion": "The bipartisan nature of data center backlash — a Republican senator now joining the push — suggests this will become a real constraint on AI infrastructure buildout regardless of which party controls Congress.",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2297953416.jpg?resize=1200,800",
+          "published_at": "2026-12-09T20:53:13+00:00",
+          "fetched_at": "2026-12-09T22:07:27.672635+00:00"
+        },
+        {
+          "id": 11624,
+          "source": "The Verge AI",
+          "title": "Google globally rolls out Gemini AI agent for Workspace with customizable 'Minis'",
+          "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Google is globally rolling out its Gemini AI agent, a cloud-based work assistant operating across Google Workspace and connected services like Slack. It can pull from email, documents, and calendars to complete tasks across devices. Google is also introducing 'Minis' — specialized AI agents individuals or teams can create for specific functions. The agent is built on Google's Gemini 4 Neon model but also supports Claude Opus 5.5, Sonnet 5.5, and soon OpenAI models.",
+          "opinion": "Supporting third-party models including Claude and OpenAI inside a Google product is a notable strategic shift — Google is positioning Workspace as a platform rather than a walled garden, betting that ecosystem lock-in matters more than model exclusivity.",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+          "published_at": "2026-12-09T14:30:00+00:00",
+          "fetched_at": "2026-12-09T22:07:30.228386+00:00"
+        }
+      ]
+    }
+  ],
+  "tweet_headlines": [
+    {
+      "url": "https://x.com/agrimsingh/status/2129827127319052424",
+      "author": "agrimsingh",
+      "headline": "SpaceXAI quietly launched __Grok University in beta__, a free self-paced course series for going from basic prompting to directing agents.",
+      "tweet_id": "4311eba9-b6bc-81ee-8d4f-c67f8f3f37eb",
+      "source_text": "we quietly launched Grok University in beta at https://t.co/2o92WWiUFs\n\na lot of people ask how to go from basic prompting to actually directing agents and getting real daily leverage out of @build and @bot. so we at @spacexai put together free, self-paced courses to bridge that gap:\n\n- intro to grok bot & grok bot for marketing\n- getting started with grok build & directing agents\n- the 5 levels of AI adoption (assisting → orchestrating)\n- shareable grok credentials badges when you finish a course\n\nit's early beta and we're adding a lot more soon. curious what you think and what you'd want to see next!",
+      "created_time": "2026-12-09T12:42:00.000Z",
+      "canonical_url": "https://twitter.com/agrimsingh/status/2129827127319052424",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/DanniChenGTM/status/2130478536360169714",
+      "author": "DanniChenGTM",
+      "headline": "After advising 40+ AI startups, Danni Chen argues __your real competitor might be your customer's Claude subscription__ — not another startup.",
+      "tweet_id": "4311eba9-b6bc-819d-8070-fdc7db9b3ffb",
+      "source_text": "After 16 years in GTM and advising 40+ AI startups, I'm convinced a lot of AI founders are solving the wrong problem.\n\n1. Shipping 10 features a week can actually hurt your GTM. Every additional use case competes for a piece of the customer's memory. The more things you claim to do, the harder it becomes to remember when to use you.\n2.Reaching 5,000 people at the exact moment they need your product is worth more than reaching 500K people who fit your ICP. Study what happened the week before your customers bought, not just who they are.\n3. Your real competitor might be your customer's Claude subscription. Why should someone pay you $49/month instead of spending 20 minutes building their own workflow?\n4. $1M ARR is becoming a less reliable signal of product-market fit. AI curiosity can get you surprisingly far. The more interesting number is how many customers who signed up six months ago are still paying AND using your product.\n5. The biggest GEO opportunity isn't getting ChatGPT to recommend your brand. It's discovering what customers ask AI before they even know your product category exists. That's where new demand can be captured.\n6. Some of the best AI companies started as agencies. You're essentially getting paid to do customer research, understand workflows and validate willingness to pay before writing a line of product code.\n7. Cheap experimentation is making marketing teams intellectually lazy. Running 100 experiments means nothing if all 100 are built on the same flawed assumption about your market.\n\nIf you're starting an AI company today, spend less time looking for things AI can suddenly do.\n\nLook for things people are already spending ridiculous amounts of money to get done badly.\n\nThat's a much better starting point for building a business.",
+      "created_time": "2026-12-09T02:52:00.000Z",
+      "canonical_url": "https://twitter.com/DanniChenGTM/status/2130478536360169714",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/Denche2005/status/2130414868129837095",
+      "author": "Denche2005",
+      "headline": "Eight rules for sharper Grok bots: __bots propose, you write__ — and any bot you stop reading gets deleted.",
+      "tweet_id": "4311eba9-b6bc-81db-acb3-ea6b623ab078",
+      "source_text": "your grok bot isn't bad. your rules are\n\nhere are the 8 mine follow:\n\n> one bot, one job\n> every bot reads the same brain file\n> every number needs a source\n> bots propose, i write\n> ask me before anything that sends or publishes\n> ask for 5 results, not 50\n> bad output? fix the instructions, not the post\n> a bot i stopped reading gets deleted",
+      "created_time": "2026-12-09T02:52:00.000Z",
+      "canonical_url": "https://twitter.com/Denche2005/status/2130414868129837095",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/JamesonCamp/status/2130405091173925178",
+      "author": "JamesonCamp",
+      "headline": "Jameson Camp makes the case that since __code is basically free now__, human psychology is the last real moat left in tech.",
+      "tweet_id": "4311eba9-b6bc-8172-bf86-fe25e6f6958d",
+      "source_text": "Code is basically free now\n\nAnyone can clone your app in an afternoon, which means human psychology is the last real moat left in tech\n\nThe product that wins the first 30 seconds takes the whole market https://t.co/dDozLr8yHl",
+      "created_time": "2026-12-09T02:37:00.000Z",
+      "canonical_url": "https://twitter.com/JamesonCamp/status/2130405091173925178",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/akarixbt/status/2130374821745713419",
+      "author": "akarixbt",
+      "headline": "SpaceXAI put __14 Grok repos on GitHub for free__ — covering prompts, a coding agent harness, SDKs, and runnable cookbook apps, and almost nobody noticed.",
+      "tweet_id": "4311eba9-b6bc-81e4-ab39-d189d88f4750",
+      "source_text": "This is f*cking gold...\n\nSpaceXAI put its own Grok toolkit on GitHub for free, and almost nobody opened it. These 14 repos turn your Grok Bot into a whole dev company\n\nBrain. Build. Fleet. Company.\n\n01 / grok-prompts → the real prompts behind Grok and the Grok bot on X\nhttps://t.co/RFM7oCEDRR\n\n02 / grok-build → SpaceXAI's own coding agent harness and terminal UI\nhttps://t.co/QVOFgguuFb\n\n03 / plugin-marketplace → the official catalog of plugins for Grok Build\nhttps://t.co/mZgKYNZp6o\n\n04 / xai-sdk-python → the official Python SDK for the SpaceXAI API\nhttps://t.co/mkBc4il2B7\n\n05 / xai-sdk-ts → the official TypeScript SDK, same API\nhttps://t.co/i4lzocIHxW\n\n06 / xai-cookbook → runnable Grok apps: podcasts from a link, voice agents, phone calls\nhttps://t.co/HsE0gZ16Vh\n\n07 / grok-build-plugin-cc → lets Claude Code hand its reviews to Grok Build\nhttps://t.co/0C4qzyXVbG\n\n08 / orca → runs a fleet of bots on the subscriptions you already pay for\nhttps://t.co/kefzcwwDRa\n\n09 / happy → Claude, Codex and Grok in one app\nhttps://t.co/d3aa8BINea\n\n10 / OpenMausBot → every bot gets its own cloud computer\nhttps://t.co/o0nX4Xbyz2\n\n11 / suparagent → AI coworkers with memory, routines and your approval before they act\nhttps://t.co/briflFhBQI\n\n12 / MetaGPT → a whole software company split into AI roles\nhttps://t.co/CX0qYLJTtw\n\n13 / OpenHands → agents that write code and run commands until the tests pass\nhttps://t.co/4O7oEFeOjZ\n\n14 / litellm → one gateway to 100+ models\nhttps://t.co/Wx2UwhXKSa\n\nAll 14 are free. 01 to 07 come straight from SpaceXAI.\nBrain → build → fleet → company → shipped.\n\nMost people will keep asking Grok Bot questions in a chat. The few who wire these in will have it shipping code by Monday.\n\nStart with 01 tonight ↓",
+      "created_time": "2026-12-09T02:37:00.000Z",
+      "canonical_url": "https://twitter.com/akarixbt/status/2130374821745713419",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/Zephyr_hg/status/2130357999671889938",
+      "author": "Zephyr_hg",
+      "headline": "Five quick steps to __limit what Claude remembers about you__: turn off data training, audit your saved memory, and use the ghost icon for sensitive chats.",
+      "tweet_id": "4311eba9-b6bc-81b1-b7c8-dcc409cadd49",
+      "source_text": "Ignore this entire post if you don't care about your privacy with Claude. But if you want basic privacy with Claude, do this:\n\n1. Open Settings, then Privacy, and switch off \"Help improve Claude\" (some screens call it \"Help improve our AI models\").\n2. Open Settings, then Your Claude, and click Manage next to Your memory.\n3. Read every topic it saved about you, and delete the ones you wouldn't want showing up in your next chat.\n4. For anything private, start an incognito chat with the ghost icon at the top right of a new chat. It isn't saved to your history or your memory.\n5. For a normal chat you just don't want remembered, click + in the message box and turn Memory off before you send the first message.\n\nI'd also stop giving thumbs up or down in any chat you care about. That counts as feedback, and Anthropic keeps the whole conversation behind it for up to 5 years.\n\nThat's it. Your chats stay out of future training, and the memory only holds what you've read and decided to keep.\n\nOne thing to know: a chat that gets flagged for a safety review can still be used, whatever your settings say. This cuts down what's kept, it doesn't make your chats invisible.\n\nAll five steps are on the page in the image, in order.\n\n----\n\nBonus prompt - CHECK WHAT IT KNOWS\n\nList everything you remember about me from past chats, grouped by topic. Mark anything about my health, money, family or clients. Don't save, change or delete anything. Wait for me to tell you what to remove.\n\n----\n\nDon't even bother to do all this if you're fine with Claude bringing up your private stuff in a chat you're screen-sharing. But if you do, I'd start with step 2.",
+      "created_time": "2026-12-09T02:32:00.000Z",
+      "canonical_url": "https://twitter.com/Zephyr_hg/status/2130357999671889938",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/Av1dlive/status/2130332697591759290",
+      "author": "Av1dlive",
+      "headline": "Av1dlive argues __swarm engineering__ is the most underrated AI skill right now — and walks through an 8-step guide to building your first multi-agent system.",
+      "tweet_id": "4311eba9-b6bc-81d4-a5c1-d2c70af4d17d",
+      "source_text": "Swarm engineering is the MOST underrated AI skill right now\n\n99% of people will IGNORE it but the 1% who set it up correctly gain super powers\n\nIn this article, I cover how to master it in 8 steps and build your first six-agent swarm https://t.co/FmNBGxyYYM",
+      "created_time": "2026-12-09T02:32:00.000Z",
+      "canonical_url": "https://twitter.com/Av1dlive/status/2130332697591759290",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/undefinedKi/status/2130314286291366274",
+      "author": "undefinedKi",
+      "headline": "Most developers are using just __10% of what AI can do__ — undefinedKi maps out the five engineering layers between a simple prompt and a production-grade agent.",
+      "tweet_id": "4311eba9-b6bc-810c-af5c-d8c0bec1f2db",
+      "source_text": "AI engineering in 5 layers\n\nIf you're still only writing prompts, you're using maybe 10% of what AI can do.\n\n1. Prompt engineering: \nSay exactly what you want. The task, the tone, the format, the limits. Vague in, vague out.\nUse it for: one-off tasks, emails, summaries, anything you ask once.\n\n2. Context engineering: \nChoose what the model sees. Your rules, the right files, memory, a short summary instead of raw logs. Everything else stays out, because more text in means worse answers out.\nUse it for: chatbots on your docs, coding agents, any task that needs your data.\n\n3. Harness engineering: \nBuild everything around the model. Tools it can call, an AGENTS.md with your rules, permissions, a sandbox, tests that tell it when it's wrong. Same model, much better agent.\nUse it for: coding agents, data agents, anything that touches real systems.\n\n4. Loop engineering: \nMake it repeat until a check passes. Act, check, fix, again. You set the goal, like \"all tests pass\", and a budget, like \"max 10 runs\".\nUse it for: bug fixing, migrations, research, any task a script can check.\n\n5. Graph engineering: \nSplit the work into steps, like an assembly line. Each step saves its result. If one fails, only that step reruns.\nUse it for: pipelines you run hundreds of times, like reports, content, code review.\n\nEach layer wraps the one before. A graph is made of loops, a loop runs a harness, the harness builds the context, and the context holds your prompt.",
+      "created_time": "2026-12-09T02:32:00.000Z",
+      "canonical_url": "https://twitter.com/undefinedKi/status/2130314286291366274",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/Denche2005/status/2130254763061018702",
+      "author": "Denche2005",
+      "headline": "Seven prompts to let __Grok Bot handle the repetitive half of your X account__ — finding trends, writing hooks, and surfacing data worth acting on.",
+      "tweet_id": "4311eba9-b6bc-81f9-a7d9-c8d0c9871343",
+      "source_text": "grok bot can run the boring half of your X account for you.\n\nit finds what's working in your niche, writes your hooks, picks posts worth replying to and gives you data worth analyzing.\n\nopen the grok bot app and use these 7 prompts 👇 https://t.co/YNSvMIdc42",
+      "created_time": "2026-12-09T02:32:00.000Z",
+      "canonical_url": "https://twitter.com/Denche2005/status/2130254763061018702",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/free_ai_guides/status/2130225929079370098",
+      "author": "free_ai_guides",
+      "headline": "OpenAI co-founder Andrej Karpathy on __how to get meaningfully better answers from AI__ — advice worth reading from someone who helped build these systems.",
+      "tweet_id": "4311eba9-b6bc-81df-8441-dc6324015026",
+      "source_text": "OpenAI co-founder Andrej Karpathy on how to get better answers from AI: https://t.co/m40vsmvGDx",
+      "created_time": "2026-12-09T02:27:00.000Z",
+      "canonical_url": "https://twitter.com/free_ai_guides/status/2130225929079370098",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/skpnky/status/2130409856540750306",
+      "author": "skpnky",
+      "headline": "xAI published __25 official Grok bot prompts__ — a quick-start cheat sheet for anyone building on the platform.",
+      "tweet_id": "4311eba9-b6bc-81a2-abfa-dab069ef05a7",
+      "source_text": "25 grok bots prompt from xAI TEAM https://t.co/oRVgSbrcqe",
+      "created_time": "2026-12-09T01:02:00.000Z",
+      "canonical_url": "https://twitter.com/skpnky/status/2130409856540750306",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/Denche2005/status/2130157421469589962",
+      "author": "Denche2005",
+      "headline": "@Denche2005 makes the case you can __quit your 9-5 by pairing a niche X account with Grok bots__ to handle the content grind.",
+      "tweet_id": "4311eba9-b6bc-81e5-9490-ffffd9778db9",
+      "source_text": "i'm begging you:\n\n> start an 𝕏 account next to your 9-5\n> pick a niche you already know\n> let grok bots do the boring parts\n> get paid by 𝕏 every 2 weeks\n> land brand deals before 3k followers\n> launch your own product\n> quit the job you don't love\n> spend more time with your family\n> work from anywhere\n\nhere's exactly how to do the first five:\n\n1. set up the account (30 minutes)\n\nreal face. a name people can say.\nbio: who you help + one number.\nbanner that says what you do.\nx premium from day 1.\n\n2. pick the niche (one evening)\n\nwrite about what you already do for work.\nmine: data engineer building with ai.\n\nrun it through 3 filters:\n> you could post about it every day for a year\n> people in it pay for tools\n> brands in it pay creators\n\n3. build your grok bots (one weekend)\n\nstart with 3, not 33:\n> researcher: 5 posts that blew up overnight in your niche + 3 ideas, every morning\n> reply radar: fresh posts from accounts 2-10x your size, ready for lunch\n> analytics coach: ranks your last 7 days by bookmarks and replies\n\nbots research and draft. you decide and post.\nno bot ever posts for you.\n\n4. post like it's your second job (70 days)\n\n> a few posts a day, spaced out\n> 1 visual a day\n> reply to bigger accounts every day\n> answer every reply in the first hour\n> study your outliers, not your totals\n> repost the winners in a new format\n\nno hashtags. no engagement groups. no follow for follow.\n\n5. turn on the money\n\n> creator studio → original content rewards. check where you stand\n> open your dms. my first brand deal came before 3k followers\n> join unfair, gott creators and naano\n> paid partnership label on every deal\n> invoice every deal\n\nwhere i am after 70 days:\n\n> 10k followers\n> 30m impressions\n> 50+ brand deals\n> $13,390 earned\n> still at my 9-5\n\nthe other four don't need a guide.\nyou already know why you want them.\n\nSTART TONIGHT.",
+      "created_time": "2026-12-09T01:02:00.000Z",
+      "canonical_url": "https://twitter.com/Denche2005/status/2130157421469589962",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/Brandondoyle/status/2130381178716995605",
+      "author": "Brandondoyle",
+      "headline": "Brandon Doyle published a full __AI implementation playbook__ drawn from deploying to 100+ clients at getDAVIDai.",
+      "tweet_id": "4311eba9-b6bc-817d-9636-f581bdec4610",
+      "source_text": "Our full AI implementation playbook after doing this for 100+ clients at @getDAVIDai\n\nBookmark it and DO IT! Every company should already be doing this. The future of how companies operate is changing in real-time and those who adapt the fastest will win. https://t.co/3cCuHSMero",
+      "created_time": "2026-12-09T00:42:00.000Z",
+      "canonical_url": "https://twitter.com/Brandondoyle/status/2130381178716995605",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/lennysan/status/2130362414013337750",
+      "author": "lennysan",
+      "headline": "Lenny Rachitsky's tech worker surveys found __almost half of employees rate their manager as ineffective__ — because no one ever taught them how to manage.",
+      "tweet_id": "4311eba9-b6bc-8171-bce8-c98349fe24d2",
+      "source_text": "The management training you never got\n\nThe most actionable finding from my tech worker sentiment surveys over the last two years was that managers are the biggest lever for employee happiness. \n\nPeople with an effective manager have significantly higher job enjoyment, stay at companies longer, and have dramatically lower burnout. Unfortunately, fewer than a third of people rated their manager as highly effective, and almost half rated their manager as ineffective.\n\nThis is not because managers want to be bad. It’s because no one taught them how to be a manager. \n\nAfter the report came out, a number of people pointed me to the work of Johnathan and Melissa Nightingale. Johnathan and Melissa run Raw Signal Group (https://t.co/N97w4zY1Ul), which has trained tens of thousands of managers at both early-stage startups and large enterprises, and they’ve translated over a decade of expertise into today's guest post. \n\nHere is the management training you never got: https://t.co/d183PG24ld\n\nPro tip: If you're a manager, take this quiz 👇",
+      "created_time": "2026-12-09T00:42:00.000Z",
+      "canonical_url": "https://twitter.com/lennysan/status/2130362414013337750",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/temnco/status/2130291716754157621",
+      "author": "temnco",
+      "headline": "A breakdown of the Claude Code feature that __organizes your sprawling, messy workspace__ — worth bookmarking if you live in that tool.",
+      "tweet_id": "4311eba9-b6bc-81b6-8eac-ff04e0c8ce42",
+      "source_text": "A straightforward breakdown of yet another awesome Claude Code feature to organize your sprawling and messy workspace. https://t.co/t9RXlCsMI4",
+      "created_time": "2026-12-09T00:42:00.000Z",
+      "canonical_url": "https://twitter.com/temnco/status/2130291716754157621",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/TomFrankly/status/2130360698614239269",
+      "author": "TomFrankly",
+      "headline": "Tom Frank switched to __Whisper Nano as his daily driver__ for local dictation on M4 Pro — more accurate and lighter on RAM than Parakeet v3.",
+      "tweet_id": "4311eba9-b6bc-81e1-b1ce-d98474bdfec3",
+      "source_text": "The Nano model is proving really nice for local speech-to-text, and I think it's my new daily driver for dictation.\n\nI ran it against a few other models in a test bench yesterday on my Macbook Pro (M4 Pro). \n\nThe graph makes it seem way slower than Parakeet v3, my previous daily driver, but in practice, both feel near-instant when you run them on the Neural Engine. Nano is also a bit more accurate and a bit lighter on RAM.",
+      "created_time": "2026-12-09T02:47:00.000Z",
+      "canonical_url": "https://twitter.com/TomFrankly/status/2130360698614239269",
+      "learning_score": 2
+    },
+    {
+      "url": "https://x.com/midudev/status/2130317825872888179",
+      "author": "midudev",
+      "headline": "Google is testing __Stitch Loop__, a closed-beta AI agent that continuously analyzes your codebase, detects vulnerabilities, and opens PRs autonomously.",
+      "tweet_id": "4311eba9-b6bc-8141-b0d5-d9eebec9c5f1",
+      "source_text": "Google acaba de anunciar Stitch Loop. Un agente de IA que trabaja 24/7 para acabar con el slop de tu código.\n\nAnaliza métricas reales, detecta vulnerabilidades, posibles mejoras y hace PRs en el proyecto.\n\nEstá en beta cerrada:\nhttps://t.co/ICtJYXlImO https://t.co/Pq7H34JQMK",
+      "created_time": "2026-12-09T02:37:00.000Z",
+      "canonical_url": "https://twitter.com/midudev/status/2130317825872888179",
+      "learning_score": 2
+    },
+    {
+      "url": "https://x.com/ClaudeDevs/status/2130359349377986909",
+      "author": "ClaudeDevs",
+      "headline": "Claude Managed Agents and Claude Tag now support __Workload Authorization Grants__ in beta — an open standard Anthropic co-authored that gives agents their own secure identity.",
+      "tweet_id": "4311eba9-b6bc-812c-8fd9-f12b63a53093",
+      "source_text": "Claude Managed Agents and Claude Tag now support Workload Authorization Grants (WAG) in beta.\n\nWAG is an open standard, initiated and co-authored by Anthropic, that lets agents securely access systems with their own identity. \n\nhttps://t.co/LOAAN3CenQ https://t.co/xilaTTpzH6",
+      "created_time": "2026-12-09T02:27:00.000Z",
+      "canonical_url": "https://twitter.com/ClaudeDevs/status/2130359349377986909",
+      "learning_score": 2
+    }
+  ],
+  "community_headlines": [
+    {
+      "url": "https://nearauth.ai/continuous-authentication",
+      "author": "blue2factor",
+      "item_id": "hn:50829555",
+      "headline": "__NearAuth__ uses Bluetooth proximity between your phone and laptop as a second authentication factor — no code entry required.",
+      "subreddit": null,
+      "source_text": "Show HN: NearAuth – Your phone being next to your laptop is the second factor",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-09T21:57:34+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://nearauth.ai/continuous-authentication",
+      "learning_score": 2
+    },
+    {
+      "url": "https://github.com/RemergentSky/ergotamine",
+      "author": "remergentsky",
+      "item_id": "hn:50829535",
+      "headline": "Ergotamine-Coder runs __3.4B active parameters on Apple Silicon__ using a 26B MoE architecture — open-source under Apache 2.0.",
+      "subreddit": null,
+      "source_text": "Ergotamine-Coder-26B-A3B: 3.4B-active local coder for Apple Silicon (Apache 2.0)",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-09T21:55:39+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://github.com/RemergentSky/ergotamine",
+      "learning_score": 2
+    },
+    {
+      "url": "https://github.com/maxgoedjen/secretive/releases/tag/v4.1.0",
+      "author": "rendx",
+      "item_id": "hn:50829521",
+      "headline": "Secretive v4.1.0 makes __ECDSA P384 the default__ for SSH keys backed by the Mac's Secure Enclave.",
+      "subreddit": null,
+      "source_text": "Secretive adds support for ECDSA P384 (and makes them the default)",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-09T21:54:51+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://github.com/maxgoedjen/secretive/releases/tag/v4.1.0",
+      "learning_score": 2
+    },
+    {
+      "url": "https://claude.com/resources/articles/explore-artifacts",
+      "author": "bartekrutkowski",
+      "item_id": "hn:50829443",
+      "headline": "Anthropic launched __Explore__, a browsable app store for Claude artifacts — shareable mini-apps built directly in the chat window.",
+      "subreddit": null,
+      "source_text": "Anthropic announces Explore, a Claude artifacts app store",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-09T21:50:25+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://claude.com/resources/articles/explore-artifacts",
+      "learning_score": 2
+    },
+    {
+      "url": "https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html",
+      "author": "psxuaw",
+      "item_id": "hn:50829379",
+      "headline": "A guide to __managing Ubuntu desktops \"as code\"__ — declarative workstation configuration that version-controls your entire desktop setup.",
+      "subreddit": null,
+      "source_text": "Managing Ubuntu Desktops \"As Code\"",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-09T21:45:48+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html",
+      "learning_score": 2
+    },
+    {
+      "url": "https://httpd.apache.org/security/vulnerabilities_24.html#CVE-2026-137827",
+      "author": "arwt",
+      "item_id": "hn:50829304",
+      "headline": "__CVE-2026-137827__ is an RCE in Apache HTTP Server's mod_http2 triggered via hostname lookups — patch immediately.",
+      "subreddit": null,
+      "source_text": "CVE-2026-137827 – Apache HTTP Server mod_http2 RCE via host name lookups",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-09T21:40:23+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://httpd.apache.org/security/vulnerabilities_24.html",
+      "learning_score": 2
+    },
+    {
+      "url": "https://www.mtsoukalos.eu/2026/11/which-memory-bugs-does-zig-catch/",
+      "author": "Ravencentric",
+      "item_id": "hn:50829060",
+      "headline": "A thorough breakdown of __which memory bugs Zig actually catches__ — and which ones still slip through without unsafe blocks.",
+      "subreddit": null,
+      "source_text": "Which Memory Bugs Does Zig Catch?",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-09T21:22:15+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://mtsoukalos.eu/2026/11/which-memory-bugs-does-zig-catch",
+      "learning_score": 2
+    },
+    {
+      "url": "https://github.com/Stringsaeed/kudzu",
+      "author": "Stringsaeed",
+      "item_id": "hn:50829046",
+      "headline": "__Kudzu__ is a free, open-source Mac text expander with clipboard history — no subscription, no cloud sync, just fast local expansion.",
+      "subreddit": null,
+      "source_text": "Show HN: Kudzu, a free open-source Mac text expander and clipboard history",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-09T21:21:25+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://github.com/Stringsaeed/kudzu",
+      "learning_score": 2
+    },
+    {
+      "url": "https://pgveil.com/en/tools",
+      "author": "thinkairo",
+      "item_id": "hn:50829023",
+      "headline": "__Pgveil__ offers zero-AI database masking and subsetting across six engines — a CLI tool for sensitive data handling without the cloud dependency.",
+      "subreddit": null,
+      "source_text": "Pgveil – Zero-AI DB masking and subsetting CLI (6 engines) + 12 local tools",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-09T21:19:40+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://pgveil.com/en/tools",
+      "learning_score": 2
+    },
+    {
+      "url": "https://text.npr.org/nx-s1-6064131",
+      "author": "mooreds",
+      "item_id": "hn:50829002",
+      "headline": "NPR's piece on __the stages of AI grief__ captures how people are emotionally processing the displacement and uncertainty AI is creating.",
+      "subreddit": null,
+      "source_text": "Stages of AI Grief",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-09T21:18:04+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://text.npr.org/nx-s1-6064131",
+      "learning_score": 2
+    }
+  ],
+  "dev_headlines": [],
+  "human_items": [
+    {
+      "id": 11630,
+      "headline": "MIT Tech Review finds 'AI 2027' doom report's technical predictions broadly on track",
+      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "source": "MIT Tech Review AI",
+      "summary": "MIT Technology Review examined the April 2025 'AI 2027' report by Daniel Kokotajlo and the AI Futures Project, which predicted AI development through 2027 ending in scenarios from managed utopia to extinction. As of December 2026, the report's technical forecasts — revenue, power usage, data center spending, coding/hacking capabilities — have proven broadly accurate, with math and hacking capabilities running ahead of schedule. However, the report has been less accurate at predicting societal effects. An independent tracker broke the scenario into 66 testable hypotheses.",
+      "tag": "environment",
+      "meaning": "Count the energy and resource cost next to the capability gain.",
+      "published_at": "2026-12-09T14:54:05+00:00"
+    },
+    {
+      "id": 11649,
+      "headline": "HBR outlines four strategies for AI-era sales team transformation",
+      "url": "/2026/12/is-your-sales-team-built-for-the-ai-era",
+      "source": "Harvard Business Review",
+      "summary": "Harvard Business Review discusses four strategies for sales leaders to adapt their teams for AI: changes in hiring practices, onboarding processes, coaching methods, and employee retention approaches.",
+      "tag": "workforce",
+      "meaning": "Be explicit about whose work changes and what happens to the people doing it.",
+      "published_at": "2026-12-09T13:15:57+00:00"
+    },
+    {
+      "id": 11634,
+      "headline": "OpenAI publishes first detailed study of ChatGPT's energy, water, and emissions footprint",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "source": "OpenAI",
+      "summary": "OpenAI published research estimating ChatGPT and Codex resource usage for July 2026. A median query uses 0.33 watt-hours of electricity and 0.002 mL of data center water; averages are much higher due to demanding tasks like Codex coding jobs (2.9 Wh electricity, 0.97 mL data center water). Emissions average 1.5 grams CO2 per query. OpenAI claims this is the first industry study reporting both direct and indirect resource usage, noting prior estimates varied widely due to inconsistent measurement.",
+      "tag": "environment",
+      "meaning": "Count the energy and resource cost next to the capability gain.",
+      "published_at": "2026-12-09T09:00:00+00:00"
+    }
+  ],
+  "build_meta": {
+    "generated_at": "2026-12-09T22:26:47.330121+00:00",
+    "source_window_hours": 24,
+    "use_sent": false,
+    "source": "canonical",
+    "cluster_log": [
+      {
+        "ids": [
+          11621
+        ],
+        "reason": "Same event as yesterday:11 — both cover Google's Nano Banana 3 image generation model launch and its editing capabilities.",
+        "badge_count": 1,
+        "is_update": true
+      },
+      {
+        "ids": [
+          11622,
+          11623
+        ],
+        "reason": "Both articles stem from the same event: AI companies (OpenAI and Anthropic) announcing discoveries of weaknesses in internet cryptography, with one covering the social media backlash and Bitcoin price impact and the other covering the technical urgency of the post-quantum transition.",
+        "badge_count": 2,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11628
+        ],
+        "reason": "Standalone privacy/security story about Backblaze's tracking pixel exposing customer file names to LinkedIn.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11649
+        ],
+        "reason": "Standalone HBR article on adapting sales teams for AI.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11640
+        ],
+        "reason": "Standalone profile of Metaview's internal AI adoption journey.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11630
+        ],
+        "reason": "Standalone analysis checking the accuracy of the 2025 'AI 2027' doom forecast against reality.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11632
+        ],
+        "reason": "Standalone story about OpenAI partnering with Moonshot for violence prevention interventions in ChatGPT.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11662
+        ],
+        "reason": "Standalone Pew Research Center survey on Americans' increasingly negative views of AI.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11610
+        ],
+        "reason": "Standalone corporate governance story about Nvidia CEO's salary reduction.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11633
+        ],
+        "reason": "Standalone story about Mazda and OpenAI collaborating on automotive design using Astra.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11611
+        ],
+        "reason": "Standalone startup launch story about physical AI interpretability.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11634
+        ],
+        "reason": "Standalone OpenAI research publication on AI energy and water consumption.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11612
+        ],
+        "reason": "Standalone political story about the first Republican senator to propose a data center moratorium.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11624
+        ],
+        "reason": "Standalone story about Google's Gemini AI work agent global rollout.",
+        "badge_count": 1,
+        "is_update": false
+      }
+    ]
+  },
+  "content_hash": "8882c76c2e9473105e77f8c40a4dd2167529989852869d3de0641e3beb43a8d7"
+}
