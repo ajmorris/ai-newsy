@@ -1,8 +1,9 @@
 name: Digest heartbeat
 
+# Production heartbeat runs on the Mac mini (execution/run_local_heartbeat.py).
+# Keep workflow_dispatch for a manual check from GitHub.
+
 on:
-  schedule:
-    - cron: "30 9 * * *"
   workflow_dispatch:
 
 jobs:
