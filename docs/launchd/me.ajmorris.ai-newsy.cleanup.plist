@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Label</key>
+	<string>me.ajmorris.ai-newsy.cleanup</string>
+	<key>WorkingDirectory</key>
+	<string>/Users/REPLACE/ai-newsy-digest</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>/Users/REPLACE/ai-newsy-digest/.venv/bin/python</string>
+		<string>/Users/REPLACE/ai-newsy-digest/execution/cleanup_old_articles.py</string>
+	</array>
+	<key>StartCalendarInterval</key>
+	<dict>
+		<key>Weekday</key>
+		<integer>0</integer>
+		<key>Hour</key>
+		<integer>1</integer>
+		<key>Minute</key>
+		<integer>0</integer>
+	</dict>
+	<key>StandardOutPath</key>
+	<string>/Users/REPLACE/Library/Logs/ai-newsy/cleanup.log</string>
+	<key>StandardErrorPath</key>
+	<string>/Users/REPLACE/Library/Logs/ai-newsy/cleanup.err.log</string>
+	<key>EnvironmentVariables</key>
+	<dict>
+		<key>PATH</key>
+		<string>/Users/REPLACE/ai-newsy-digest/.venv/bin:/usr/local/bin:/usr/bin:/bin:/opt/homebrew/bin</string>
+	</dict>
+</dict>
+</plist>

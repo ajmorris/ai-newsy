@@ -1,11 +1,10 @@
-# Clean up articles older than ARTICLE_RETENTION_DAYS (default 30)
-# Runs weekly on Sunday at 1:00 UTC
+# Clean up articles older than ARTICLE_RETENTION_DAYS (default 30).
+# Weekly clock lives on the Mac mini LaunchAgent. Keep workflow_dispatch for
+# a manual cleanup from GitHub.
 
 name: Cleanup old articles
 
 on:
-  schedule:
-    - cron: '0 1 * * 0'
   workflow_dispatch:
 
 jobs:
