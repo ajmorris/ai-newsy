@@ -1,0 +1,708 @@
+{
+  "schema_version": "digest-json-v1",
+  "digest_date": "2026-12-12",
+  "issue_id": "20261212",
+  "subject_line": "ISSUE 61212 · 10 STORIES · 11 MIN READ",
+  "intro": "The AI industry's main character this week is Anthropic's Dario Amodei, freshly named TIME's 2026 Person of the Year — a profile that pairs the company's record-shattering $1.5 trillion IPO with pointed warnings from early investors that the AI race could end in catastrophe. Meanwhile, the race itself keeps accelerating: OpenAI dropped GPT-6.3 Astra with native audio/video processing and a \"persistent mode\" that let one early tester unleash 70 subagents overnight, and a provocative new essay argues that the real bottleneck isn't AI-generated code but our ability to ship it safely. Today's digest covers all that plus Google's latest move on AI content provenance, a shape-shifting delivery robot, and SpaceX building a six-story wall to keep the neighbors happy.",
+  "article_count": 10,
+  "stories": [
+    {
+      "id": 11710,
+      "source": "The Verge AI",
+      "title": "OpenAI releases GPT-6.3 Astra with native audio/video and persistent mode",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "OpenAI released GPT-6.3 Astra, a flagship model that natively processes audio and video rather than converting them to stills and transcripts, improving creative tasks and token efficiency. It includes a new 'persistent' mode enabling long-running multi-agent sessions. OpenAI claims it outperforms Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1. Early reviewer Claire Vo used Persistent Mode to run a 70-subagent overnight cleanup removing nearly 250,000 lines of code, build 3D Blender animations in code, and automate front-end QA, praising its coding ability and token efficiency but noting tunnel vision on longer tasks and creative 'slop tells.'",
+      "opinion": "The native multimodal processing is a genuine architectural step forward, but the persistent mode may be the bigger deal for power users—the ability to run dozens of subagents overnight on large codebases is a workflow shift. Vo's candid review noting it's a 'great engineer, terrible PM' suggests the model still needs human oversight for high-level planning, even as raw execution improves dramatically. Where coverage differs: The Verge focuses on benchmark performance claims (outperforming Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1); Lenny's Newsletter provides real-world usage impressions and notes Vo still switches to Claude Opus 5.5 or Gemini 4 Neon for some tasks",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-1.36.25-PM.png?quality=90&strip=all&crop=0%2C3.9869775787268%2C100%2C92.026044842546&w=1200",
+      "published_at": "2026-12-11T19:00:00+00:00",
+      "fetched_at": "2026-12-12T00:13:05.715685+00:00",
+      "cluster": {
+        "sources": [
+          {
+            "id": 11710,
+            "source": "The Verge AI",
+            "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+          },
+          {
+            "id": 11719,
+            "source": "Lenny's Newsletter",
+            "title": "I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.",
+            "url": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed"
+          }
+        ],
+        "badge_count": 2,
+        "conflicts": [
+          "The Verge focuses on benchmark performance claims (outperforming Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1); Lenny's Newsletter provides real-world usage impressions and notes Vo still switches to Claude Opus 5.5 or Gemini 4 Neon for some tasks"
+        ],
+        "is_update": false,
+        "reason": "Both cover the release of OpenAI's GPT-6.3 Astra: The Verge reports the official announcement (native video/audio, persistent mode, benchmark claims), while Lenny's Newsletter is a hands-on review of the same model and its Persistent Mode."
+      }
+    },
+    {
+      "id": 11708,
+      "source": "The Rundown AI",
+      "title": "Anthropic CEO Dario Amodei named TIME's 2026 Person of the Year",
+      "url": "https://therundownai.beehiiv.com/p/anthropic-s-dario-amodei-is-time-s-person-of-the-year",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "TIME named Anthropic CEO Dario Amodei its 2026 Person of the Year following Anthropic's $1.5 trillion IPO (the largest in history), industry-leading AI models, and a standoff with the Pentagon. The profile features early investor Jaan Tallinn expressing regret and warning the AI race 'will likely result in the destruction of humanity,' and former colleagues suggesting Amodei is accelerating the risks he publicly warns about. Amodei acknowledged things may 'get worse for a bit' but maintained outcomes will be 'fundamentally better' and 'fundamentally more safe.' The article notes some Anthropic staff describe themselves as 'post-economic,' collectively holding more wealth than the poorest third of Americans.",
+      "opinion": "The selection itself is unsurprising given the year Anthropic had, but the profile's notably critical framing—including Tallinn's existential warning and the 'post-economic' staff detail—suggests TIME is treating this more as a portrait of a pivotal and contested figure than a celebration. The tension between Amodei's safety rhetoric and acceleration in practice is becoming the defining narrative around Anthropic.",
+      "image_url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/66db9d79-e383-496d-8ece-ddfa58cc87c2/timedario.png?t=1796933029",
+      "published_at": "2026-12-11T11:00:00+00:00",
+      "fetched_at": "2026-12-12T00:13:04.509998+00:00"
+    },
+    {
+      "id": 11709,
+      "source": "The Verge AI",
+      "title": "Google's SynthID Detector adds C2PA content credential support",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Google updated its SynthID Detector tool to recognize C2PA content credentials alongside SynthID watermarks, broadening its ability to identify AI-generated or AI-edited media. C2PA credentials are used by a wider ecosystem including Adobe Photoshop and camera manufacturers Canon, Nikon, and Sony, and can provide detailed provenance information. Google also announced AI video platform HeyGen will adopt SynthID, and that its Verify AI API for images is becoming generally available, checking both pixel-level AI characteristics and C2PA metadata.",
+      "opinion": "This is a pragmatic convergence move—SynthID's adoption footprint is small, so adding C2PA support makes the detector far more useful in practice. The real signal is that provenance verification is consolidating around interoperability rather than proprietary standards, which benefits the broader ecosystem.",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&strip=all&crop=6.4924942016602%2C15.469156959248%2C86.228123474121%2C73.518077575083&w=1200",
+      "published_at": "2026-12-11T23:13:05+00:00",
+      "fetched_at": "2026-12-12T00:13:05.536223+00:00"
+    },
+    {
+      "id": 11715,
+      "source": "Ars Technica AI",
+      "title": "Broadcom restricts VMware knowledge base to paying subscribers only",
+      "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Broadcom has locked VMware Knowledge Base articles behind authenticated, entitlement-verified logins tied to active subscriptions, ending decades of open access to the troubleshooting and product documentation repository. Users can now only view articles relevant to their specific product entitlements and cannot search the wider KB. Broadcom cites 'platform security' in the 'era of AI-accelerated security breaches' and protecting 'proprietary product information.' Critics argue this will hinder troubleshooting, increase support cases, and discourage product adoption. The change follows VMware making its AI Assistant for VMware Cloud Foundation generally available.",
+      "opinion": "The 'AI security' justification is a thin veil over what is plainly a monetization move—locking community-accessible troubleshooting docs behind a paywall will push users toward competitors and open-source alternatives faster than it generates incremental revenue. This continues Broadcom's pattern of extracting maximum short-term value from the VMware acquisition at the expense of ecosystem goodwill.",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/02/GettyImages-2188662122-1024x648.jpg",
+      "published_at": "2026-12-11T21:21:37+00:00",
+      "fetched_at": "2026-12-12T00:13:07.12339+00:00"
+    },
+    {
+      "id": 11716,
+      "source": "MIT Tech Review AI",
+      "title": "Essay argues 'dim software factories' are the best path for AI-generated code at scale",
+      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "An article by Tariq Shaukat argues that 'dim software factories'—a middle ground between fully human-reviewed and fully autonomous AI coding workflows—are the best approach for shipping AI-generated code at scale. While coding agents have increased code output by 2,450%, releases only grew 30%, revealing a quality gap. Citing Wharton research showing people follow AI advice 80% of the time even when wrong, the article draws an analogy to Toyota's manufacturing revolution, proposing humans at key decision points with engineering quality checks and 'stop the line' practices throughout the process.",
+      "opinion": "The Toyota analogy is apt and the 2,450%-vs-30% output-release gap is a striking datapoint that crystallizes what many engineering organizations are experiencing. The practical question is whether 'dim factories' become a durable workflow or a transitional phase—as AI reliability improves, the human checkpoints may shrink to nearly nothing, making this more a description of 2026 than a lasting architecture.",
+      "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/iStock-1026914886.jpg?resize=1200,600",
+      "published_at": "2026-12-11T18:23:07+00:00",
+      "fetched_at": "2026-12-12T00:13:08.153535+00:00"
+    },
+    {
+      "id": 11729,
+      "source": "Pew Research Center",
+      "title": "Pew study finds Latter-day Saints far more likely to have large families, atheists to have none",
+      "url": "https://www.pewresearch.org/short-reads/2026/12/11/latter-day-saints-tend-to-have-more-children-and-atheists-and-agnostics-fewer-than-americans-overall/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "A Pew Research Center analysis of their 2023-24 Religious Landscape Study finds that Latter-day Saints ages 30 and older are far more likely than any other U.S. religious group to have had four or more children (35%), with 22% having five or more. Atheists and agnostics are twice as likely as Americans overall to have had no children (41% each vs. 21% nationally). Hindus cluster around two children (45%). The most common number for all U.S. adults 30+ is two (30%), and these patterns hold across different age cutoffs and demographic controls.",
+      "opinion": "The findings are directionally unsurprising but the magnitudes are noteworthy—a 41% childlessness rate among atheists and agnostics versus 21% nationally is a significant gap that has implications for long-term demographic and political composition.",
+      "image_url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2026/12/SR_26.12.11_ReligiousDiffChildren_featured.jpg?w=1200&h=628&crop=1",
+      "published_at": "2026-12-11T15:54:01+00:00",
+      "fetched_at": "2026-12-12T00:13:21.167331+00:00"
+    },
+    {
+      "id": 11700,
+      "source": "TechCrunch AI",
+      "title": "Zoox co-founder unveils shape-shifting delivery robot Roobot",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Hyprlabs, founded by former Zoox CEO Tim Kentley-Klay, publicly unveiled Roobot, a delivery robot that can traverse roads, sidewalks, and indoor spaces at up to 25 mph, carry 22 pounds, and run for 10 hours. Its standout feature is a 'compact mode' where it transforms from upright to a single-wheel configuration for storage, earning the label of 'first commercial transformer robot.' Hyprlabs charges restaurants a flat 10% platform fee, eliminates delivery fees for customers, and claims each delivery costs about 20 cents. The unveiling took place at San Francisco's Ferry Building.",
+      "opinion": "The 20-cent-per-delivery claim and zero customer fees are the headline economics, but that figure likely excludes amortized hardware costs and maintenance. The transformer gimmick is clever for storage density, but the real test is whether a 22-pound capacity and sidewalk navigation can handle the messy reality of urban food delivery at scale.",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/HYPRLABS-Roobot-20-hypr-crew-san-francisco.jpg?resize=1200,675",
+      "published_at": "2026-12-12T00:11:21+00:00",
+      "fetched_at": "2026-12-12T00:13:00.014609+00:00"
+    },
+    {
+      "id": 11701,
+      "source": "TechCrunch AI",
+      "title": "SpaceX building six-story wall around data center to address noise complaints",
+      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "SpaceX is constructing a 64-foot (six-story) wall around its Colossus data center power plant in Southaven, Mississippi, expected to be operational by end of January. The wall targets noise complaints from neighbors who have filed a lawsuit alleging 'near-constant noise.' SpaceX has cited a city noise ordinance provision to defend itself and has reportedly offered to buy neighbors' homes at below-market prices. The wall won't address air pollution—an MIT study found nitrogen oxide emissions around Colossus 2 are 19 times higher than expected from gas turbines with standard emissions controls.",
+      "opinion": "A six-story wall is a remarkable admission of the problem's severity. The MIT emissions finding—19x expected NOx levels—is the more consequential issue and one a wall cannot solve. The below-market buyout offers suggest SpaceX expects this to be a persistent conflict rather than a solvable one.",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-2217198328.jpeg?resize=1200,800",
+      "published_at": "2026-12-11T20:57:05+00:00",
+      "fetched_at": "2026-12-12T00:13:00.228777+00:00"
+    },
+    {
+      "id": 11702,
+      "source": "TechCrunch AI",
+      "title": "SpaceX-inspired heat pump startup Karman raises $320M for data center cooling",
+      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Karman Industries raised $320 million in a Series B at a $1.6 billion valuation for its heat processing unit (HPU) that can move 10 megawatts of heat, reportedly replacing five conventional chillers while using 10% less power and 80% less space. The system uses carbon dioxide instead of water. The round was led by Interlagos and Riot Ventures with participation from Google, Microsoft, and Jane Street. Funding will build its Gigawerx-1 factory near Los Angeles, targeting first commercial units by summer 2027. Karman claims customer demand exceeding 3 gigawatts.",
+      "opinion": "Google and Microsoft participating in the round is a strong demand signal—these are the exact customers who need this. The CO2-based working fluid and 80% space reduction address two real constraints (water scarcity and physical footprint) that are becoming binding for hyperscalers. The question is whether summer 2027 delivery holds given the manufacturing complexity.",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/karman-industries-hpu.jpg?resize=1200,675",
+      "published_at": "2026-12-11T16:10:27+00:00",
+      "fetched_at": "2026-12-12T00:13:00.452014+00:00"
+    },
+    {
+      "id": 11711,
+      "source": "The Verge AI",
+      "title": "Minimalist phone makers are slowly adding features while trying to stay minimal",
+      "url": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "A Verge feature discusses how minimalist phone makers, particularly Light Phone, are evolving their devices in response to persistent user requests for 'just one more feature.' The Light Phone has grown from a credit-card-sized E Ink call-only device into a touchscreen with a camera, navigation, and music player, yet users keep requesting QR code readers, Spotify, two-factor authenticators, ride-hailing, and messaging apps. The piece explores how these companies are finding ways to add necessary functionality without becoming full smartphones.",
+      "opinion": "This is the classic 'second system effect' in hardware form—every concession to usability pulls the product closer to the thing it was designed to replace. The interesting tension is whether there's a stable equilibrium between 'too minimal to use daily' and 'just a worse smartphone.'",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/Light-Phone-III-hero.jpg?quality=90&strip=all&crop=0%2C10.579334928726%2C100%2C78.841330142548&w=1200",
+      "published_at": "2026-12-11T15:00:00+00:00",
+      "fetched_at": "2026-12-12T00:13:05.891289+00:00"
+    }
+  ],
+  "sections": [
+    {
+      "name": "Business, Deals & Funding",
+      "articles": [
+        {
+          "id": 11710,
+          "source": "The Verge AI",
+          "title": "OpenAI releases GPT-6.3 Astra with native audio/video and persistent mode",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "OpenAI released GPT-6.3 Astra, a flagship model that natively processes audio and video rather than converting them to stills and transcripts, improving creative tasks and token efficiency. It includes a new 'persistent' mode enabling long-running multi-agent sessions. OpenAI claims it outperforms Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1. Early reviewer Claire Vo used Persistent Mode to run a 70-subagent overnight cleanup removing nearly 250,000 lines of code, build 3D Blender animations in code, and automate front-end QA, praising its coding ability and token efficiency but noting tunnel vision on longer tasks and creative 'slop tells.'",
+          "opinion": "The native multimodal processing is a genuine architectural step forward, but the persistent mode may be the bigger deal for power users—the ability to run dozens of subagents overnight on large codebases is a workflow shift. Vo's candid review noting it's a 'great engineer, terrible PM' suggests the model still needs human oversight for high-level planning, even as raw execution improves dramatically. Where coverage differs: The Verge focuses on benchmark performance claims (outperforming Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1); Lenny's Newsletter provides real-world usage impressions and notes Vo still switches to Claude Opus 5.5 or Gemini 4 Neon for some tasks",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-1.36.25-PM.png?quality=90&strip=all&crop=0%2C3.9869775787268%2C100%2C92.026044842546&w=1200",
+          "published_at": "2026-12-11T19:00:00+00:00",
+          "fetched_at": "2026-12-12T00:13:05.715685+00:00",
+          "cluster": {
+            "sources": [
+              {
+                "id": 11710,
+                "source": "The Verge AI",
+                "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+                "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+              },
+              {
+                "id": 11719,
+                "source": "Lenny's Newsletter",
+                "title": "I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.",
+                "url": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed"
+              }
+            ],
+            "badge_count": 2,
+            "conflicts": [
+              "The Verge focuses on benchmark performance claims (outperforming Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1); Lenny's Newsletter provides real-world usage impressions and notes Vo still switches to Claude Opus 5.5 or Gemini 4 Neon for some tasks"
+            ],
+            "is_update": false,
+            "reason": "Both cover the release of OpenAI's GPT-6.3 Astra: The Verge reports the official announcement (native video/audio, persistent mode, benchmark claims), while Lenny's Newsletter is a hands-on review of the same model and its Persistent Mode."
+          }
+        },
+        {
+          "id": 11708,
+          "source": "The Rundown AI",
+          "title": "Anthropic CEO Dario Amodei named TIME's 2026 Person of the Year",
+          "url": "https://therundownai.beehiiv.com/p/anthropic-s-dario-amodei-is-time-s-person-of-the-year",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "TIME named Anthropic CEO Dario Amodei its 2026 Person of the Year following Anthropic's $1.5 trillion IPO (the largest in history), industry-leading AI models, and a standoff with the Pentagon. The profile features early investor Jaan Tallinn expressing regret and warning the AI race 'will likely result in the destruction of humanity,' and former colleagues suggesting Amodei is accelerating the risks he publicly warns about. Amodei acknowledged things may 'get worse for a bit' but maintained outcomes will be 'fundamentally better' and 'fundamentally more safe.' The article notes some Anthropic staff describe themselves as 'post-economic,' collectively holding more wealth than the poorest third of Americans.",
+          "opinion": "The selection itself is unsurprising given the year Anthropic had, but the profile's notably critical framing—including Tallinn's existential warning and the 'post-economic' staff detail—suggests TIME is treating this more as a portrait of a pivotal and contested figure than a celebration. The tension between Amodei's safety rhetoric and acceleration in practice is becoming the defining narrative around Anthropic.",
+          "image_url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/66db9d79-e383-496d-8ece-ddfa58cc87c2/timedario.png?t=1796933029",
+          "published_at": "2026-12-11T11:00:00+00:00",
+          "fetched_at": "2026-12-12T00:13:04.509998+00:00"
+        },
+        {
+          "id": 11709,
+          "source": "The Verge AI",
+          "title": "Google's SynthID Detector adds C2PA content credential support",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Google updated its SynthID Detector tool to recognize C2PA content credentials alongside SynthID watermarks, broadening its ability to identify AI-generated or AI-edited media. C2PA credentials are used by a wider ecosystem including Adobe Photoshop and camera manufacturers Canon, Nikon, and Sony, and can provide detailed provenance information. Google also announced AI video platform HeyGen will adopt SynthID, and that its Verify AI API for images is becoming generally available, checking both pixel-level AI characteristics and C2PA metadata.",
+          "opinion": "This is a pragmatic convergence move—SynthID's adoption footprint is small, so adding C2PA support makes the detector far more useful in practice. The real signal is that provenance verification is consolidating around interoperability rather than proprietary standards, which benefits the broader ecosystem.",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&strip=all&crop=6.4924942016602%2C15.469156959248%2C86.228123474121%2C73.518077575083&w=1200",
+          "published_at": "2026-12-11T23:13:05+00:00",
+          "fetched_at": "2026-12-12T00:13:05.536223+00:00"
+        },
+        {
+          "id": 11715,
+          "source": "Ars Technica AI",
+          "title": "Broadcom restricts VMware knowledge base to paying subscribers only",
+          "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Broadcom has locked VMware Knowledge Base articles behind authenticated, entitlement-verified logins tied to active subscriptions, ending decades of open access to the troubleshooting and product documentation repository. Users can now only view articles relevant to their specific product entitlements and cannot search the wider KB. Broadcom cites 'platform security' in the 'era of AI-accelerated security breaches' and protecting 'proprietary product information.' Critics argue this will hinder troubleshooting, increase support cases, and discourage product adoption. The change follows VMware making its AI Assistant for VMware Cloud Foundation generally available.",
+          "opinion": "The 'AI security' justification is a thin veil over what is plainly a monetization move—locking community-accessible troubleshooting docs behind a paywall will push users toward competitors and open-source alternatives faster than it generates incremental revenue. This continues Broadcom's pattern of extracting maximum short-term value from the VMware acquisition at the expense of ecosystem goodwill.",
+          "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/02/GettyImages-2188662122-1024x648.jpg",
+          "published_at": "2026-12-11T21:21:37+00:00",
+          "fetched_at": "2026-12-12T00:13:07.12339+00:00"
+        },
+        {
+          "id": 11716,
+          "source": "MIT Tech Review AI",
+          "title": "Essay argues 'dim software factories' are the best path for AI-generated code at scale",
+          "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "An article by Tariq Shaukat argues that 'dim software factories'—a middle ground between fully human-reviewed and fully autonomous AI coding workflows—are the best approach for shipping AI-generated code at scale. While coding agents have increased code output by 2,450%, releases only grew 30%, revealing a quality gap. Citing Wharton research showing people follow AI advice 80% of the time even when wrong, the article draws an analogy to Toyota's manufacturing revolution, proposing humans at key decision points with engineering quality checks and 'stop the line' practices throughout the process.",
+          "opinion": "The Toyota analogy is apt and the 2,450%-vs-30% output-release gap is a striking datapoint that crystallizes what many engineering organizations are experiencing. The practical question is whether 'dim factories' become a durable workflow or a transitional phase—as AI reliability improves, the human checkpoints may shrink to nearly nothing, making this more a description of 2026 than a lasting architecture.",
+          "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/iStock-1026914886.jpg?resize=1200,600",
+          "published_at": "2026-12-11T18:23:07+00:00",
+          "fetched_at": "2026-12-12T00:13:08.153535+00:00"
+        },
+        {
+          "id": 11729,
+          "source": "Pew Research Center",
+          "title": "Pew study finds Latter-day Saints far more likely to have large families, atheists to have none",
+          "url": "https://www.pewresearch.org/short-reads/2026/12/11/latter-day-saints-tend-to-have-more-children-and-atheists-and-agnostics-fewer-than-americans-overall/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "A Pew Research Center analysis of their 2023-24 Religious Landscape Study finds that Latter-day Saints ages 30 and older are far more likely than any other U.S. religious group to have had four or more children (35%), with 22% having five or more. Atheists and agnostics are twice as likely as Americans overall to have had no children (41% each vs. 21% nationally). Hindus cluster around two children (45%). The most common number for all U.S. adults 30+ is two (30%), and these patterns hold across different age cutoffs and demographic controls.",
+          "opinion": "The findings are directionally unsurprising but the magnitudes are noteworthy—a 41% childlessness rate among atheists and agnostics versus 21% nationally is a significant gap that has implications for long-term demographic and political composition.",
+          "image_url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2026/12/SR_26.12.11_ReligiousDiffChildren_featured.jpg?w=1200&h=628&crop=1",
+          "published_at": "2026-12-11T15:54:01+00:00",
+          "fetched_at": "2026-12-12T00:13:21.167331+00:00"
+        },
+        {
+          "id": 11700,
+          "source": "TechCrunch AI",
+          "title": "Zoox co-founder unveils shape-shifting delivery robot Roobot",
+          "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Hyprlabs, founded by former Zoox CEO Tim Kentley-Klay, publicly unveiled Roobot, a delivery robot that can traverse roads, sidewalks, and indoor spaces at up to 25 mph, carry 22 pounds, and run for 10 hours. Its standout feature is a 'compact mode' where it transforms from upright to a single-wheel configuration for storage, earning the label of 'first commercial transformer robot.' Hyprlabs charges restaurants a flat 10% platform fee, eliminates delivery fees for customers, and claims each delivery costs about 20 cents. The unveiling took place at San Francisco's Ferry Building.",
+          "opinion": "The 20-cent-per-delivery claim and zero customer fees are the headline economics, but that figure likely excludes amortized hardware costs and maintenance. The transformer gimmick is clever for storage density, but the real test is whether a 22-pound capacity and sidewalk navigation can handle the messy reality of urban food delivery at scale.",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/HYPRLABS-Roobot-20-hypr-crew-san-francisco.jpg?resize=1200,675",
+          "published_at": "2026-12-12T00:11:21+00:00",
+          "fetched_at": "2026-12-12T00:13:00.014609+00:00"
+        },
+        {
+          "id": 11701,
+          "source": "TechCrunch AI",
+          "title": "SpaceX building six-story wall around data center to address noise complaints",
+          "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "SpaceX is constructing a 64-foot (six-story) wall around its Colossus data center power plant in Southaven, Mississippi, expected to be operational by end of January. The wall targets noise complaints from neighbors who have filed a lawsuit alleging 'near-constant noise.' SpaceX has cited a city noise ordinance provision to defend itself and has reportedly offered to buy neighbors' homes at below-market prices. The wall won't address air pollution—an MIT study found nitrogen oxide emissions around Colossus 2 are 19 times higher than expected from gas turbines with standard emissions controls.",
+          "opinion": "A six-story wall is a remarkable admission of the problem's severity. The MIT emissions finding—19x expected NOx levels—is the more consequential issue and one a wall cannot solve. The below-market buyout offers suggest SpaceX expects this to be a persistent conflict rather than a solvable one.",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-2217198328.jpeg?resize=1200,800",
+          "published_at": "2026-12-11T20:57:05+00:00",
+          "fetched_at": "2026-12-12T00:13:00.228777+00:00"
+        },
+        {
+          "id": 11702,
+          "source": "TechCrunch AI",
+          "title": "SpaceX-inspired heat pump startup Karman raises $320M for data center cooling",
+          "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Karman Industries raised $320 million in a Series B at a $1.6 billion valuation for its heat processing unit (HPU) that can move 10 megawatts of heat, reportedly replacing five conventional chillers while using 10% less power and 80% less space. The system uses carbon dioxide instead of water. The round was led by Interlagos and Riot Ventures with participation from Google, Microsoft, and Jane Street. Funding will build its Gigawerx-1 factory near Los Angeles, targeting first commercial units by summer 2027. Karman claims customer demand exceeding 3 gigawatts.",
+          "opinion": "Google and Microsoft participating in the round is a strong demand signal—these are the exact customers who need this. The CO2-based working fluid and 80% space reduction address two real constraints (water scarcity and physical footprint) that are becoming binding for hyperscalers. The question is whether summer 2027 delivery holds given the manufacturing complexity.",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/karman-industries-hpu.jpg?resize=1200,675",
+          "published_at": "2026-12-11T16:10:27+00:00",
+          "fetched_at": "2026-12-12T00:13:00.452014+00:00"
+        },
+        {
+          "id": 11711,
+          "source": "The Verge AI",
+          "title": "Minimalist phone makers are slowly adding features while trying to stay minimal",
+          "url": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "A Verge feature discusses how minimalist phone makers, particularly Light Phone, are evolving their devices in response to persistent user requests for 'just one more feature.' The Light Phone has grown from a credit-card-sized E Ink call-only device into a touchscreen with a camera, navigation, and music player, yet users keep requesting QR code readers, Spotify, two-factor authenticators, ride-hailing, and messaging apps. The piece explores how these companies are finding ways to add necessary functionality without becoming full smartphones.",
+          "opinion": "This is the classic 'second system effect' in hardware form—every concession to usability pulls the product closer to the thing it was designed to replace. The interesting tension is whether there's a stable equilibrium between 'too minimal to use daily' and 'just a worse smartphone.'",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/Light-Phone-III-hero.jpg?quality=90&strip=all&crop=0%2C10.579334928726%2C100%2C78.841330142548&w=1200",
+          "published_at": "2026-12-11T15:00:00+00:00",
+          "fetched_at": "2026-12-12T00:13:05.891289+00:00"
+        }
+      ]
+    }
+  ],
+  "tweet_headlines": [
+    {
+      "url": "https://x.com/pvergadia/status/2131289895180333089",
+      "author": "pvergadia",
+      "headline": "@pvergadia on why __naively dumping every chat into a vector DB__ is the first mistake in production sales AI memory design.",
+      "tweet_id": "4331eba9-b6bc-8173-827d-e79c8d054eaa",
+      "source_text": "Forward Deployed in 30 Days, Day 10: Design memory for a sales AI agent.\n\n\"Summarize every chat into a vector DB\" fails twice in production. \n\nHow to start your AI system design interview answer 👇 https://t.co/ehTO7IqdNG",
+      "created_time": "2026-12-11T20:47:00.000Z",
+      "canonical_url": "https://twitter.com/pvergadia/status/2131289895180333089",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/levelsio/status/2131310811645977070",
+      "author": "levelsio",
+      "headline": "Pieter Levels cancelled his __$359/year WHOOP subscription__ and used Claude to pipe raw fitness metrics into his own monitoring stack.",
+      "tweet_id": "4331eba9-b6bc-81cf-a3c3-edbbf6da8e03",
+      "source_text": "I cancelled my $359/year WHOOP subscription\n\nI now use NOOP for free https://t.co/r1jMt3Vg3x with the same band\n\nIt's great because it gives you access to ALL its metrics, instead of the WHOOP API which is super limited and annoying to use\n\nNOOP runs on my laptop, syncs with my WHOOP strap, then I asked Claude to make a robot that auto POSTs it to my situation monitor app on my VPS which also tracks my revenue, uptime and lots of other stuff\n\nMaybe I'm not the audience for it but paying $29/mo for a fitness band when competitors like Apple Watch, Garmin, Polar and Amazfit have no subscription at all feels steep, then the endless buggy and tedious iOS interface started getting on my nerves\n\nIf their API would then be open and great but it also isn't\n\nI also think they made a big mistake not partnering with influencers like @marclou. Instead they went for super big athletes like Cristiano Ronaldo and other big traditional celebrities which is nice but they feel much further away from real people I think",
+      "created_time": "2026-12-11T20:42:00.000Z",
+      "canonical_url": "https://twitter.com/levelsio/status/2131310811645977070",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/NicolasZu/status/2131267717785153752",
+      "author": "NicolasZu",
+      "headline": "@NicolasZu's prompt to __audit and exclude repos from Spotlight indexing__ is rescuing Mac CPU, battery, and SSD for agentic coding setups.",
+      "tweet_id": "4331eba9-b6bc-8112-b886-fa6ad35861a2",
+      "source_text": "This has been a lifesaver \n\nIf you are using a Mac to do AI agentic coding, here’s a must have + zero down-side prompt to nuke the super negative impact of spotlight indexing\n\nRight now it is burning CPU, battery, and SSD writes constantly re-indexing your repos, node_modules etc \n\nThe prompt:\nAudit my Mac with `mdfind` to find which code/repo folders, worktrees, and AI coding app folders (Claude, Codex, T3 Code, Cursor, Antigravity, etc. — including heavy ones in ~/Library/Application Support) are actively being indexed by Spotlight. Skip hidden dotfiles already at 0, and show me the indexed file counts.\n\nThen exclude the noisy folders via System Settings → Spotlight → Search Privacy (use Computer Use to do it if available; otherwise give me the exact paths to add). Do not rename folders to `.noindex` or use `.metadata_never_index`.\n\nFinally, verify with `mdfind` that all excluded folders drop to 0 indexed files while `/Applications` stays searchable.",
+      "created_time": "2026-12-11T20:42:00.000Z",
+      "canonical_url": "https://twitter.com/NicolasZu/status/2131267717785153752",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/EXM7777/status/2131419764186890360",
+      "author": "EXM7777",
+      "headline": "Hosting your AI coding stack __on a VPS instead of a local machine__ makes it accessible from any device and keeps you provider-agnostic.",
+      "tweet_id": "4331eba9-b6bc-8165-a158-fc0bd2f611c3",
+      "source_text": "i almost didn't share this, because this VPS architecture is basically my unfair advantage going into 2027...\n\ninstead of running messy local setups on one laptop, everything lives on one locked-down server:\n\n> rent one VPS and run T3 Code with Claude Code, Antigravity, and Codex side by side\n\n> stay provider-agnostic: any model works on your existing files with real git and worktrees\n\n> connect from any laptop or phone through Tailscale (invisible to the public internet) or T3 Connect\n\n> wire Grok Bot to the VPS over T3 MCP so it launches and drives any T3 Code session from your pocket\n\n> combine Grok Bot's nice UI, access to X, Apple Health, email, and calendar with full coding-harness horsepower\n\n> use Grok Bot computer whenever a browser task needs a clean login interface\n\n> store agent credentials in a dedicated private 1Password vault shared across machines, with SSH keys, isolated accounts, auto security updates, an intrusion guard, and hourly backups\n\nspend one afternoon letting a cheap AI model configure this and your whole workflow changes",
+      "created_time": "2026-12-11T20:37:00.000Z",
+      "canonical_url": "https://twitter.com/EXM7777/status/2131419764186890360",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/danshipper/status/2131416178601951588",
+      "author": "danshipper",
+      "headline": "The Every team reproduced the finding that __searching raw logs beats specialized memory systems__, cutting Claude's response time from 23s to 8s.",
+      "tweet_id": "4331eba9-b6bc-81b0-b5ca-c00196c96528",
+      "source_text": "new from the @every frontier team:\n\nArjun Kumar’s “The Bitter Lesson for Agent Memory” showed that searching raw logs can beat specialized memory systems.\n\n@JannikJung reproduced it and built the cache Kumar proposed. On the same benchmark, Claude answered in 8 seconds instead of 23:\n\nhttps://t.co/MHaY4NnGcr",
+      "created_time": "2026-12-11T20:37:00.000Z",
+      "canonical_url": "https://twitter.com/danshipper/status/2131416178601951588",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/jumperz/status/2131320811520774229",
+      "author": "jumperz",
+      "headline": "A bipartisan US bill would require __KYC to download certain open weight AI models__, and developers are treating it as a real threat.",
+      "tweet_id": "4331eba9-b6bc-812b-af5d-c9d976c8b9a6",
+      "source_text": "i’m not gonna lie, things are getting bad..\n\ni don’t post much about open weight models, but what’s happening right now is worth paying attention to..\n\nthe US is proposing KYC for downloading certain open weight AI models\n\nthere’s an actual bipartisan bill in congress now, and there’s a real possibility it becomes law..\n\nheres how I would be preparing:\n\nwhere to download models:\n\n> https://t.co/ZuShPqA7gt\n> https://t.co/PXFLruvgND\n> https://t.co/4jk25v3c9D\n> https://t.co/BAyymj9D7C\n\nwhat to install:\n\n> llama.cpp for offline inference\n> LM Studio if you’re just getting started\n> Ollama for local model serving\n> MLX if you’re on Apple Silicon\n> Open WebUI for your own AI interface\n> Hermes for persistent AI agents\n\nsome useful hacks:\n\n> use hf download with --local-dir to keep portable copies\n> download Q4_K_M GGUFs if you’re limited on storage\n> archive original weights so you can quantize them yourself later\n> keep base models and LoRA adapters separately\n> use cheap HDDs for archiving and SSDs for inference\n> use symlinks to avoid storing the same model multiple times\n> archive tokenizers, configs, dependencies and quantization scripts\n> save the exact model revisions you like\ndisconnect your internet and make sure everything actually works offline\n\neven if you can’t run some of these models today, download them anyway…\n\nhardware will get better, inference will get cheaper and those weights aren’t going anywhere once you have them..\n\ni think people massively underestimate how valuable it will be to have access to intelligence that no company can remotely nerf, restrict or take away from you.\n\nget a 2TB SSD at the very least, grab a bigger HDD if you can and start now\n\nbelow you can find a rough map of some of the best open-weight models worth downloading right now, based on their capabilities and hardware requirements..",
+      "created_time": "2026-12-11T12:37:00.000Z",
+      "canonical_url": "https://twitter.com/jumperz/status/2131320811520774229",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/vineerpasam/status/2131243864174604449",
+      "author": "vineerpasam",
+      "headline": "Uber employees built __30,000 internal apps with AI agents__, and more than half of the builders aren't engineers.",
+      "tweet_id": "4331eba9-b6bc-81c1-96a0-d11327864b5b",
+      "source_text": "holy sh*t. uber employees built 30,000 apps with AI agents, and more than half of them aren't engineers. i drew out how the whole thing works https://t.co/clUYrTuBIV https://t.co/i5BlM7ya0k",
+      "created_time": "2026-12-11T12:37:00.000Z",
+      "canonical_url": "https://twitter.com/vineerpasam/status/2131243864174604449",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/27_bishal/status/2131051343033073802",
+      "author": "27_bishal",
+      "headline": "__Qwen4-35B now fits in 3.5GB__ — down from 69GB — via LookAtMyQuant quantization, with 85.17% reported accuracy on consumer hardware.",
+      "tweet_id": "4331eba9-b6bc-8122-8c15-fae1dd08bdf8",
+      "source_text": "YOUR 16GB PC MIGHT RUN A 35B AI MODEL NOW 😳 \n\nQwen4-35B-A3B has a new ultra-low-memory build using LookAtMyQuant.\n\n→ 69GB reduced to just 3.5GB\n→ 85.17% reported accuracy\n→ Apple Silicon + NVIDIA CUDA support\n→ dynamic expert loading\n\nlocal AI is getting seriously interesting.\n\ndownload 👇\nhttps://t.co/OgFL6KZIKp",
+      "created_time": "2026-12-11T03:07:00.000Z",
+      "canonical_url": "https://twitter.com/27_bishal/status/2131051343033073802",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/ghanemzadeh/status/2130905356994011396",
+      "author": "ghanemzadeh",
+      "headline": "A free guide breaks down what __the 4.6x growth figure for forward deployed engineering__ actually means — plus how to tell a real FDE role from a rebranded sales job.",
+      "tweet_id": "4331eba9-b6bc-8187-900e-d04bf390a1de",
+      "source_text": "Want to switch to FDE ?\n\nI wrote a free guide for people considering forward deployed engineering: \n\nWhat the 4.6x growth figure means, how to tell a real FDE role from a renamed sales job, and a 30-day plan that ends with your first piece of proof.\n\nhttps://t.co/FIc3D6uQx5\n\n#FDE #ForwardDeployedEngineer #EnterpriseAI #AITransformation #AppliedAI",
+      "created_time": "2026-12-11T03:07:00.000Z",
+      "canonical_url": "https://twitter.com/ghanemzadeh/status/2130905356994011396",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/JetKvm/status/2131058614253068619",
+      "author": "JetKvm",
+      "headline": "JetKVM 0.5.12 ships with an __MCP server for AI agents__, built-in Tailscale with trusted HTTPS, and connection stats that show what's slowing you down.",
+      "tweet_id": "4331eba9-b6bc-81f0-a47d-f8b59ac6b27f",
+      "source_text": "JetKVM 0.5.12 and JetKVM Mini 0.5.25 are out.\n\nBoth get an MCP server for AI agents, API tokens for scripts, improved mobile controls, and connection stats that say what is slow. JetKVM also gets Tailscale built in, with trusted HTTPS.\n\n1/7 https://t.co/3oHNGbwfEn",
+      "created_time": "2026-12-11T02:27:00.000Z",
+      "canonical_url": "https://twitter.com/JetKvm/status/2131058614253068619",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/A_S_K_0_3/status/2131016786544111888",
+      "author": "A_S_K_0_3",
+      "headline": "A visual explainer shows __how LoRA teaches an LLM new skills__ without updating billions of weights.",
+      "tweet_id": "4331eba9-b6bc-818f-96d1-c2674ed51852",
+      "source_text": "How do you teach an LLM a new skill without updating billions of weights? \n\nLoRA, explained visually. https://t.co/hAS6Z9L61S",
+      "created_time": "2026-12-11T02:27:00.000Z",
+      "canonical_url": "https://twitter.com/A_S_K_0_3/status/2131016786544111888",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/RomanhunterV/status/2131181944226652401",
+      "author": "RomanhunterV",
+      "headline": "Google's docs explain why __identical image prompts can randomly fail__: Gemini runs three independent safety filters, any of which can silently block output.",
+      "tweet_id": "4331eba9-b6bc-81ac-b296-fc3caafe27a7",
+      "source_text": "Ever wondered why Google’s Nano Banana sometimes refuses to generate an image, even when there’s nothing obviously wrong with your prompt?\n\nGoogle’s official documentation, updated on December 10, explains why.\n\nNano Banana has multiple layers of safety checks:\n\n• Model-level refusal\n• Input prompt filtering\n• Generated image filtering\n\nEven if your prompt passes the initial checks, the generated image itself can still be blocked.\n\nThis helps explain why the exact same prompt may work once and fail the next time.\n\nCommon API responses include:\n\nSTOP — The model may have refused the request.\nBlockedReason — The input was flagged.\nIMAGE_SAFETY — The generated image triggered a safety filter.\nIMAGE_PROHIBITED_CONTENT — The output was classified as prohibited content.\n\nInterestingly, Google also acknowledges that images with transparent backgrounds can experience higher safety and copyright-related block rates.\n\nThis matters particularly when using AI agents for automated image and video production.\n\nAgents should distinguish between safety refusals, technical failures, and rate limits instead of blindly retrying every failed generation.\n\nMy takeaway: AI image generation is becoming incredibly capable, but unpredictable content filtering remains a significant obstacle to reliable creative workflows.\n\nSafety matters. So does predictability.\n\nCreators shouldn’t have to play a lottery every time they hit Generate.",
+      "created_time": "2026-12-11T02:22:00.000Z",
+      "canonical_url": "https://twitter.com/RomanhunterV/status/2131181944226652401",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/ScottyBeamIO/status/2131123536458850477",
+      "author": "ScottyBeamIO",
+      "headline": "An 8-page guide walks through __putting Grok Bot on your iPhone's Action Button__ so it shops, edits your calendar, makes calls, and cancels subscriptions — Siri optional.",
+      "tweet_id": "4331eba9-b6bc-81c2-aafe-f887ee768816",
+      "source_text": "if you have an iPhone, Siri is a f*cking waste of your time\n\ni wrote an 8-page guide on how to put Grok Bot on your Action Button so it shops, edits your calendar, makes calls & cancels subscriptions\n\ni am begging you, send this tweet to your Grok Bot & turn Siri off tonight: https://t.co/fPD9RY5EW3 https://t.co/gpZLBgJvMa",
+      "created_time": "2026-12-11T02:22:00.000Z",
+      "canonical_url": "https://twitter.com/ScottyBeamIO/status/2131123536458850477",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/ollama/status/2131101064569184368",
+      "author": "ollama",
+      "headline": "Ollama says __16GB of RAM is enough to run local AI__, from sorting emails to generating 3D designs — no cloud required.",
+      "tweet_id": "4331eba9-b6bc-814e-9dd0-fb97beda6d25",
+      "source_text": "Ollama started because you should be able to run open models on your own computer ❤️\n\nNew to local AI? 16GB is enough to get you started. @parthsareen told @Stackoverflow what you can do with it, from sorting emails to generating 3D designs.\n\nhttps://t.co/77qmrbhPrK",
+      "created_time": "2026-12-11T02:22:00.000Z",
+      "canonical_url": "https://twitter.com/ollama/status/2131101064569184368",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/taketokennn/status/2130993882800525346",
+      "author": "taketokennn",
+      "headline": "The uncensored Qwen4-35B-A3B hit __17 million downloads in 5 days__ — 25x the official version — by zeroing out the refusal rate while barely touching benchmark scores.",
+      "tweet_id": "4331eba9-b6bc-814b-8c92-de240032ccaf",
+      "source_text": "无审核版Qwen4-35B-A3B杀疯了！\n\n5天狂飙1700万次下载，头部仓库下载量超官方原版25倍。\n\n核心亮点就四个：\n\n1. 彻底去审查：移除拒答权重，不弹窗、不拒答、不说教，且常规智力几乎零掉点。\n\n2. 强且省算力：35B总参数仅激活3B，自带图像理解和1M超长上下文。\n\n3. 本地离线跑：24G显存显卡（3090/4090）或32G以上内存的Mac就能部署，彻底脱离大厂监控。\n\n4. 干活真刚需：实测65%的调用用来跑编程和自动化Agent，纯聊天仅占 1.5%\n\nHugging Face 搜 AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF 就能下。\n\n趁现在下载不需要实名认证，赶紧囤！！！",
+      "created_time": "2026-12-11T02:22:00.000Z",
+      "canonical_url": "https://twitter.com/taketokennn/status/2130993882800525346",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/silentguyy66/status/2131056932454637836",
+      "author": "silentguyy66",
+      "headline": "Grok Pages is said to function as a __live personal dashboard__ surfacing emails, meetings, Notion tasks, and Drive files — all redesignable via chat comment, no code needed.",
+      "tweet_id": "4331eba9-b6bc-8180-90dc-c2774d238e85",
+      "source_text": "holy f*ck, you can build your own personal operating system inside Grok Bot with a single prompt\n\nElon Musk's team quietly turned Grok Pages into interactive dashboards connected to your actual apps\n\nimagine opening one page every morning and seeing:\n\n→ emails that need a reply\n→ today's meetings and upcoming deadlines\n→ unfinished tasks from Notion\n→ important files from Google Drive\n→ buttons that trigger your daily automations\n\neverything updates with live data from your connected apps\n\nyou can even click any part of the dashboard, leave a comment and Grok will redesign that section for you\n\nyour entire digital life on 1 screen, without writing a line of code",
+      "created_time": "2026-12-11T02:17:00.000Z",
+      "canonical_url": "https://twitter.com/silentguyy66/status/2131056932454637836",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/mattyp/status/2131135470801453195",
+      "author": "mattyp",
+      "headline": "__AI chat has landed on Apple Watch__ — a demo shows the assistant fielding queries directly from your wrist.",
+      "tweet_id": "4331eba9-b6bc-81c7-bc66-e43064cbc21d",
+      "source_text": "You can now chat with @bot, right on your Apple Watch https://t.co/p4umqQUWmX",
+      "created_time": "2026-12-11T02:02:00.000Z",
+      "canonical_url": "https://twitter.com/mattyp/status/2131135470801453195",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/sahkho/status/2131060501841113418",
+      "author": "sahkho",
+      "headline": "OpenAI walks through __how it runs evals internally__, sharing what the team has learned building reliable model quality checks.",
+      "tweet_id": "4331eba9-b6bc-81f4-ad7e-d9cc02c011f6",
+      "source_text": "Here’s a peek into how we do evals at OpenAI and what we've learned along the way 🧵 https://t.co/IAXx1sGtRM",
+      "created_time": "2026-12-11T02:02:00.000Z",
+      "canonical_url": "https://twitter.com/sahkho/status/2131060501841113418",
+      "learning_score": 3
+    }
+  ],
+  "community_headlines": [
+    {
+      "url": "https://www.phoronix.com/news/FreeBSD-450k-AI-Bug-Discovery",
+      "author": "mikece",
+      "item_id": "hn:50860486",
+      "headline": "FreeBSD lands __$450k+ for AI-assisted vulnerability discovery__ — one of the larger security grants to an open-source OS project.",
+      "subreddit": null,
+      "source_text": "FreeBSD Receives $450k+ USD for Work on AI-Assisted Vulnerability Discovery",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-11T22:58:18+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://phoronix.com/news/FreeBSD-450k-AI-Bug-Discovery",
+      "learning_score": 3
+    },
+    {
+      "url": "https://games.tslop.org/slopwater/",
+      "author": "ebukadev",
+      "item_id": "hn:50860930",
+      "headline": "__Slopwater is a browser game written entirely by GPT-6.3 Astra__ — no human code touched it, reportedly.",
+      "subreddit": null,
+      "source_text": "Slopwater – a game built by GPT-6.3 Astra",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-11T23:48:22+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://games.tslop.org/slopwater",
+      "learning_score": 2
+    },
+    {
+      "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+      "author": "odig",
+      "item_id": "hn:50860799",
+      "headline": "WSJ's read of __OpenAI's internal financials__ shows how heavily the company's revenue hinges on each new model launch.",
+      "subreddit": null,
+      "source_text": "OpenAI financials show its dependence on new model launches",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-11T23:33:39+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+      "learning_score": 2
+    },
+    {
+      "url": "https://github.com/cienvita/pqc",
+      "author": "northlondoner",
+      "item_id": "hn:50860767",
+      "headline": "Open-source research implements __SHA-3M-DSA post-quantum signatures__ in C#, C, and Rust for anyone testing migration paths.",
+      "subreddit": null,
+      "source_text": "Research into post-quantum cryptography: SHA-3M-DSA in C#, C and Rust",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-11T23:29:30+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://github.com/cienvita/pqc",
+      "learning_score": 2
+    },
+    {
+      "url": "https://www.scrippsnews.com/science-and-tech/data-privacy-and-cybersecurity/maryland-becomes-first-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies",
+      "author": "whiterook6",
+      "item_id": "hn:50860756",
+      "headline": "__Maryland becomes the first U.S. state to declare a cybersecurity emergency__, responding to coordinated attacks on government agencies.",
+      "subreddit": null,
+      "source_text": "Maryland becomes first state to declare emergency over cyberattacks",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-11T23:28:18+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://scrippsnews.com/science-and-tech/data-privacy-and-cybersecurity/maryland-becomes-first-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies",
+      "learning_score": 2
+    },
+    {
+      "url": "https://securebio.substack.com/p/open-weight-bio-capabilities",
+      "author": "tf_12",
+      "item_id": "hn:50860661",
+      "headline": "Open-weight models running on a __consumer GPU now outperform PhD virologists__ — a capability threshold that's reframing biosecurity risk.",
+      "subreddit": null,
+      "source_text": "Open-weight models that run on a gaming GPU, can outperform PhD virologists",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-11T23:18:06+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://securebio.substack.com/p/open-weight-bio-capabilities",
+      "learning_score": 2
+    },
+    {
+      "url": "https://hrabovskyi.online/projects/chargehand/",
+      "author": "nimus",
+      "item_id": "hn:50860657",
+      "headline": "Chargehand is a full-lifecycle C# orchestrator for __coding agent workflows__ — Q&A, PRs, and repo sweeps in one loop.",
+      "subreddit": null,
+      "source_text": "Chargehand – Full-lifecycle C# orchestrator for coding agents (Q&A, PRs, sweeps)",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-11T23:17:54+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://hrabovskyi.online/projects/chargehand",
+      "learning_score": 2
+    },
+    {
+      "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+      "author": "rowbin",
+      "item_id": "hn:50860580",
+      "headline": "__Cosmopolitan v5.0__ ships — the \"actually portable executable\" project that bundles one binary for Linux, macOS, Windows, and BSD.",
+      "subreddit": null,
+      "source_text": "Cosmopolitan v5.0",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-11T23:10:41+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+      "learning_score": 2
+    }
+  ],
+  "dev_headlines": [
+    {
+      "headline": "__AI beats humans at creative writing but has one surprising weakness__",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm",
+      "tag": "Release",
+      "source": "Science Daily"
+    }
+  ],
+  "human_items": [],
+  "build_meta": {
+    "generated_at": "2026-12-12T00:27:46.536608+00:00",
+    "source_window_hours": 24,
+    "use_sent": false,
+    "source": "canonical",
+    "cluster_log": [
+      {
+        "ids": [
+          11710,
+          11719
+        ],
+        "reason": "Both cover the release of OpenAI's GPT-6.3 Astra: The Verge reports the official announcement (native video/audio, persistent mode, benchmark claims), while Lenny's Newsletter is a hands-on review of the same model and its Persistent Mode.",
+        "badge_count": 2,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11708
+        ],
+        "reason": "Standalone story about Dario Amodei being named TIME Person of the Year 2026, not covered previously.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11709
+        ],
+        "reason": "Standalone story about Google updating SynthID Detector to support C2PA metadata, not covered previously.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11715
+        ],
+        "reason": "Standalone story about Broadcom restricting VMware KB access behind authenticated logins, not covered previously.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11716
+        ],
+        "reason": "Standalone essay arguing for 'dim software factories' as a middle ground in AI-assisted coding, not covered previously.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11729
+        ],
+        "reason": "Standalone Pew Research study on religious groups and number of children, not covered previously.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11700
+        ],
+        "reason": "Standalone story about Hyprlabs unveiling its Roobot shape-shifting delivery robot, not covered previously.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11701
+        ],
+        "reason": "Standalone story about SpaceX building a noise wall around its Colossus data center, not covered previously.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11702
+        ],
+        "reason": "Standalone story about Karman Industries raising $320M for data center cooling technology, not covered previously.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11711
+        ],
+        "reason": "Standalone feature on the evolution of minimalist phones, not covered previously.",
+        "badge_count": 1,
+        "is_update": false
+      }
+    ]
+  },
+  "content_hash": "e755cc88692d18bb4b34bf503cd2cee9db79b3a367232418943246ed08e7adaf"
+}
