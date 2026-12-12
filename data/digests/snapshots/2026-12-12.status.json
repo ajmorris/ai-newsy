@@ -1,15 +1,11 @@
 {
   "digest_date": "2026-12-12",
   "event_name": "schedule",
-  "github_run_id": "48903954913",
+  "github_run_id": "49037136609",
   "github_run_attempt": "1",
   "send_mode": "production",
   "force_send": false,
   "send_reason": "",
-  "status": "completed",
-  "status_updated_at": "2026-12-12T00:28:33.310954",
-  "articles": 10,
-  "sent": 10,
-  "failed": 0,
-  "sent_snapshot_path": "data/digests/snapshots/2026-12-12.sent.json"
+  "status": "duplicate_prevented",
+  "status_updated_at": "2026-12-12T23:04:10.184982"
 }
