@@ -1,0 +1,1001 @@
+{
+  "schema_version": "digest-json-v1",
+  "digest_date": "2026-12-15",
+  "issue_id": "20261215",
+  "subject_line": "ISSUE 61215 · 14 STORIES · 11 MIN READ",
+  "intro": "It's an OpenAI-heavy news day: the company dropped GPT-6.3 Astra — a multimodal model with a Persistent Mode that one developer used to autonomously delete 117,000 lines of tech debt overnight — alongside Skydive, a voice-controlled computer-use feature that clicks 300 times a minute and processes your screen as a live video feed. But the story that might stick with you longest is quieter: startups are now paying doctors to sit for interviews so they can build AI clones of them, letting pharma companies poll the replicas instead of the real people. Below, we've got all that plus Perplexity's $35 billion raise, Apple's expanding and contracting Siri ambitions, and a Pew finding that over a third of post-ChatGPT webpages show signs of AI authorship.",
+  "article_count": 14,
+  "stories": [
+    {
+      "id": 11873,
+      "source": "MIT Tech Review AI",
+      "title": "Startups pay doctors to create AI clones for pharma market research",
+      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Startups like Brox are paying doctors to sit for extensive interviews and creating AI clones that pharmaceutical companies can poll instead of consulting real physicians. Brox has onboarded over 1,000 doctors and charges pharma companies for access to these replicas. The key question is whether the clones faithfully represent individual doctors' views or are no more accurate than a generic AI given basic demographics.",
+      "opinion": "A genuinely unsettling development that could reshape pharma market research—but the Stanford/Google DeepMind finding that clones may not outperform a generic model with basic demographics is a cold splash of water on the hype. If a doctor's prescribing views are largely predictable from gender, occupation, and location, the value proposition of expensive clone-building collapses, and the deeper implication about human predictability is far more provocative than the business story. Where coverage differs: MIT Tech Review (11872) says doctors are paid 'up to $3,000 each'; MIT Tech Review (11873) frames compensation as '$500/hour' MIT Tech Review (11872) reports clones achieve 'around 87% accuracy' and cites research suggesting they may not beat generic AI with basic demographics; MIT Tech Review (11873) frames the accuracy question as unresolved without citing a specific figure or the generic-AI comparison",
+      "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261210_DoctorsTrainingClones.jpg?resize=1200,600",
+      "published_at": "2026-12-14T10:00:00+00:00",
+      "fetched_at": "2026-12-15T03:15:31.275485+00:00",
+      "cluster": {
+        "sources": [
+          {
+            "id": 11873,
+            "source": "MIT Tech Review AI",
+            "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+            "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
+          },
+          {
+            "id": 11872,
+            "source": "MIT Tech Review AI",
+            "title": "The AI clone economy",
+            "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/"
+          }
+        ],
+        "badge_count": 2,
+        "conflicts": [
+          "MIT Tech Review (11872) says doctors are paid 'up to $3,000 each'; MIT Tech Review (11873) frames compensation as '$500/hour'",
+          "MIT Tech Review (11872) reports clones achieve 'around 87% accuracy' and cites research suggesting they may not beat generic AI with basic demographics; MIT Tech Review (11873) frames the accuracy question as unresolved without citing a specific figure or the generic-AI comparison"
+        ],
+        "is_update": false,
+        "reason": "Both cover the same trend of startups (especially Brox) creating AI clones of doctors for pharma market research"
+      }
+    },
+    {
+      "id": 11863,
+      "source": "The Rundown AI",
+      "title": "OpenAI releases GPT-6.3 Astra to strong reception after GPT-6.2 stumble",
+      "url": "https://therundownai.beehiiv.com/p/openai-wins-back-the-crowd",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "OpenAI released GPT-6.3 Astra, a multimodal model that processes video and audio directly. It features a Persistent mode enabling multi-hour autonomous runs. The model trails Claude Fable 5.2 by one point on Artificial Analysis' overall index but costs a quarter as much, and beats it in legal, science, and finance benchmarks. Early users report Persistent Mode fixes GPT-6.2's tendency to give up early, with one overnight session using 70 subagents to remove 117,000 lines of technical debt while keeping 8,000 tests passing. The release represents a significant rebound after the poorly received GPT-6.2.",
+      "opinion": "The pricing story is as important as the capability story—trailing the top model by a single point at 25% of the cost is a compelling value proposition that may matter more to enterprise buyers than benchmark bragging rights. The Persistent Mode demos are impressive but the caveats about losing coherence during long runs and overworking simple tasks suggest this is still early-stage autonomy. Where coverage differs: The Rundown AI reports Astra 'trails Claude Fable 5.2 by one point' on benchmarks and highlights multimodal capabilities; Lenny's Newsletter focuses on Persistent Mode coding performance and notes Astra is 'an exceptional code executor but a poor product strategist' that 'loses coherence during long autonomous runs'",
+      "image_url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/11ae8070-151b-49e8-9efc-6a0e287e4e84/astra63.png?t=1797183337",
+      "published_at": "2026-12-14T10:00:00+00:00",
+      "fetched_at": "2026-12-15T03:15:26.959694+00:00",
+      "cluster": {
+        "sources": [
+          {
+            "id": 11863,
+            "source": "The Rundown AI",
+            "title": "OpenAI wins back the crowd",
+            "url": "https://therundownai.beehiiv.com/p/openai-wins-back-the-crowd"
+          },
+          {
+            "id": 11881,
+            "source": "Lenny's Newsletter",
+            "title": "🎙️ How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide",
+            "url": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how"
+          }
+        ],
+        "badge_count": 2,
+        "conflicts": [
+          "The Rundown AI reports Astra 'trails Claude Fable 5.2 by one point' on benchmarks and highlights multimodal capabilities; Lenny's Newsletter focuses on Persistent Mode coding performance and notes Astra is 'an exceptional code executor but a poor product strategist' that 'loses coherence during long autonomous runs'"
+        ],
+        "is_update": false,
+        "reason": "Both cover OpenAI's release of GPT-6.3 Astra and its capabilities"
+      }
+    },
+    {
+      "id": 11864,
+      "source": "The Verge AI",
+      "title": "OpenAI launches Skydive, a high-speed voice-controlled computer-use feature",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "OpenAI announced Skydive, a major upgrade to the ChatGPT macOS desktop app that lets users control their computer by voice at dramatically faster speeds than previous computer-use capabilities. It can click 300 times per minute and processes a live video feed of the user's screen rather than relying on sequential screenshots. On the OSWorld 2.1 benchmark, it completed tasks in about 2 minutes versus 11 minutes previously. Skydive includes a two-stage safety system and can overlay annotations on the user's screen. It is available to Pro users, with the $100/month plan supporting roughly 5 hours/week of use. A highlighted use case is accessibility.",
+      "opinion": "The speed improvement is genuinely impressive and the accessibility angle is the most compelling near-term use case. But the compute-intensive pricing—only 5 hours a week on the $100 plan—reveals how far we are from this being a daily-driver productivity tool rather than an impressive demo. Where coverage differs: The Verge reports Skydive is 'powered by the new GPT-6.1 Terra model'; TechCrunch describes it as '26x faster than the Terra model', implying it may be a distinct system built on top of Terra The Verge says '17 times the speed of its previous computer-use capabilities'; TechCrunch breaks this down as '17x faster than existing Voice, 26x faster than the Terra model'",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Titlecard.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+      "published_at": "2026-12-14T19:00:00+00:00",
+      "fetched_at": "2026-12-15T03:15:28.276688+00:00",
+      "cluster": {
+        "sources": [
+          {
+            "id": 11864,
+            "source": "The Verge AI",
+            "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+          },
+          {
+            "id": 11858,
+            "source": "TechCrunch AI",
+            "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+            "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+          }
+        ],
+        "badge_count": 2,
+        "conflicts": [
+          "The Verge reports Skydive is 'powered by the new GPT-6.1 Terra model'; TechCrunch describes it as '26x faster than the Terra model', implying it may be a distinct system built on top of Terra",
+          "The Verge says '17 times the speed of its previous computer-use capabilities'; TechCrunch breaks this down as '17x faster than existing Voice, 26x faster than the Terra model'"
+        ],
+        "is_update": false,
+        "reason": "Both cover OpenAI's announcement of the Skydive computer-use feature for the ChatGPT desktop app"
+      }
+    },
+    {
+      "id": 11893,
+      "source": "Aeon",
+      "title": "Essay argues Louis Hartz's classic was a critique of American liberalism, not a celebration",
+      "url": "https://aeon.co/essays/louis-hartzs-critique-of-the-liberal-tradition-in-america",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "An essay by Harvey Neptune argues that Louis Hartz's 1955 book 'The Liberal Tradition in America' has been profoundly misunderstood for generations. Rather than a celebratory account of American exceptionalism, Hartz's work was a blistering critique of how an irrational, near-totalitarian attachment to liberal capitalism became America's unchallenged national faith, leaving the country intellectually impoverished and vulnerable to a form of native fascism.",
+      "opinion": "A provocative reframing that may resonate in a political moment where ideological rigidity on both sides feels especially pronounced—though reinterpretations of 70-year-old books face an uphill battle for broad relevance.",
+      "image_url": "https://images.aeonmedia.co/images/e1f68967-2b8b-4849-8a1c-c867b8b966b1/essay-hup_hartz_louis_no_2.jpg?width=1200&quality=75&format=jpeg",
+      "published_at": "2026-12-14T11:00:00+00:00",
+      "fetched_at": "2026-12-15T03:15:44.020947+00:00"
+    },
+    {
+      "id": 11883,
+      "source": "Harvard Business Review",
+      "title": "HBR explores how organizational fear undermines AI transformation",
+      "url": "/2026/12/is-fear-undermining-your-ai-transformation",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "A Harvard Business Review piece featuring HBS professor Amy C. Edmondson discusses how organizational fear and lack of psychological safety can hinder AI adoption and digital transformation efforts.",
+      "opinion": "Psychological safety as a precondition for AI adoption is a well-established theme in management literature, but Edmondson's credibility on the topic lends weight to what might otherwise feel like a familiar argument.",
+      "image_url": "",
+      "published_at": "2026-12-14T13:25:34+00:00",
+      "fetched_at": "2026-12-15T03:15:41.630259+00:00"
+    },
+    {
+      "id": 11874,
+      "source": "OpenAI",
+      "title": "OpenAI and NORAD expand 'NORAD Tracks Santa' with ChatGPT-powered activities",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "OpenAI and NORAD have continued their collaboration for the 2026 holiday season, creating three interactive ChatGPT-powered activities on NORADSanta.org: 'Dress Your Elf,' 'Toy Workshop,' and 'Story Creator,' aimed at families and children.",
+      "opinion": "A lightweight brand-building exercise for OpenAI that pairs well with the holiday season—harmless fun, though it underscores how normalized consumer-facing generative AI has become.",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/3qAK7ydYzWLqLz2V7SA735/25c75cfd76c2c2ea4ace4556296e4e97/norad-tracks-santa-2026-social.jpg?w=1600&h=900&fit=fill",
+      "published_at": "2026-12-14T20:00:00+00:00",
+      "fetched_at": "2026-12-15T03:15:32.384771+00:00"
+    },
+    {
+      "id": 11895,
+      "source": "Pew Research Center",
+      "title": "Pew Research highlights striking findings of 2026, including AI-authored web content surge",
+      "url": "https://www.pewresearch.org/short-reads/2026/12/14/striking-findings-from-2026/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Pew Research Center's year-end roundup highlights 15 striking findings from 2026, including that over 35% of webpages published after ChatGPT's late 2022 release show signs of AI authorship, with 10% of all sampled webpages showing significant AI authorship signs. Other findings include projections that Muslims will outnumber Christians globally by 2035.",
+      "opinion": "The 35% AI-authorship figure is the standout data point—it quantifies what many suspected and raises urgent questions about web content quality, SEO, and the viability of training future AI models on an increasingly AI-generated internet.",
+      "image_url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2026/12/SR_26.12.14_striking-findings_featured.png?w=1200&h=628&crop=1",
+      "published_at": "2026-12-14T19:51:52+00:00",
+      "fetched_at": "2026-12-15T03:15:45.615781+00:00"
+    },
+    {
+      "id": 11894,
+      "source": "Rest of World",
+      "title": "Tata and Foxconn battle for skilled workers as India's iPhone production grows",
+      "url": "https://restofworld.org/2026/tata-electronics-foxconn-iphone-manufacturing-india-talent-poaching/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Tata Electronics and Foxconn are engaged in a talent war in India as the country's role in iPhone production expands, highlighting India's growing importance in global electronics manufacturing as companies diversify away from China.",
+      "opinion": "The talent war is a leading indicator that India's electronics manufacturing ambitions are hitting real scale—when companies compete for workers rather than subsidies, the ecosystem is maturing.",
+      "image_url": "https://restofworld.org/wp-content/uploads/2026/12/GettyImages-1164608245-scaled.jpg",
+      "published_at": "2026-12-14T11:00:00+00:00",
+      "fetched_at": "2026-12-15T03:15:44.60839+00:00"
+    },
+    {
+      "id": 11856,
+      "source": "TechCrunch AI",
+      "title": "Oracle reports strong earnings, says AI build-out is 'fully funded' through 2030",
+      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Oracle reported Q2 fiscal 2027 revenue up 38% to $22.1 billion, beating expectations, and announced it is 'fully funded' through fiscal 2030 for its AI infrastructure build-out. The company completed a gigawatt-scale AI data center in Abilene, Texas ahead of schedule. However, remaining performance obligations of $638 billion missed some analyst expectations, net income fell 19%, and Oracle raised $20 billion in debt and equity to fund commitments.",
+      "opinion": "The revenue beat and data center completion are genuinely impressive, but the funding structure—$20 billion in new debt/equity plus $110 billion in deferred costs through customer prepayments and vendor financing—means Oracle is betting the company on sustained AI demand through 2030, a conviction that the RPO miss may have slightly shaken.",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2025/09/GettyImages-2234339951.jpg?resize=1200,800",
+      "published_at": "2026-12-15T00:46:47+00:00",
+      "fetched_at": "2026-12-15T03:15:23.359599+00:00"
+    },
+    {
+      "id": 11877,
+      "source": "OpenAI",
+      "title": "Dean Ball proposes insurance as a middle ground for frontier AI governance",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Writing on OpenAI's platform, Dean Ball argues that insurance could serve as a market-based mechanism for frontier AI governance, sitting between heavy-handed government approval processes and purely advisory assessments. Insurers would use independent technical assessments to price risks, incentivizing AI developers to maintain safety practices without the innovation-dampening effects of top-down regulation.",
+      "opinion": "An intellectually appealing framework that faces a fundamental problem the article acknowledges: insurers price risk using historical data, and catastrophic AI failures have no actuarial history—making this more thought experiment than near-term policy proposal.",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/2Mgkb9Q7cC8HCLQEnRuBu4/65a5d38010ff739865088900e33b24dc/is-insurance-the-answer-social.png?w=1600&h=900&fit=fill",
+      "published_at": "2026-12-14T18:00:00+00:00",
+      "fetched_at": "2026-12-15T03:15:32.898352+00:00"
+    },
+    {
+      "id": 11857,
+      "source": "TechCrunch AI",
+      "title": "Perplexity raises at $35 billion valuation with Nvidia backing",
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Perplexity closed a new funding round at a $35 billion valuation with participation from Nvidia, up from $20 billion in September 2025. The company has pivoted toward enterprise AI, which now accounts for 48% of revenue with 52 Fortune 100 clients. CEO Aravind Srinivas shared that Perplexity has processed over one quadrillion tokens year-to-date, with 74% being agent tasks.",
+      "opinion": "The 75% valuation jump in roughly a year is striking, and the pivot to enterprise with 48% of revenue from business clients suggests Perplexity is building a more defensible business than pure consumer search. The 74% agent-task figure signals where AI search is heading.",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2181313521.jpg?w=1024",
+      "published_at": "2026-12-14T20:41:52+00:00",
+      "fetched_at": "2026-12-15T03:15:23.577677+00:00"
+    },
+    {
+      "id": 11865,
+      "source": "The Verge AI",
+      "title": "Apple releases iOS 27.3 with expanded Siri AI capabilities",
+      "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Apple released iOS 27.3, expanding Siri AI's capabilities across Apple's own apps including Messages, Mail, Music, Photos, and Calendar. The update also includes a redesigned Health app, new iPhone Duo features, and is available for iPhone 11 and later. Bloomberg reports bigger multitasking-focused updates are expected for iOS 28.",
+      "opinion": "Incremental Siri improvements across first-party apps is Apple's steady-as-she-goes AI strategy—less flashy than competitors' announcements but reaching a massive installed base with each update.",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&strip=all&crop=0%2C10.727837220746%2C100%2C78.544325558509&w=1200",
+      "published_at": "2026-12-14T18:32:19+00:00",
+      "fetched_at": "2026-12-15T03:15:28.455688+00:00"
+    },
+    {
+      "id": 11876,
+      "source": "OpenAI",
+      "title": "OpenAI's Head of Alignment argues humanity must preserve ability to understand AI progress",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "OpenAI's Head of Alignment Kai Chen argues that as AI systems become superintelligent, humanity must prioritize preserving its capacity to understand and direct progress. The post outlines three commitments: investing in research that enhances human understanding, maintaining human accountability, and keeping recursive self-improvement under human direction. It contends that slower progress with comprehensible systems is preferable to faster progress humans cannot oversee.",
+      "opinion": "The sentiment is laudable but the tension is obvious—OpenAI simultaneously races to build superintelligent systems while publishing essays about the importance of going slowly enough for humans to keep up. The proof will be in whether these commitments constrain actual product decisions.",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/5hNEV9qo2B6yt59RS3AYGq/1d0ce408f0ac9c8bab9de60362c1344b/preserving-human-understanding-social.png?w=1600&h=900&fit=fill",
+      "published_at": "2026-12-14T12:00:00+00:00",
+      "fetched_at": "2026-12-15T03:15:32.722197+00:00"
+    },
+    {
+      "id": 11866,
+      "source": "The Verge AI",
+      "title": "Apple delays always-listening Siri Recap and Live Rewind features amid privacy backlash",
+      "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Apple is delaying the public release of Siri Recap and Live Rewind, AI-powered features for Apple Watch that would enable always-listening capabilities. Siri Recap generates conversation summaries while Live Rewind displays a 15-second audio transcript. Apple says it needs more time to refine the features and address community feedback. The features sparked significant privacy backlash despite Apple's on-device processing measures.",
+      "opinion": "Apple delaying over privacy concerns is on-brand and probably wise—always-listening wearables cross a social acceptability threshold that even Apple's privacy reputation may not be enough to clear, and getting this wrong could undermine the trust advantage they've spent years building.",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268874_siri_recaps_AKrales_0070.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "published_at": "2026-12-14T18:16:12+00:00",
+      "fetched_at": "2026-12-15T03:15:28.639882+00:00"
+    }
+  ],
+  "sections": [
+    {
+      "name": "Business, Deals & Funding",
+      "articles": [
+        {
+          "id": 11873,
+          "source": "MIT Tech Review AI",
+          "title": "Startups pay doctors to create AI clones for pharma market research",
+          "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Startups like Brox are paying doctors to sit for extensive interviews and creating AI clones that pharmaceutical companies can poll instead of consulting real physicians. Brox has onboarded over 1,000 doctors and charges pharma companies for access to these replicas. The key question is whether the clones faithfully represent individual doctors' views or are no more accurate than a generic AI given basic demographics.",
+          "opinion": "A genuinely unsettling development that could reshape pharma market research—but the Stanford/Google DeepMind finding that clones may not outperform a generic model with basic demographics is a cold splash of water on the hype. If a doctor's prescribing views are largely predictable from gender, occupation, and location, the value proposition of expensive clone-building collapses, and the deeper implication about human predictability is far more provocative than the business story. Where coverage differs: MIT Tech Review (11872) says doctors are paid 'up to $3,000 each'; MIT Tech Review (11873) frames compensation as '$500/hour' MIT Tech Review (11872) reports clones achieve 'around 87% accuracy' and cites research suggesting they may not beat generic AI with basic demographics; MIT Tech Review (11873) frames the accuracy question as unresolved without citing a specific figure or the generic-AI comparison",
+          "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261210_DoctorsTrainingClones.jpg?resize=1200,600",
+          "published_at": "2026-12-14T10:00:00+00:00",
+          "fetched_at": "2026-12-15T03:15:31.275485+00:00",
+          "cluster": {
+            "sources": [
+              {
+                "id": 11873,
+                "source": "MIT Tech Review AI",
+                "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+                "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
+              },
+              {
+                "id": 11872,
+                "source": "MIT Tech Review AI",
+                "title": "The AI clone economy",
+                "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/"
+              }
+            ],
+            "badge_count": 2,
+            "conflicts": [
+              "MIT Tech Review (11872) says doctors are paid 'up to $3,000 each'; MIT Tech Review (11873) frames compensation as '$500/hour'",
+              "MIT Tech Review (11872) reports clones achieve 'around 87% accuracy' and cites research suggesting they may not beat generic AI with basic demographics; MIT Tech Review (11873) frames the accuracy question as unresolved without citing a specific figure or the generic-AI comparison"
+            ],
+            "is_update": false,
+            "reason": "Both cover the same trend of startups (especially Brox) creating AI clones of doctors for pharma market research"
+          }
+        },
+        {
+          "id": 11863,
+          "source": "The Rundown AI",
+          "title": "OpenAI releases GPT-6.3 Astra to strong reception after GPT-6.2 stumble",
+          "url": "https://therundownai.beehiiv.com/p/openai-wins-back-the-crowd",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "OpenAI released GPT-6.3 Astra, a multimodal model that processes video and audio directly. It features a Persistent mode enabling multi-hour autonomous runs. The model trails Claude Fable 5.2 by one point on Artificial Analysis' overall index but costs a quarter as much, and beats it in legal, science, and finance benchmarks. Early users report Persistent Mode fixes GPT-6.2's tendency to give up early, with one overnight session using 70 subagents to remove 117,000 lines of technical debt while keeping 8,000 tests passing. The release represents a significant rebound after the poorly received GPT-6.2.",
+          "opinion": "The pricing story is as important as the capability story—trailing the top model by a single point at 25% of the cost is a compelling value proposition that may matter more to enterprise buyers than benchmark bragging rights. The Persistent Mode demos are impressive but the caveats about losing coherence during long runs and overworking simple tasks suggest this is still early-stage autonomy. Where coverage differs: The Rundown AI reports Astra 'trails Claude Fable 5.2 by one point' on benchmarks and highlights multimodal capabilities; Lenny's Newsletter focuses on Persistent Mode coding performance and notes Astra is 'an exceptional code executor but a poor product strategist' that 'loses coherence during long autonomous runs'",
+          "image_url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/11ae8070-151b-49e8-9efc-6a0e287e4e84/astra63.png?t=1797183337",
+          "published_at": "2026-12-14T10:00:00+00:00",
+          "fetched_at": "2026-12-15T03:15:26.959694+00:00",
+          "cluster": {
+            "sources": [
+              {
+                "id": 11863,
+                "source": "The Rundown AI",
+                "title": "OpenAI wins back the crowd",
+                "url": "https://therundownai.beehiiv.com/p/openai-wins-back-the-crowd"
+              },
+              {
+                "id": 11881,
+                "source": "Lenny's Newsletter",
+                "title": "🎙️ How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide",
+                "url": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how"
+              }
+            ],
+            "badge_count": 2,
+            "conflicts": [
+              "The Rundown AI reports Astra 'trails Claude Fable 5.2 by one point' on benchmarks and highlights multimodal capabilities; Lenny's Newsletter focuses on Persistent Mode coding performance and notes Astra is 'an exceptional code executor but a poor product strategist' that 'loses coherence during long autonomous runs'"
+            ],
+            "is_update": false,
+            "reason": "Both cover OpenAI's release of GPT-6.3 Astra and its capabilities"
+          }
+        },
+        {
+          "id": 11864,
+          "source": "The Verge AI",
+          "title": "OpenAI launches Skydive, a high-speed voice-controlled computer-use feature",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "OpenAI announced Skydive, a major upgrade to the ChatGPT macOS desktop app that lets users control their computer by voice at dramatically faster speeds than previous computer-use capabilities. It can click 300 times per minute and processes a live video feed of the user's screen rather than relying on sequential screenshots. On the OSWorld 2.1 benchmark, it completed tasks in about 2 minutes versus 11 minutes previously. Skydive includes a two-stage safety system and can overlay annotations on the user's screen. It is available to Pro users, with the $100/month plan supporting roughly 5 hours/week of use. A highlighted use case is accessibility.",
+          "opinion": "The speed improvement is genuinely impressive and the accessibility angle is the most compelling near-term use case. But the compute-intensive pricing—only 5 hours a week on the $100 plan—reveals how far we are from this being a daily-driver productivity tool rather than an impressive demo. Where coverage differs: The Verge reports Skydive is 'powered by the new GPT-6.1 Terra model'; TechCrunch describes it as '26x faster than the Terra model', implying it may be a distinct system built on top of Terra The Verge says '17 times the speed of its previous computer-use capabilities'; TechCrunch breaks this down as '17x faster than existing Voice, 26x faster than the Terra model'",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Titlecard.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+          "published_at": "2026-12-14T19:00:00+00:00",
+          "fetched_at": "2026-12-15T03:15:28.276688+00:00",
+          "cluster": {
+            "sources": [
+              {
+                "id": 11864,
+                "source": "The Verge AI",
+                "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+                "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+              },
+              {
+                "id": 11858,
+                "source": "TechCrunch AI",
+                "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+                "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+              }
+            ],
+            "badge_count": 2,
+            "conflicts": [
+              "The Verge reports Skydive is 'powered by the new GPT-6.1 Terra model'; TechCrunch describes it as '26x faster than the Terra model', implying it may be a distinct system built on top of Terra",
+              "The Verge says '17 times the speed of its previous computer-use capabilities'; TechCrunch breaks this down as '17x faster than existing Voice, 26x faster than the Terra model'"
+            ],
+            "is_update": false,
+            "reason": "Both cover OpenAI's announcement of the Skydive computer-use feature for the ChatGPT desktop app"
+          }
+        },
+        {
+          "id": 11893,
+          "source": "Aeon",
+          "title": "Essay argues Louis Hartz's classic was a critique of American liberalism, not a celebration",
+          "url": "https://aeon.co/essays/louis-hartzs-critique-of-the-liberal-tradition-in-america",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "An essay by Harvey Neptune argues that Louis Hartz's 1955 book 'The Liberal Tradition in America' has been profoundly misunderstood for generations. Rather than a celebratory account of American exceptionalism, Hartz's work was a blistering critique of how an irrational, near-totalitarian attachment to liberal capitalism became America's unchallenged national faith, leaving the country intellectually impoverished and vulnerable to a form of native fascism.",
+          "opinion": "A provocative reframing that may resonate in a political moment where ideological rigidity on both sides feels especially pronounced—though reinterpretations of 70-year-old books face an uphill battle for broad relevance.",
+          "image_url": "https://images.aeonmedia.co/images/e1f68967-2b8b-4849-8a1c-c867b8b966b1/essay-hup_hartz_louis_no_2.jpg?width=1200&quality=75&format=jpeg",
+          "published_at": "2026-12-14T11:00:00+00:00",
+          "fetched_at": "2026-12-15T03:15:44.020947+00:00"
+        },
+        {
+          "id": 11883,
+          "source": "Harvard Business Review",
+          "title": "HBR explores how organizational fear undermines AI transformation",
+          "url": "/2026/12/is-fear-undermining-your-ai-transformation",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "A Harvard Business Review piece featuring HBS professor Amy C. Edmondson discusses how organizational fear and lack of psychological safety can hinder AI adoption and digital transformation efforts.",
+          "opinion": "Psychological safety as a precondition for AI adoption is a well-established theme in management literature, but Edmondson's credibility on the topic lends weight to what might otherwise feel like a familiar argument.",
+          "image_url": "",
+          "published_at": "2026-12-14T13:25:34+00:00",
+          "fetched_at": "2026-12-15T03:15:41.630259+00:00"
+        },
+        {
+          "id": 11874,
+          "source": "OpenAI",
+          "title": "OpenAI and NORAD expand 'NORAD Tracks Santa' with ChatGPT-powered activities",
+          "url": "https://openai.com/index/norad-tracks-santa-2026",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "OpenAI and NORAD have continued their collaboration for the 2026 holiday season, creating three interactive ChatGPT-powered activities on NORADSanta.org: 'Dress Your Elf,' 'Toy Workshop,' and 'Story Creator,' aimed at families and children.",
+          "opinion": "A lightweight brand-building exercise for OpenAI that pairs well with the holiday season—harmless fun, though it underscores how normalized consumer-facing generative AI has become.",
+          "image_url": "https://images.ctfassets.net/kftzwdyauwt9/3qAK7ydYzWLqLz2V7SA735/25c75cfd76c2c2ea4ace4556296e4e97/norad-tracks-santa-2026-social.jpg?w=1600&h=900&fit=fill",
+          "published_at": "2026-12-14T20:00:00+00:00",
+          "fetched_at": "2026-12-15T03:15:32.384771+00:00"
+        },
+        {
+          "id": 11895,
+          "source": "Pew Research Center",
+          "title": "Pew Research highlights striking findings of 2026, including AI-authored web content surge",
+          "url": "https://www.pewresearch.org/short-reads/2026/12/14/striking-findings-from-2026/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Pew Research Center's year-end roundup highlights 15 striking findings from 2026, including that over 35% of webpages published after ChatGPT's late 2022 release show signs of AI authorship, with 10% of all sampled webpages showing significant AI authorship signs. Other findings include projections that Muslims will outnumber Christians globally by 2035.",
+          "opinion": "The 35% AI-authorship figure is the standout data point—it quantifies what many suspected and raises urgent questions about web content quality, SEO, and the viability of training future AI models on an increasingly AI-generated internet.",
+          "image_url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2026/12/SR_26.12.14_striking-findings_featured.png?w=1200&h=628&crop=1",
+          "published_at": "2026-12-14T19:51:52+00:00",
+          "fetched_at": "2026-12-15T03:15:45.615781+00:00"
+        },
+        {
+          "id": 11894,
+          "source": "Rest of World",
+          "title": "Tata and Foxconn battle for skilled workers as India's iPhone production grows",
+          "url": "https://restofworld.org/2026/tata-electronics-foxconn-iphone-manufacturing-india-talent-poaching/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Tata Electronics and Foxconn are engaged in a talent war in India as the country's role in iPhone production expands, highlighting India's growing importance in global electronics manufacturing as companies diversify away from China.",
+          "opinion": "The talent war is a leading indicator that India's electronics manufacturing ambitions are hitting real scale—when companies compete for workers rather than subsidies, the ecosystem is maturing.",
+          "image_url": "https://restofworld.org/wp-content/uploads/2026/12/GettyImages-1164608245-scaled.jpg",
+          "published_at": "2026-12-14T11:00:00+00:00",
+          "fetched_at": "2026-12-15T03:15:44.60839+00:00"
+        },
+        {
+          "id": 11856,
+          "source": "TechCrunch AI",
+          "title": "Oracle reports strong earnings, says AI build-out is 'fully funded' through 2030",
+          "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Oracle reported Q2 fiscal 2027 revenue up 38% to $22.1 billion, beating expectations, and announced it is 'fully funded' through fiscal 2030 for its AI infrastructure build-out. The company completed a gigawatt-scale AI data center in Abilene, Texas ahead of schedule. However, remaining performance obligations of $638 billion missed some analyst expectations, net income fell 19%, and Oracle raised $20 billion in debt and equity to fund commitments.",
+          "opinion": "The revenue beat and data center completion are genuinely impressive, but the funding structure—$20 billion in new debt/equity plus $110 billion in deferred costs through customer prepayments and vendor financing—means Oracle is betting the company on sustained AI demand through 2030, a conviction that the RPO miss may have slightly shaken.",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2025/09/GettyImages-2234339951.jpg?resize=1200,800",
+          "published_at": "2026-12-15T00:46:47+00:00",
+          "fetched_at": "2026-12-15T03:15:23.359599+00:00"
+        },
+        {
+          "id": 11877,
+          "source": "OpenAI",
+          "title": "Dean Ball proposes insurance as a middle ground for frontier AI governance",
+          "url": "https://openai.com/index/is-insurance-the-answer",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Writing on OpenAI's platform, Dean Ball argues that insurance could serve as a market-based mechanism for frontier AI governance, sitting between heavy-handed government approval processes and purely advisory assessments. Insurers would use independent technical assessments to price risks, incentivizing AI developers to maintain safety practices without the innovation-dampening effects of top-down regulation.",
+          "opinion": "An intellectually appealing framework that faces a fundamental problem the article acknowledges: insurers price risk using historical data, and catastrophic AI failures have no actuarial history—making this more thought experiment than near-term policy proposal.",
+          "image_url": "https://images.ctfassets.net/kftzwdyauwt9/2Mgkb9Q7cC8HCLQEnRuBu4/65a5d38010ff739865088900e33b24dc/is-insurance-the-answer-social.png?w=1600&h=900&fit=fill",
+          "published_at": "2026-12-14T18:00:00+00:00",
+          "fetched_at": "2026-12-15T03:15:32.898352+00:00"
+        },
+        {
+          "id": 11857,
+          "source": "TechCrunch AI",
+          "title": "Perplexity raises at $35 billion valuation with Nvidia backing",
+          "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Perplexity closed a new funding round at a $35 billion valuation with participation from Nvidia, up from $20 billion in September 2025. The company has pivoted toward enterprise AI, which now accounts for 48% of revenue with 52 Fortune 100 clients. CEO Aravind Srinivas shared that Perplexity has processed over one quadrillion tokens year-to-date, with 74% being agent tasks.",
+          "opinion": "The 75% valuation jump in roughly a year is striking, and the pivot to enterprise with 48% of revenue from business clients suggests Perplexity is building a more defensible business than pure consumer search. The 74% agent-task figure signals where AI search is heading.",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2181313521.jpg?w=1024",
+          "published_at": "2026-12-14T20:41:52+00:00",
+          "fetched_at": "2026-12-15T03:15:23.577677+00:00"
+        },
+        {
+          "id": 11865,
+          "source": "The Verge AI",
+          "title": "Apple releases iOS 27.3 with expanded Siri AI capabilities",
+          "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Apple released iOS 27.3, expanding Siri AI's capabilities across Apple's own apps including Messages, Mail, Music, Photos, and Calendar. The update also includes a redesigned Health app, new iPhone Duo features, and is available for iPhone 11 and later. Bloomberg reports bigger multitasking-focused updates are expected for iOS 28.",
+          "opinion": "Incremental Siri improvements across first-party apps is Apple's steady-as-she-goes AI strategy—less flashy than competitors' announcements but reaching a massive installed base with each update.",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&strip=all&crop=0%2C10.727837220746%2C100%2C78.544325558509&w=1200",
+          "published_at": "2026-12-14T18:32:19+00:00",
+          "fetched_at": "2026-12-15T03:15:28.455688+00:00"
+        },
+        {
+          "id": 11876,
+          "source": "OpenAI",
+          "title": "OpenAI's Head of Alignment argues humanity must preserve ability to understand AI progress",
+          "url": "https://openai.com/index/preserving-human-understanding",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "OpenAI's Head of Alignment Kai Chen argues that as AI systems become superintelligent, humanity must prioritize preserving its capacity to understand and direct progress. The post outlines three commitments: investing in research that enhances human understanding, maintaining human accountability, and keeping recursive self-improvement under human direction. It contends that slower progress with comprehensible systems is preferable to faster progress humans cannot oversee.",
+          "opinion": "The sentiment is laudable but the tension is obvious—OpenAI simultaneously races to build superintelligent systems while publishing essays about the importance of going slowly enough for humans to keep up. The proof will be in whether these commitments constrain actual product decisions.",
+          "image_url": "https://images.ctfassets.net/kftzwdyauwt9/5hNEV9qo2B6yt59RS3AYGq/1d0ce408f0ac9c8bab9de60362c1344b/preserving-human-understanding-social.png?w=1600&h=900&fit=fill",
+          "published_at": "2026-12-14T12:00:00+00:00",
+          "fetched_at": "2026-12-15T03:15:32.722197+00:00"
+        },
+        {
+          "id": 11866,
+          "source": "The Verge AI",
+          "title": "Apple delays always-listening Siri Recap and Live Rewind features amid privacy backlash",
+          "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Apple is delaying the public release of Siri Recap and Live Rewind, AI-powered features for Apple Watch that would enable always-listening capabilities. Siri Recap generates conversation summaries while Live Rewind displays a 15-second audio transcript. Apple says it needs more time to refine the features and address community feedback. The features sparked significant privacy backlash despite Apple's on-device processing measures.",
+          "opinion": "Apple delaying over privacy concerns is on-brand and probably wise—always-listening wearables cross a social acceptability threshold that even Apple's privacy reputation may not be enough to clear, and getting this wrong could undermine the trust advantage they've spent years building.",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268874_siri_recaps_AKrales_0070.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+          "published_at": "2026-12-14T18:16:12+00:00",
+          "fetched_at": "2026-12-15T03:15:28.639882+00:00"
+        }
+      ]
+    }
+  ],
+  "tweet_headlines": [
+    {
+      "url": "https://x.com/DUCWSAN/status/2132448516085829837",
+      "author": "DUCWSAN",
+      "headline": "__How rate limiters work__ distilled into five pages — a compact visual breakdown worth keeping.",
+      "tweet_id": "4371eba9-b6bc-8148-92a6-f765872135b9",
+      "source_text": "How Rate Limiters Work in 5 pages. https://t.co/cwJMs3RSz8",
+      "created_time": "2026-12-15T00:07:00.000Z",
+      "canonical_url": "https://twitter.com/DUCWSAN/status/2132448516085829837",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/swadeshkumar_/status/2132332486088855932",
+      "author": "swadeshkumar_",
+      "headline": "Anthropic's official guide breaks down __8 patterns for building agents__ — from simple single-agent setups to orchestrators and evals.",
+      "tweet_id": "4371eba9-b6bc-81c1-95f2-cbe6ae68f534",
+      "source_text": "Anthropic just told you exactly how to build agents. Most people will scroll past it\n\nTheir official guide comes down to 8 patterns:\n\n→ Single agent\n→ Prompt chaining\n→ Routing\n→ Parallelization\n→ Orchestrator\n→ Evaluator-optimizer\n→ The harness\n→ Evals https://t.co/c9Ii3hhLGZ",
+      "created_time": "2026-12-15T00:07:00.000Z",
+      "canonical_url": "https://twitter.com/swadeshkumar_/status/2132332486088855932",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/pvergadia/status/2132341134768652517",
+      "author": "pvergadia",
+      "headline": "Designing __one LLM gateway for 40 teams__ surfaces a sharp problem: a shared key and retry loop lets one team silently break another.",
+      "tweet_id": "4371eba9-b6bc-819d-851f-ed865624f3b9",
+      "source_text": "Forward Deployed Engineer FDE in 30 Days, Day 13: Design one LLM gateway for 40 teams.\n\nA shared key and a retry loop let one team break another. \n\nHow to start your AI system design interview answer 👇 https://t.co/oeB8rAwSe7",
+      "created_time": "2026-12-15T00:07:00.000Z",
+      "canonical_url": "https://twitter.com/pvergadia/status/2132341134768652517",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/gregisenberg/status/2132553556263887351",
+      "author": "gregisenberg",
+      "headline": "Greg Isenberg's __1h10m crash course on AI-powered agencies__ covers why they work, how to structure one, and how to land the first clients.",
+      "tweet_id": "4361eba9-b6bc-810b-a2b4-e45832b6e2e1",
+      "source_text": "Free crash course on AI powered agencies in 1h10 minutes \n\nI think it's probably one of the best businesses to build in 2027, so we went through why it works, how to set one up, and how to get customers: https://t.co/S9WwGT1n5E",
+      "created_time": "2026-12-14T23:47:00.000Z",
+      "canonical_url": "https://twitter.com/gregisenberg/status/2132553556263887351",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/bebuu_ai/status/2132377554426138797",
+      "author": "bebuu_ai",
+      "headline": "oMLX's pure-MLX update slashes __speculative decoding verify latency by ~80%__ across Apple Silicon, pushing M5 Ultra throughput to 426.3 tok/s.",
+      "tweet_id": "4361eba9-b6bc-81c7-9be7-c683a2225b3a",
+      "source_text": "426 tok/s on Qwen4-35B-A3B on a Mac. 🤯 crazy!!\n\noMLX just merged a pure-MLX update (PR #6203) that slashes speculative decoding verify latency by ~80% across every Apple Silicon Mac, with zero custom Metal kernels.\n\nThey replaced a slow Python loop with one vectorized MLX pass:\n> M4 Max: 2.22 → 0.42 ms (-81%)\n> M5 Ultra: 2.20 → 0.43 ms (-80%)\n> M4 Pro: 2.54 → 0.53 ms (-79%)\n\nEnd-to-end on M5 Ultra (4 concurrent reqs, DFlash2):\n381.2 → 426.3 tok/s (+11.8%).\n\ngo and update oMLX now!!",
+      "created_time": "2026-12-14T23:47:00.000Z",
+      "canonical_url": "https://twitter.com/bebuu_ai/status/2132377554426138797",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/WescheNex1q/status/2132291983871746483",
+      "author": "WescheNex1q",
+      "headline": "On an M4 Max, a custom mlx-exl3 quant cuts Qwen4's two-agent test from 30s to 9.77s while using __half the memory of oMLX__.",
+      "tweet_id": "4361eba9-b6bc-81d8-9426-e12fa9fc5c32",
+      "source_text": "I cut my Qwen4 two-agent test from 30s to 9.77s on an M4 Max. Same model, same quant, 68% less time.\n\noMLX: 7.80s\nMLX-Serve: 9.27s\nmlx-exl3 (mine): 9.77s\n\nLook at the average peak memory across the full benchmark:\n\noMLX: 36.98 GiB\nMLX-Serve: 37.16 GiB\nmlx-exl3: 18.39 GiB\n\nHalf the memory.\n\nI improved prefix caching so agents could resume from their previous conversation state instead of repeatedly processing the same history. That eliminated 57% of the input tokens requiring processing. I also added speculative decoding for structured JSON outputs.\n\nI'm running my 2.65bpw EXL3 quant with a disk-backed Engram table vs oQ4e-mtp with the table in RAM.\n\nThe goal is making larger models practical on smaller Macs.\n\nSame two-agent test on a 24GB M4 Mac mini?\n\n33.42s. 24/24 correct.\n\nModel:\nhttps://t.co/OSjpVFO3p4\n\nRecipe and benchmarks:\nhttps://t.co/TWmYvRNoH1",
+      "created_time": "2026-12-14T18:32:00.000Z",
+      "canonical_url": "https://twitter.com/WescheNex1q/status/2132291983871746483",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/Nicolo_Tognoni/status/2132485026151334164",
+      "author": "Nicolo_Tognoni",
+      "headline": "Part 2 of Nicolo Tognoni's __Forward Deployed Engineering 101__ covers getting an agent from demo to production: shadow mode, guardrails, and go-live.",
+      "tweet_id": "4361eba9-b6bc-8103-97a2-f075303dcca9",
+      "source_text": "Forward Deployed Engineering 101, part 2 is out.\n\nThis one is about getting an agent from demo to production.\n\nInside:\nwhy pilots stall\npicking the right workflow\ndata and legacy integrations\nguardrails and human approval\nshadow mode and go-live https://t.co/0CDRFdWFOs",
+      "created_time": "2026-12-14T18:27:00.000Z",
+      "canonical_url": "https://twitter.com/Nicolo_Tognoni/status/2132485026151334164",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/ttunguz/status/2132531195225555095",
+      "author": "ttunguz",
+      "headline": "Tom Tunguz makes the case that __trust, not technology__, is what actually closes software deals in the AI era.",
+      "tweet_id": "4361eba9-b6bc-8184-a58f-d714b69fb67a",
+      "source_text": "Why Is It So Hard to Build a Company in the Era of AI?\n\nToday's software sales are more about selling trust than technology. https://t.co/6XBXNHkkXF",
+      "created_time": "2026-12-14T18:12:00.000Z",
+      "canonical_url": "https://twitter.com/ttunguz/status/2132531195225555095",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/MauroJPelle/status/2132529703743304002",
+      "author": "MauroJPelle",
+      "headline": "Mauro Pelle mapped his entire content workflow into __7 parts inside Claude Code__, with one rule per part learned since March.",
+      "tweet_id": "4361eba9-b6bc-81ee-b97e-e263b5b6faee",
+      "source_text": "my whole content system in claude code, on one page:\n\n7 parts, and the one rule each part taught me since march.\n\nthe full setup, with the prompt for every part, is in the article below https://t.co/LhMenYqve2 https://t.co/6m8Z4WhNha",
+      "created_time": "2026-12-14T18:12:00.000Z",
+      "canonical_url": "https://twitter.com/MauroJPelle/status/2132529703743304002",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/coreyhainesco/status/2132521758796447809",
+      "author": "coreyhainesco",
+      "headline": "Omnia tracks how __ChatGPT, Perplexity, and Claude answer questions about your brand__ daily — and its MCP lets a connected assistant scope the gaps.",
+      "tweet_id": "4361eba9-b6bc-81a7-a22d-dba7217c4f34",
+      "source_text": "Excited to announce @useomnia as a Marketing Skills partner! 🎉\n\nOmnia monitors daily how AI engines like ChatGPT, Perplexity, Gemini, Claude, and Google's AI answers talk about your brand. It shows where you get mentioned, which sources get cited, and how you compare with competitors.\n\nIt's now in the Marketing Skills tools library, and Omnia's MCP isn't read-only. A connected assistant reads your data and scopes the work you need to do to show up in AI search.\n\nAny Project can be opened in Claude or ChatGPT with the prompt already written. In clients that render MCP Apps, Omnia's Monitor, Prompts, and Projects open as interactive views inside the conversation.\n\nOmnia's own method also ships over MCP as skills for reading the data, closing gaps, writing prompts, and running the board. So your agent follows a specific playbook instead of improvising, and \"send me this report every Monday\" becomes a scheduled task in Claude.\n\nThe integration guide walks your agent through setup. Thanks to Iván Malagón on the Omnia team for its first draft.\n\nThe Marketing Skills mission is to democratize access to the tools and expertise businesses need to grow.\n\nThanks to @esmaldan, @ThisIsFernandez, and Omnia for supporting it and for the partnership.\n\nOmnia: https://t.co/Jvrlb5nNVL\nIntegration guide: https://t.co/xd5x8tXOOc",
+      "created_time": "2026-12-14T18:12:00.000Z",
+      "canonical_url": "https://twitter.com/coreyhainesco/status/2132521758796447809",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/heyyashd/status/2132175986485809387",
+      "author": "heyyashd",
+      "headline": "Someone built a Claude skill that replaces AI animation slop with __real spring physics and frame-perfect 60/120 FPS exports__ — and is giving it away free.",
+      "tweet_id": "4361eba9-b6bc-818e-9856-edcdfb941891",
+      "source_text": "Your AI-generated UI animations look like AI slop, and I can tell.\n\nGrab the free file at https://t.co/SUWDssQn4P\n\nSame generic transitions. Same purple glows. Same robotic motion.\n\nSo I built a skill that makes AI animate like a professional motion designer.\n\n→ Real spring physics\n→ Seamless transitions\n→ Natural cursor interactions\n→ Frame-perfect 60/120 FPS exports\n\nI'm giving the entire skill away for FREE.",
+      "created_time": "2026-12-14T05:02:00.000Z",
+      "canonical_url": "https://twitter.com/heyyashd/status/2132175986485809387",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/suraj_sharma14/status/2132302055888871807",
+      "author": "suraj_sharma14",
+      "headline": "Ten Claude skills worth bookmarking, including __grill-me — which interviews you until every decision is locked__ before writing a line of code.",
+      "tweet_id": "4361eba9-b6bc-817e-8afd-eb8d40b83121",
+      "source_text": "Stop using Claude without these 10 skills\n\n1.) grill-me: interviews you about your plan until every decision is made, before Claude writes a line\nhttps://t.co/DNWxjfvOMA\n\n2.) superpowers: makes Claude brainstorm, write a plan, build test-first and review its own work\nhttps://t.co/2w99veqFWT\n\n3.) skill-creator: Anthropic's skill for building, testing and improving your own skills\nhttps://t.co/OsSiRMXpS0\n\n4.) MCP builder: walks Claude through building MCP servers in Python or TypeScript\nhttps://t.co/QyfZ3Luzqe\n\n5.) Claude API: keeps model ids, pricing, tool use and caching correct so Claude stops guessing the API\nhttps://t.co/y49TLim2jz\n\n6.) frontend design: gives Claude a clear design direction so your UI doesn't look like a template\nhttps://t.co/vNGXKzzYBL\n\n7.) UI UX Pro Max: a design library of styles, palettes, font pairs and UX rules it checks before building\nhttps://t.co/yGSVxt4Sj6\n\n8.) ponytail: makes Claude write the smallest change that solves the task, no over-engineering\nhttps://t.co/m3ydPzIKD4\n\n9.) last30days: researches what people said about any topic in the last 30 days on Reddit, YouTube, TikTok and X\nhttps://t.co/J4HaJl2uTj\n\n10.) document skills: make and edit Word, Excel, PowerPoint and PDF files right inside Claude\nhttps://t.co/tk5tCcd0dt\n\ninstall in Claude Code: /plugin marketplace add anthropics/skills or drop a skill folder into ~/.claude/skills\n\nbookmark this before your next build",
+      "created_time": "2026-12-14T04:37:00.000Z",
+      "canonical_url": "https://twitter.com/suraj_sharma14/status/2132302055888871807",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/_sumitjha_/status/2132135706650665361",
+      "author": "_sumitjha_",
+      "headline": "A 5-slide breakdown covers __load balancing from routing algorithms and L4 vs L7__ to production-ready failover architecture.",
+      "tweet_id": "4361eba9-b6bc-8179-9e4a-c9948ccac60f",
+      "source_text": "Master load balancing in 5 slides. Everything from routing algorithms and L4 vs L7 to failover and production-ready architecture. 👇 https://t.co/bxW3NELGpg",
+      "created_time": "2026-12-14T04:37:00.000Z",
+      "canonical_url": "https://twitter.com/_sumitjha_/status/2132135706650665361",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/miguelrodrov/status/2132112530000515101",
+      "author": "miguelrodrov",
+      "headline": "@miguelrodrov went from __67 to 3.3K+ X followers in three weeks__ by running a team of seven specialized AI bots, each with a single job and no overlapping context.",
+      "tweet_id": "4361eba9-b6bc-815e-9812-d6b6a822d41c",
+      "source_text": "Some people ask me how I grew my 𝕏 account so fast in less than 4 weeks 🚀\n\nBreakthroughs (67 to 3.3K+ followers and Original Content Rewards in 3 weeks).\n\nHere is my team of @bot, each one with a specific purpose 🤖\n\n• X - Main: manages the team, delivers one morning brief, and helps me brainstorm ideas for 𝕏\n• X Growth Hacking: designs and tracks growth experiments\n• X Patterns & Trends: studies viral formats and post structures\n• X brand: handles my black and white visuals and profile layout\n• X Skills Manager: keeps every bot lean and updates their skills\n• X Analytics: tracks my followers, posts, and daily spreadsheet\n• X Algorithm: monitors the open-source 𝕏 algorithm repo\n\nEach bot has one job and reports to the manager every morning. Separate contexts, zero noise.",
+      "created_time": "2026-12-14T04:32:00.000Z",
+      "canonical_url": "https://twitter.com/miguelrodrov/status/2132112530000515101",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/JamesonCamp/status/2132586594268033401",
+      "author": "JamesonCamp",
+      "headline": "Over __$75B poured into robotics hardware__ and almost nobody is building the repair shops, leasing companies, and implementation agencies sitting beneath it.",
+      "tweet_id": "4371eba9-b6bc-8106-898b-db80c537da14",
+      "source_text": "$100K/mo+ businesses sitting wide open in 2027+ around robotics:\n\n> Robot implementation agencies: walking into warehouses and factories to deploy fleets on monthly retainers (the next AI-agency boom, except 10x stickier)\n\n> Robot leasing and financing: families won't drop $30K cash on a home bot, they'll pay $250/mo forever like a car note\n\n> Robot repair and maintenance shops: when a warehouse has 40 bots and a motor burns out at 2am, somebody has to swap parts and refurbish off-lease units (Jiffy Lube for physical AI)\n\nOver $75B just poured into the hardware while almost nobody is building the boring businesses underneath",
+      "created_time": "2026-12-15T00:12:00.000Z",
+      "canonical_url": "https://twitter.com/JamesonCamp/status/2132586594268033401",
+      "learning_score": 2
+    },
+    {
+      "url": "https://x.com/AgentSparko/status/2132512690648342801",
+      "author": "AgentSparko",
+      "headline": "The first __recursive self-improving Qwen 4 35B__ writes its own GPU kernels, checks them on real hardware, trained itself better for ~$5, and the weights are on Hugging Face.",
+      "tweet_id": "4371eba9-b6bc-81ac-8181-e7b4f289b7b6",
+      "source_text": "We finally have the first RSI (recursive self-improving) Qwen 4 35B! 🔥\n\nThis model writes its own faster GPU code, checks if it actually works on real hardware, and then trains itself to get better. It’s open for anyone to download and run at home. 🚀\n\n- It specializes in making AI run faster on your own computer by optimizing GPU kernels (the low-level code that makes graphics cards work hard) 💻⚡\n- After improving itself, it beat its previous version on 15 more test CUDA kernels (from 174 to 189 out of 240) 📈\n- You can download the weights right now on Hugging Face and run it locally — no big lab needed 🏠\n- Training was super cheap (around $5) and the full recipe is shared so others can try the same thing 💸📋\n- It’s especially good at coding and speeding up local AI performance 🛠️\n\nSimple version: It’s one of the first open models that can actually improve its own ability to write better GPU code, all while staying free and local. 🌟 🎉",
+      "created_time": "2026-12-15T00:12:00.000Z",
+      "canonical_url": "https://twitter.com/AgentSparko/status/2132512690648342801",
+      "learning_score": 2
+    },
+    {
+      "url": "https://x.com/pratyushrungta/status/2132454305835986967",
+      "author": "pratyushrungta",
+      "headline": "Pratyush Rungta built __Orangepost__, an open-source drop-in Resend alternative: 100k emails for $39 versus Resend's $90+, with unlimited contacts.",
+      "tweet_id": "4371eba9-b6bc-8164-82af-e79142175bec",
+      "source_text": "Resend was taking $100 a month for shit I could run myself on Cloudflare\n\nSo I built Orangepost. Open source. Drop-in Resend compatible.\n\n10k emails ~$7. 100k ~$39 vs their $90+. Unlimited contacts.\n\nhttps://t.co/efGVR5BGLJ https://t.co/fUoassgfaq",
+      "created_time": "2026-12-15T00:12:00.000Z",
+      "canonical_url": "https://twitter.com/pratyushrungta/status/2132454305835986967",
+      "learning_score": 2
+    },
+    {
+      "url": "https://x.com/CerebralCoding_/status/2132425046513602949",
+      "author": "CerebralCoding_",
+      "headline": "A Michigan cryptographer says go fully local: a __$22,299 Mac Studio M5 Ultra__ runs Amazon's 1.1T Ergo model at 31.1 tok/s with no cloud required.",
+      "tweet_id": "4371eba9-b6bc-81f7-af17-d6288452abc8",
+      "source_text": "A Michigan cryptographer says to prepare for the worst: buy a $22,299 Mac Studio M5 Ultra 512 GB and build your own AI research tools.\n\nIt runs Amazon's 1.1T Ergo at 31.1 tok/s on mixed text, up to 51.8 on code, 1,220 tok/s prefill. One desk, no cloud. https://t.co/3BLAD6asnQ",
+      "created_time": "2026-12-15T00:12:00.000Z",
+      "canonical_url": "https://twitter.com/CerebralCoding_/status/2132425046513602949",
+      "learning_score": 2
+    }
+  ],
+  "community_headlines": [
+    {
+      "url": "https://github.com/yandex/di",
+      "author": "floatdrop",
+      "item_id": "hn:50900255",
+      "headline": "__Di__ is a dependency injection container for Go built on the generic methods introduced in Go 1.27.",
+      "subreddit": null,
+      "source_text": "Show HN: Di – a dependency injection container built on Go 1.27 generic methods",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-15T02:43:55+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://github.com/yandex/di",
+      "learning_score": 3
+    },
+    {
+      "url": "https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life/",
+      "author": "gmays",
+      "item_id": "hn:50900062",
+      "headline": "Eric Schmidt bought a near-bankrupt Relativity Space; it now has a __$7B launch backlog__.",
+      "subreddit": null,
+      "source_text": "Eric Schmidt bought a nearly bankrupt rocket company, now has $7B backlog",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-15T02:15:13+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life",
+      "learning_score": 3
+    },
+    {
+      "url": "https://claude.com/resources/articles/make-widgets",
+      "author": "foohis",
+      "item_id": "hn:50900415",
+      "headline": "Claude can now __make custom phone widgets__ for you — no app store, no code, just a prompt.",
+      "subreddit": null,
+      "source_text": "Make your own phone widgets with Claude",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-15T03:05:37+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://claude.com/resources/articles/make-widgets",
+      "learning_score": 2
+    },
+    {
+      "url": "https://blog.succinct.xyz/introducing-the-2026-zk-industry-report/",
+      "author": "syumei",
+      "item_id": "hn:50900383",
+      "headline": "The __2026 ZK Industry Report__ from Succinct maps where zero-knowledge proofs stand across the industry.",
+      "subreddit": null,
+      "source_text": "ZK Industry Report",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-15T03:01:46+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://blog.succinct.xyz/introducing-the-2026-zk-industry-report",
+      "learning_score": 2
+    },
+    {
+      "url": "https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf",
+      "author": "gmays",
+      "item_id": "hn:50900358",
+      "headline": "The __WEF Future of Jobs Report 2027__ lands with fresh projections on what AI and automation reshape next.",
+      "subreddit": null,
+      "source_text": "WEF Future of Jobs Report 2027 [pdf]",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-15T02:58:19+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf",
+      "learning_score": 2
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=dX2Tk0NDMuE",
+      "author": "mgh2",
+      "item_id": "hn:50900353",
+      "headline": "An engineer allegedly used __Claude to orchestrate a corporate heist__ — a new YouTube deep-dive breaks down how it unfolded.",
+      "subreddit": null,
+      "source_text": "How an Engineer Allegedly Used Claude for a Corporate Heist",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-15T02:58:00+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://youtube.com/watch?v=dX2Tk0NDMuE",
+      "learning_score": 2
+    },
+    {
+      "url": "https://twonineseve.com/",
+      "author": "akc",
+      "item_id": "hn:50900343",
+      "headline": "Someone built a site to __celebrate GitHub's upcoming 2 nines of uptime__ — the kind of shade only devs throw.",
+      "subreddit": null,
+      "source_text": "Celebrate GitHub's upcoming 2 nines of availability",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-15T02:56:41+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://twonineseve.com",
+      "learning_score": 2
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.07395",
+      "author": "teleforce",
+      "item_id": "hn:50900297",
+      "headline": "__MiniMax Sparse Attention 2__ brings efficient long-context modeling to frontier-scale language models.",
+      "subreddit": null,
+      "source_text": "MiniMax Sparse Attention 2: Efficient Long-Context Modeling at Frontier Scale",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-15T02:48:37+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://arxiv.org/abs/2612.07395",
+      "learning_score": 2
+    },
+    {
+      "url": "https://www.wsj.com/tech/the-one-millisecond-test-designed-to-keep-nvidia-ai-chips-out-of-china-e1d9080f",
+      "author": "gmays",
+      "item_id": "hn:50900274",
+      "headline": "A __one-millisecond latency test__ is now the enforcement mechanism designed to keep Nvidia AI chips out of China.",
+      "subreddit": null,
+      "source_text": "The One-Millisecond Test Designed to Keep Nvidia AI Chips Out of China",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-15T02:45:51+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://wsj.com/tech/the-one-millisecond-test-designed-to-keep-nvidia-ai-chips-out-of-china-e1d9080f",
+      "learning_score": 2
+    },
+    {
+      "url": "https://www.mozilla.org/en-US/privacy/firefox/next/",
+      "author": "exploraz",
+      "item_id": "hn:50900197",
+      "headline": "Mozilla's updated Firefox Privacy Notice __takes effect January 1, 2027__ — worth reading before the new year.",
+      "subreddit": null,
+      "source_text": "Updated Firefox Privacy Notice – Effective January 1, 2027",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-15T02:35:02+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://mozilla.org/en-US/privacy/firefox/next",
+      "learning_score": 2
+    },
+    {
+      "url": "https://claude.dev/blog/chaos-loop-claude-docs-launch/",
+      "author": "theptip",
+      "item_id": "hn:50900138",
+      "headline": "Anthropic used a __chaos loop stress-test__ to harden the Claude Docs launch before it went live.",
+      "subreddit": null,
+      "source_text": "Using a \"chaos loop\" to harden the Claude Docs launch",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-15T02:25:53+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://claude.dev/blog/chaos-loop-claude-docs-launch",
+      "learning_score": 2
+    },
+    {
+      "url": "https://tidesdb.com/",
+      "author": "alexpadula",
+      "item_id": "hn:50900127",
+      "headline": "__TidesDB__ is a new hybrid storage engine claiming to outrun RocksDB and InnoDB on key benchmarks.",
+      "subreddit": null,
+      "source_text": "TidesDB: A hybrid storage engine that outruns RocksDB and InnoDB",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-15T02:25:03+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://tidesdb.com",
+      "learning_score": 2
+    }
+  ],
+  "dev_headlines": [
+    {
+      "headline": "__Tiny wires that outperform copper could revolutionize computer chips__",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm",
+      "tag": "Release",
+      "source": "Science Daily"
+    }
+  ],
+  "human_items": [],
+  "build_meta": {
+    "generated_at": "2026-12-15T03:34:49.471441+00:00",
+    "source_window_hours": 24,
+    "use_sent": false,
+    "source": "sent_snapshot",
+    "cluster_log": [
+      {
+        "ids": [
+          11872,
+          11873
+        ],
+        "reason": "Both cover the same trend of startups (especially Brox) creating AI clones of doctors for pharma market research",
+        "badge_count": 2,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11863,
+          11881
+        ],
+        "reason": "Both cover OpenAI's release of GPT-6.3 Astra and its capabilities",
+        "badge_count": 2,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11864,
+          11858
+        ],
+        "reason": "Both cover OpenAI's announcement of the Skydive computer-use feature for the ChatGPT desktop app",
+        "badge_count": 2,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11893
+        ],
+        "reason": "Standalone essay on Louis Hartz's 'The Liberal Tradition in America' with no matching candidates",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11883
+        ],
+        "reason": "Standalone reference to an HBR article on fear and AI transformation with no matching candidates",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11874
+        ],
+        "reason": "Standalone announcement about OpenAI and NORAD holiday collaboration with no matching candidates",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11895
+        ],
+        "reason": "Standalone Pew Research Center year-end roundup with no matching candidates",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11894
+        ],
+        "reason": "Standalone story about iPhone manufacturing talent competition in India with no matching candidates",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11856
+        ],
+        "reason": "Standalone Oracle earnings and AI infrastructure story with no matching candidates",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11877
+        ],
+        "reason": "Standalone essay on insurance as an AI governance mechanism with no matching candidates",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11857
+        ],
+        "reason": "Standalone Perplexity funding story with no matching candidates",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11865
+        ],
+        "reason": "Standalone Apple iOS update story with no matching candidates",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11876
+        ],
+        "reason": "Standalone OpenAI post on preserving human understanding with no matching candidates",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11866
+        ],
+        "reason": "Standalone Apple feature delay story with no matching candidates",
+        "badge_count": 1,
+        "is_update": false
+      }
+    ],
+    "snapshot_meta": {
+      "created_by": "send_daily_email",
+      "send_mode": "production",
+      "send_started_at": "2026-12-15T03:35:32.050027",
+      "send_completed_at": "2026-12-15T03:35:39.338588",
+      "event_name": "schedule",
+      "github_run_id": "49453386862",
+      "github_run_attempt": "1",
+      "force_send": false,
+      "send_reason": ""
+    }
+  },
+  "content_hash": "c965e5f39cda84972b4a9d3a1c5417a72a236b1c79361ea530808677d428119f"
+}
