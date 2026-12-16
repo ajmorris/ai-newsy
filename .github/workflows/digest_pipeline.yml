@@ -1,16 +1,15 @@
-# Daily digest orchestrator.
-# Prep RSS + Twitter + Community in parallel, then finalize JSON, then send.
-# Dual crons cover 2:00 AM America/New_York in both EST and EDT. The decide job
-# uses github.event.schedule (which cron fired) vs today's NY offset so a late
-# GitHub start still runs the correct DST slot.
+# Morning assemble + send at 7:00 AM America/New_York.
+# Evening prep (RSS / Twitter / Community) runs on its own 10:00 PM schedules.
+# Scheduled path: finalize → send → publish from Supabase state.
+# Manual Run workflow still runs the full recovery path (prep + assemble + send).
 
 name: Daily Digest Pipeline
 
 on:
   schedule:
-    # 2:00 AM America/New_York (EDT = 06:00 UTC, EST = 07:00 UTC)
-    - cron: '0 6 * * *'
-    - cron: '0 7 * * *'
+    # 7:00 AM America/New_York (EDT = 11:00 UTC, EST = 12:00 UTC)
+    - cron: '0 11 * * *'
+    - cron: '0 12 * * *'
   workflow_dispatch:
 
 permissions:
@@ -27,63 +26,59 @@ jobs:
     timeout-minutes: 2
     outputs:
       should_run: ${{ steps.guard.outputs.should_run }}
+      run_prep: ${{ steps.guard.outputs.run_prep }}
     steps:
-      - name: Guard scheduled run to 2:00 AM America/New_York
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Guard scheduled run to 7:00 AM America/New_York
         id: guard
         run: |
-          should_run="false"
+          python3 execution/dst_cron_guard.py \
+            --event-name "${{ github.event_name }}" \
+            --schedule "${{ github.event.schedule }}" \
+            --local-hour 7 \
+            --ny-offset "$(TZ=America/New_York date +%z)"
+
+          should_run="$(grep '^should_run=' "$GITHUB_OUTPUT" | tail -1 | cut -d= -f2)"
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            should_run="true"
-            echo "Guard: proceeding (workflow_dispatch)."
-          elif [ "${{ github.event_name }}" = "schedule" ]; then
-            ny_offset=$(TZ=America/New_York date +%z)
-            offset_hours=$((10#${ny_offset:1:2}))
-            if [ "${ny_offset:0:1}" = "-" ]; then
-              utc_hour=$((2 + offset_hours))
-            else
-              utc_hour=$((2 - offset_hours))
-            fi
-            wanted="0 ${utc_hour} * * *"
-            echo "America/New_York offset: ${ny_offset}"
-            echo "Wanted cron for 02:00 NY: ${wanted}"
-            echo "Triggered cron: ${{ github.event.schedule }}"
-            if [ "${{ github.event.schedule }}" = "${wanted}" ]; then
-              should_run="true"
-              echo "Guard: proceeding (DST-correct cron slot)."
-            else
-              echo "Guard: skipping later jobs (wrong DST cron slot)."
-              {
-                echo "## No email sent"
-                echo "This run is the extra clock slot. It is green because nothing was supposed to happen."
-                echo "The 2:00 AM America/New_York run is the one that sends the digest."
-              } >> "$GITHUB_STEP_SUMMARY"
-            fi
+            run_prep="true"
+            echo "Guard: full recovery path (prep + assemble + send)."
           else
-            echo "Guard: skipping later jobs (unsupported event ${{ github.event_name }})."
+            run_prep="false"
+            echo "Guard: morning assemble path (finalize + send only)."
           fi
-          echo "should_run=${should_run}" >> "$GITHUB_OUTPUT"
+          echo "run_prep=${run_prep}" >> "$GITHUB_OUTPUT"
+
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "${should_run}" != "true" ]; then
+            {
+              echo "## No email sent"
+              echo "This run is the extra clock slot. It is green because nothing was supposed to happen."
+              echo "The 7:00 AM America/New_York run is the one that sends the digest."
+            } >> "$GITHUB_STEP_SUMMARY"
+          fi
 
   prepare-rss:
     needs: [decide]
-    if: ${{ needs.decide.outputs.should_run == 'true' }}
+    if: ${{ needs.decide.outputs.should_run == 'true' && needs.decide.outputs.run_prep == 'true' }}
     uses: ./.github/workflows/prepare_digest_content.yml
     secrets: inherit
 
   prepare-twitter:
     needs: [decide]
-    if: ${{ needs.decide.outputs.should_run == 'true' }}
+    if: ${{ needs.decide.outputs.should_run == 'true' && needs.decide.outputs.run_prep == 'true' }}
     uses: ./.github/workflows/prepare_twitter_headlines.yml
     secrets: inherit
 
   prepare-community:
     needs: [decide]
-    if: ${{ needs.decide.outputs.should_run == 'true' }}
+    if: ${{ needs.decide.outputs.should_run == 'true' && needs.decide.outputs.run_prep == 'true' }}
     uses: ./.github/workflows/prepare_community_headlines.yml
     secrets: inherit
 
   finalize:
-    needs: [prepare-rss, prepare-twitter, prepare-community]
-    if: ${{ always() && needs.prepare-rss.result == 'success' }}
+    needs: [decide, prepare-rss, prepare-twitter, prepare-community]
+    if: ${{ always() && needs.decide.outputs.should_run == 'true' && (needs.decide.outputs.run_prep != 'true' || needs.prepare-rss.result == 'success') }}
     uses: ./.github/workflows/finalize_digest_payload.yml
     secrets: inherit
 
