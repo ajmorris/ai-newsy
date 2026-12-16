@@ -227,9 +227,9 @@ For signup or web UX changes:
 
 Match local changes to automation:
 
-- `digest_pipeline.yml`: 2:00 AM NY orchestrator (RSS + Twitter + Community in parallel, then finalize, then send)
-- `prepare_digest_content.yml`: RSS fetch + single-pass analysis (called by the pipeline; also manual)
-- `prepare_twitter_headlines.yml` / `prepare_community_headlines.yml`: extras (parallel with RSS)
+- `prepare_digest_content.yml`: 10:00 PM NY RSS fetch + single-pass analysis (also manual / callable)
+- `prepare_twitter_headlines.yml` / `prepare_community_headlines.yml`: 10:00 PM NY extras (own schedules; also manual)
+- `digest_pipeline.yml`: 7:00 AM NY assemble (finalize → send → publish); manual Run workflow still does full prep + assemble
 - `finalize_digest_payload.yml`: rebuild/commit digest JSON after prep
 - `daily_digest.yml`: compile markdown/HTML and send after finalize; `timeout-minutes: 10`; fails immediately if today's JSON is missing
 - `publish_web_archive.yml`: regenerate static issue archive on digest updates; fails if fresh daily snapshot is missing

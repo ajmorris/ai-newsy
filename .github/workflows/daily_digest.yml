@@ -1,6 +1,6 @@
 # Daily AI Digest Workflow
 # Compiles finalized JSON into markdown/HTML and sends via Resend.
-# Production sends are invoked by digest_pipeline.yml with pipeline_run=true.
+# Production sends are invoked by digest_pipeline.yml (7:00 AM assemble) with pipeline_run=true.
 # The email is sent from the finalized JSON artifact. The digest file and sent
 # snapshot are pushed to main after the send.
 # A direct manual dispatch of this workflow still requires force_send.

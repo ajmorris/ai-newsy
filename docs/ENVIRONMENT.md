@@ -265,16 +265,17 @@ GitHub Actions configuration:
 - Existing digest workflows continue using `SUPABASE_URL`, `SUPABASE_SECRET_KEY`, and `RESEND_API_KEY`.
 - Digest LLM steps use `CLAUDE_CODE_OAUTH_TOKEN` and `LLM_PROVIDER_CHAIN=claude_code` (not `ANTHROPIC_KEY` / Gemini / OpenAI).
 - `daily_digest.yml` also requires `APP_URL` in repository secrets; use the same canonical origin as Vercel `APP_URL`.
-- `digest_pipeline.yml` is the only scheduled digest cron (2:00 AM America/New_York, EST and EDT slots). Job order:
+- Evening prep (10:00 PM America/New_York, EST and EDT slots) is independently scheduled:
   - `prepare_digest_content.yml` (RSS fetch + analyze into `articles`)
   - `prepare_twitter_headlines.yml` (`digest_extras.tweet_headlines`)
   - `prepare_community_headlines.yml` (`digest_extras.community_headlines`)
-  - `finalize_digest_payload.yml` rebuilds `data/digests/YYYY-MM-DD.json` after prep (waits for all three; requires RSS success so a Twitter/community failure cannot block send) and uploads it as an artifact. It does not commit.
+- Morning assemble (`digest_pipeline.yml` at 7:00 AM America/New_York, EST and EDT slots) pulls Supabase state together:
+  - `finalize_digest_payload.yml` rebuilds `data/digests/YYYY-MM-DD.json` and uploads it as an artifact. It does not commit.
   - `daily_digest.yml` compiles markdown/HTML from that artifact and sends via Resend. It does not call Claude. It fails immediately if the JSON is missing (`timeout-minutes: 30`), then pushes the digest file and sent snapshot straight to `main`.
   - `publish_web_archive.yml` runs after send and pushes `frontend/issues` straight to `main`.
+- A manual **Run workflow** on Daily Digest Pipeline still runs the full recovery path (prep + finalize + send + publish) and respects the duplicate-send claim. Wrong DST clock slots are green on purpose and do not send.
 - Generated commits use the workflow `contents: write` token. `CI / test` still runs on pull requests and on pushes to `main`. It is not a required check for those generated pushes.
-- A manual **Run workflow** on Daily Digest Pipeline sends the real issue and still respects the duplicate-send claim. The other daily clock slot is green on purpose and does not send.
-- Stage workflows keep `workflow_dispatch` for manual single-stage runs. They are not independently scheduled.
+- Stage workflows keep `workflow_dispatch` / `workflow_call` for manual or recovery runs.
 - No new captcha secrets are required for current scheduled jobs (they do not call `/api/subscribe`).
 - If you add API integration tests in GitHub Actions later, mirror captcha and rate-limit vars in repository secrets/vars.
 
@@ -289,7 +290,7 @@ GitHub Actions configuration:
 
 ## Digest heartbeat
 
-`.github/workflows/digest_heartbeat.yml` runs at 09:30 UTC. It exits successfully only when `data/digests/snapshots/YYYY-MM-DD.sent.json` for the America/New_York date records `send_mode=production`. On failure it emails `HEARTBEAT_EMAIL` through Resend.
+`.github/workflows/digest_heartbeat.yml` runs at 8:00 AM America/New_York (EST and EDT UTC slots). It exits successfully only when `data/digests/snapshots/YYYY-MM-DD.sent.json` for the America/New_York date records `send_mode=production`. On failure it emails `HEARTBEAT_EMAIL` through Resend.
 
 - Repository variable: `HEARTBEAT_EMAIL`
 - Repository secrets already used by send: `RESEND_API_KEY`, `EMAIL_FROM`

@@ -20,7 +20,13 @@ Env vars live in `.env.example` and `docs/ENVIRONMENT.md`. Never commit secrets.
 
 Digest LLM calls go through `execution/ai_client.py`. GitHub Actions prep/finalize jobs use the Claude CLI (`LLM_PROVIDER_CHAIN=claude_code`) with `CLAUDE_CODE_OAUTH_TOKEN`. Daily send compiles markdown/HTML from the finalized JSON and does not call Claude. Local runs can still use Anthropic / Gemini / OpenAI HTTP APIs. `@claude` comments use `.github/workflows/claude.yml`, which is separate from digest generation.
 
-Scheduled clock: one `digest_pipeline.yml` run at 2:00 AM America/New_York. RSS + Twitter + Community run in parallel, then finalize commits `data/digests/YYYY-MM-DD.json`, then send. Email goes out when that pipeline finishes, not on a separate 09:00 UTC cron. Stage workflows stay callable/manual via `workflow_dispatch`.
+Scheduled clocks (America/New_York, dual UTC crons + DST guard via `execution/dst_cron_guard.py`):
+
+- 10:00 PM: `prepare_digest_content.yml`, `prepare_twitter_headlines.yml`, and `prepare_community_headlines.yml` each run on their own `schedule:` and write into Supabase.
+- 7:00 AM: `digest_pipeline.yml` finalizes `data/digests/YYYY-MM-DD.json`, sends via Resend, then publishes the web archive. Manual **Run workflow** still runs the full prep + assemble recovery path.
+- 8:00 AM: `digest_heartbeat.yml` alerts if today's production sent snapshot is missing.
+
+Stage workflows also keep `workflow_dispatch` / `workflow_call`.
 
 ## Tests
 

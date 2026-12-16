@@ -1,12 +1,44 @@
 name: Digest heartbeat
 
+# 8:00 AM America/New_York — after the 7:00 AM assemble/send window.
+# Dual UTC crons + DST guard so only one slot alerts.
+
 on:
   schedule:
-    - cron: "30 9 * * *"
+    # 8:00 AM America/New_York (EDT = 12:00 UTC, EST = 13:00 UTC)
+    - cron: "0 12 * * *"
+    - cron: "0 13 * * *"
   workflow_dispatch:
 
 jobs:
+  decide:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    outputs:
+      should_run: ${{ steps.guard.outputs.should_run }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Guard scheduled run to 8:00 AM America/New_York
+        id: guard
+        run: |
+          python3 execution/dst_cron_guard.py \
+            --event-name "${{ github.event_name }}" \
+            --schedule "${{ github.event.schedule }}" \
+            --local-hour 8 \
+            --ny-offset "$(TZ=America/New_York date +%z)"
+          if [ "${{ github.event_name }}" = "schedule" ] && \
+             [ "$(grep '^should_run=' "$GITHUB_OUTPUT" | tail -1 | cut -d= -f2)" != "true" ]; then
+            {
+              echo "## Skipped (wrong DST slot)"
+              echo "This is the extra UTC cron for 8:00 AM America/New_York. Nothing ran."
+            } >> "$GITHUB_STEP_SUMMARY"
+          fi
+
   check-send:
+    needs: [decide]
+    if: ${{ needs.decide.outputs.should_run == 'true' }}
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -46,7 +78,7 @@ jobs:
                   "subject": "AI Newsy missed digest send",
                   "html": (
                       "<p>No production send snapshot was recorded for today's digest. "
-                      "Check the digest pipeline run.</p>"
+                      "Check the morning digest assemble/send run.</p>"
                   ),
               }
           ).encode("utf-8")
