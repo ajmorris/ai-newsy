@@ -1,8 +1,10 @@
 name: Publish Web Archive
 
+# Archive publish is driven by the Mac mini local runner after send, and by
+# workflow_call from digest_pipeline.yml. The push trigger remains a harmless
+# rebuild when the mini pushes snapshots. No independent schedule.
+
 on:
-  schedule:
-    - cron: '40 8 * * *'
   push:
     branches:
       - main

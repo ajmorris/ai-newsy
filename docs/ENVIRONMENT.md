@@ -265,15 +265,16 @@ GitHub Actions configuration:
 - Existing digest workflows continue using `SUPABASE_URL`, `SUPABASE_SECRET_KEY`, and `RESEND_API_KEY`.
 - Digest LLM steps use `CLAUDE_CODE_OAUTH_TOKEN` and `LLM_PROVIDER_CHAIN=claude_code` (not `ANTHROPIC_KEY` / Gemini / OpenAI).
 - `daily_digest.yml` also requires `APP_URL` in repository secrets; use the same canonical origin as Vercel `APP_URL`.
-- `digest_pipeline.yml` is the only scheduled digest cron (2:00 AM America/New_York, EST and EDT slots). Job order:
+- Production digest clock is the Mac mini (`execution/run_local_digest.py`). See `docs/MAC_MINI_DIGEST.md` and `docs/launchd/`.
+- `digest_pipeline.yml` has no `schedule:`; use **Run workflow** only as a backup. Job order when dispatched:
   - `prepare_digest_content.yml` (RSS fetch + analyze into `articles`)
   - `prepare_twitter_headlines.yml` (`digest_extras.tweet_headlines`)
   - `prepare_community_headlines.yml` (`digest_extras.community_headlines`)
   - `finalize_digest_payload.yml` rebuilds `data/digests/YYYY-MM-DD.json` after prep (waits for all three; requires RSS success so a Twitter/community failure cannot block send) and uploads it as an artifact. It does not commit.
   - `daily_digest.yml` compiles markdown/HTML from that artifact and sends via Resend. It does not call Claude. It fails immediately if the JSON is missing (`timeout-minutes: 30`), then pushes the digest file and sent snapshot straight to `main`.
   - `publish_web_archive.yml` runs after send and pushes `frontend/issues` straight to `main`.
-- Generated commits use the workflow `contents: write` token. `CI / test` still runs on pull requests and on pushes to `main`. It is not a required check for those generated pushes.
-- A manual **Run workflow** on Daily Digest Pipeline sends the real issue and still respects the duplicate-send claim. The other daily clock slot is green on purpose and does not send.
+- Generated commits from Actions still use the workflow `contents: write` token. The mini pushes with a local bot identity. `CI / test` still runs on pull requests and on pushes to `main`. It is not a required check for those generated pushes.
+- A manual **Run workflow** on Daily Digest Pipeline still respects the duplicate-send claim, so it will not double-mail a day the mini already sent.
 - Stage workflows keep `workflow_dispatch` for manual single-stage runs. They are not independently scheduled.
 - No new captcha secrets are required for current scheduled jobs (they do not call `/api/subscribe`).
 - If you add API integration tests in GitHub Actions later, mirror captcha and rate-limit vars in repository secrets/vars.
@@ -289,10 +290,10 @@ GitHub Actions configuration:
 
 ## Digest heartbeat
 
-`.github/workflows/digest_heartbeat.yml` runs at 09:30 UTC. It exits successfully only when `data/digests/snapshots/YYYY-MM-DD.sent.json` for the America/New_York date records `send_mode=production`. On failure it emails `HEARTBEAT_EMAIL` through Resend.
+Production heartbeat is `execution/run_local_heartbeat.py` on the Mac mini at 4:30 AM Eastern. It exits successfully only when `data/digests/snapshots/YYYY-MM-DD.sent.json` for the America/New_York date records `send_mode=production`. On failure it emails `HEARTBEAT_EMAIL` through Resend. `.github/workflows/digest_heartbeat.yml` remains a manual `workflow_dispatch` backup.
 
-- Repository variable: `HEARTBEAT_EMAIL`
-- Repository secrets already used by send: `RESEND_API_KEY`, `EMAIL_FROM`
+- Local `.env` (and optional repository variable for the manual workflow): `HEARTBEAT_EMAIL`
+- Secrets already used by send: `RESEND_API_KEY`, `EMAIL_FROM`
 
 Local dry runs (`python execution/send_daily_email.py --dry-run`) do not require `RESEND_API_KEY` and do not write sent snapshots or claim `digest_sends`. Manual test workflows stay on that dry-run path unless `send_for_real` is checked.
 

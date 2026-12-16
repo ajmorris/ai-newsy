@@ -14,8 +14,8 @@ AI Newsy is an AI-news ingestion and digest system:
 - `scripts/`: utility scripts like RSS feed checks
 - `frontend/`: static site + Vercel serverless API routes (`/api/subscribe`, `/api/confirm`, `/api/unsubscribe`)
 - `data/digests/`: generated daily digest markdown files
-- `.github/workflows/`: scheduled and manual automation workflows
-- `docs/`: deeper operational docs and troubleshooting
+- `.github/workflows/`: manual backup automation workflows (production clock is the Mac mini)
+- `docs/`: deeper operational docs and troubleshooting (`docs/MAC_MINI_DIGEST.md`)
 
 ## Prerequisites
 
@@ -227,13 +227,14 @@ For signup or web UX changes:
 
 Match local changes to automation:
 
-- `digest_pipeline.yml`: 2:00 AM NY orchestrator (RSS + Twitter + Community in parallel, then finalize, then send)
+- Mac mini: `execution/run_local_digest.py` at 2:00 AM Eastern (see `docs/MAC_MINI_DIGEST.md`)
+- `digest_pipeline.yml`: manual backup orchestrator (RSS + Twitter + Community in parallel, then finalize, then send)
 - `prepare_digest_content.yml`: RSS fetch + single-pass analysis (called by the pipeline; also manual)
 - `prepare_twitter_headlines.yml` / `prepare_community_headlines.yml`: extras (parallel with RSS)
-- `finalize_digest_payload.yml`: rebuild/commit digest JSON after prep
-- `daily_digest.yml`: compile markdown/HTML and send after finalize; `timeout-minutes: 10`; fails immediately if today's JSON is missing
-- `publish_web_archive.yml`: regenerate static issue archive on digest updates; fails if fresh daily snapshot is missing
-- `cleanup_old_articles.yml`: scheduled retention cleanup
+- `finalize_digest_payload.yml`: rebuild digest JSON after prep
+- `daily_digest.yml`: compile markdown/HTML and send after finalize; fails immediately if today's JSON is missing
+- `publish_web_archive.yml`: regenerate static issue archive after send / on snapshot push
+- `cleanup_old_articles.yml`: manual retention cleanup (weekly LaunchAgent on the mini)
 - `test_digest.yml`: manual one-recipient test digest
 
 ## Roadmap Guidance (Lightweight)

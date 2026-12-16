@@ -1,16 +1,12 @@
 # Daily digest orchestrator.
 # Prep RSS + Twitter + Community in parallel, then finalize JSON, then send.
-# Dual crons cover 2:00 AM America/New_York in both EST and EDT. The decide job
-# uses github.event.schedule (which cron fired) vs today's NY offset so a late
-# GitHub start still runs the correct DST slot.
+# Production clock lives on the Mac mini (execution/run_local_digest.py + launchd).
+# This workflow stays on workflow_dispatch as a manual backup. Do not re-add
+# schedule: or GitHub's late cron can race the mini.
 
 name: Daily Digest Pipeline
 
 on:
-  schedule:
-    # 2:00 AM America/New_York (EDT = 06:00 UTC, EST = 07:00 UTC)
-    - cron: '0 6 * * *'
-    - cron: '0 7 * * *'
   workflow_dispatch:
 
 permissions:
