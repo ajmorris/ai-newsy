@@ -1,0 +1,849 @@
+{
+  "schema_version": "digest-json-v1",
+  "digest_date": "2026-12-17",
+  "issue_id": "20261217",
+  "subject_line": "ISSUE 61217 · 13 STORIES · 11 MIN READ",
+  "intro": "Today's biggest story is a one-two punch on AI accountability: Google just agreed to a record $1 billion FTC settlement for pushing AI features on kids without parental consent, while former OpenAI and Anthropic researchers are alleging under oath that both companies gutted their own safety standards to stay competitive. But it's not all regulatory drama — we've also got Google DeepMind unveiling full-duplex AI that can see, listen, and talk simultaneously, Meta strapping its Muse AI agent onto Ray-Ban smart glasses, and an AI video startup quietly hitting a $15 billion valuation.",
+  "article_count": 13,
+  "stories": [
+    {
+      "id": 12015,
+      "source": "Aeon",
+      "title": "Aeon essay examines why Heaven's Gate belief endures decades after tragedy",
+      "url": "https://aeon.co/essays/how-the-heavens-gate-cult-survived-its-own-mass-suicide",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "An Aeon essay explores how a married couple in Arizona has maintained the Heaven's Gate cult's 1990s website for over 20 years, answering emails and holding unwavering belief that the 39 members who died in 1997 successfully reached the 'Next Level.' The piece examines why proximity to catastrophic disconfirmation failed to produce doubt.",
+      "opinion": "A haunting, philosophically rich examination of certainty and belief persistence — the kind of longform that rewards a slow read.",
+      "image_url": "https://images.aeonmedia.co/images/cbf6e515-7a64-4f56-9979-28e1c3687d92/essay-gettyimages-1321525076.jpg?width=1200&quality=75&format=jpeg",
+      "published_at": "2026-12-17T11:00:00+00:00",
+      "fetched_at": "2026-12-17T18:44:15.502213+00:00"
+    },
+    {
+      "id": 11955,
+      "source": "DeepMind Blog",
+      "title": "Google DeepMind launches Gemini Live 1 and full-duplex Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Google DeepMind announced Gemini Live 1 and Gemini Live Duplex 1 for real-time audio and video conversation. Gemini Live Duplex 1 is a full-duplex model that can simultaneously see, listen, and speak without turn-taking delays. Both are available in Google AI Studio, with Gemini Live 1 also on mobile through the Gemini app.",
+      "opinion": "Full-duplex multimodal conversation is a meaningful UX leap — eliminating turn-taking could make AI voice interactions feel dramatically more natural.",
+      "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png",
+      "published_at": "2026-12-16T20:03:38+00:00",
+      "fetched_at": "2026-12-17T09:17:24.078489+00:00"
+    },
+    {
+      "id": 11986,
+      "source": "HR Dive",
+      "title": "Study finds fewer than 1 in 5 front-line workers feel prepared to meet customer goals",
+      "url": "https://www.hrdive.com/news/front-line-workers-say-theyre-not-empowered-to-help-customers/886044/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "A new study reports that despite company investment in training and development, fewer than 1 in 5 front-line workers feel adequately prepared to meet customer service goals, suggesting current training approaches aren't translating into practical empowerment.",
+      "opinion": "A useful data point for anyone building AI-assisted training or customer service tools — the gap between training investment and felt preparedness is striking.",
+      "image_url": "",
+      "published_at": "2026-12-16T19:54:00+00:00",
+      "fetched_at": "2026-12-17T09:17:50.196188+00:00"
+    },
+    {
+      "id": 12000,
+      "source": "MIT Tech Review AI",
+      "title": "MIT Technology Review charts 10 key AI trends that defined 2026",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "MIT Technology Review examines 10 major AI trends of 2026: AI scaling is under pressure from data scarcity and skyrocketing compute costs (potentially $6.7 trillion in data center spending by 2030); China trails the US by only 3–6 months and leads in robotics with 80% of global humanoid robot production; the industry is shifting toward smarter algorithms, smaller models, and agentic AI; and public backlash is accelerating amid governance concerns.",
+      "opinion": "A solid year-end synthesis — the China robotics dominance and the shift from brute-force scaling to algorithmic efficiency are the most consequential takeaways.",
+      "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261216_YearInAICharts.jpg?resize=1200,600",
+      "published_at": "2026-12-17T09:40:09+00:00",
+      "fetched_at": "2026-12-17T18:44:08.474579+00:00"
+    },
+    {
+      "id": 11968,
+      "source": "OpenAI",
+      "title": "Matcha brand PerfectTed logged 84,000+ ChatGPT interactions in 2026 as it scales toward $100M ARR",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "PerfectTed, a matcha brand, uses ChatGPT, Codex, and the OpenAI API across operations as it grows toward $100 million ARR. The company logged over 84,000 ChatGPT interactions in 2026, with usage more than doubling between January and November. AI reduced campaign planning from months to weeks and returned roughly 600 hours through event automation.",
+      "opinion": "An unusually detailed corporate AI adoption case study — the internal program with daily tech office hours and automation champions is a replicable playbook.",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/3kRSpMssDsj2roQwcMpnCp/6398dae8b98033ed84cfaf6a7ec747de/PerfectTed-SEO.png?w=1600&h=900&fit=fill",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "fetched_at": "2026-12-17T09:17:35.595095+00:00"
+    },
+    {
+      "id": 12016,
+      "source": "Rest of World",
+      "title": "Op-ed argues smaller nations need an independent body to verify AI superpowers' safety claims",
+      "url": "https://restofworld.org/2026/ai-safety-verification-smaller-nations/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Vivian Leung argues that nations in Asia, Africa, and Latin America need an independent international organization — potentially under the UN — to verify claims by US and Chinese AI companies about safety testing, compute usage, and model deployments. Technical tools like chip security features and zero-knowledge proofs already exist to enable such verification.",
+      "opinion": "A pragmatic governance proposal — the distinction between model verification and compute verification is a useful framework, though the political feasibility of a UN-based body remains the hard part.",
+      "image_url": "https://restofworld.org/wp-content/uploads/2026/12/illo_ai_verification_sketch_final.jpg",
+      "published_at": "2026-12-17T11:00:00+00:00",
+      "fetched_at": "2026-12-17T18:44:15.750404+00:00"
+    },
+    {
+      "id": 11987,
+      "source": "TechCrunch AI",
+      "title": "Mistral releases Nano and Flash 5 open-weight models to challenge Chinese AI dominance",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Mistral released two open-weight models: Nano, a tenth the size of standard frontier models that rivals Claude Haiku 5.5, and Flash 5, a 422B-parameter model matching DeepSeek V4.1 Flash while being seven times smaller than Kimi K3.1. Both were pre-trained from scratch with Nvidia and feature novel attention mechanisms. Mistral's VP emphasized European data lineage and safety testing as advantages over Chinese open-source competitors.",
+      "opinion": "A strong competitive positioning play — if the benchmarks hold, Nano running on a single H100 could be a compelling alternative for teams wanting to avoid Chinese model dependencies.",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/03/GettyImages-2264771189.jpg?resize=1200,800",
+      "published_at": "2026-12-17T18:29:37+00:00",
+      "fetched_at": "2026-12-17T18:44:03.30569+00:00"
+    },
+    {
+      "id": 11996,
+      "source": "The Rundown AI",
+      "title": "Four US state attorneys general sue AI labs demanding freeze on 'High-Risk AI' development",
+      "url": "https://therundownai.beehiiv.com/p/four-states-sue-ai-labs-over-safety-risks",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Attorneys general from Kentucky, New Hampshire, Rhode Island, and a fourth state filed suit against OpenAI, Anthropic, Google, Meta, SpaceX, and four Chinese AI labs, demanding a freeze on high-risk AI development until independent monitors deem it safe. Key demands include limiting labs to 10% of compute on capability advances and at least 10% on safety research. The suit uses the labs' own public statements as evidence, citing Dario Amodei's support for court orders and Sam Altman's proposal for an AI intelligence ceiling.",
+      "opinion": "A politically significant escalation — using the labs' own safety rhetoric against them is a clever legal strategy, though the enforceability of compute allocation mandates is untested.",
+      "image_url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/96cb8758-aafa-4830-bef4-618905744dec/header-dark.png?t=1797443373",
+      "published_at": "2026-12-17T11:00:00+00:00",
+      "fetched_at": "2026-12-17T18:44:06.491538+00:00"
+    },
+    {
+      "id": 11997,
+      "source": "The Verge AI",
+      "title": "Anthropic launches speech-to-text dictation feature that works across apps from Claude desktop",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Anthropic launched a 'quick write' beta in the Claude desktop app enabling speech-to-text dictation directly into other applications on Windows, Mac, and Linux. Users hold a keyboard shortcut to dictate or use a second shortcut to have Claude generate a draft. Available to Free, Pro, Max, and Ultra users. Anthropic says audio isn't stored and no screenshots are taken. A live translation beta supporting 50 languages in voice mode is also launching on iOS and Android.",
+      "opinion": "A smart expansion of Claude's surface area beyond the chat window — dictation into any app lowers the barrier to casual AI use significantly.",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/claude-quick-write-beta.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+      "published_at": "2026-12-17T18:12:25+00:00",
+      "fetched_at": "2026-12-17T18:44:07.033096+00:00"
+    },
+    {
+      "id": 11988,
+      "source": "TechCrunch AI",
+      "title": "Lovable expands AI app builder to support native iOS and Android development",
+      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Lovable now supports native iOS and Android app development across all subscription plans, using Expo and React Native. Users can build, test, and submit native mobile apps to app stores using prompt-based vibe-coding. Lovable handles signing certificates, store listings, and privacy practices. The feature puts Lovable in closer competition with Replit and Rork.",
+      "opinion": "Handling the app store submission complexity is the real differentiator here — the build step matters less than the last-mile submission friction that stops most no-code mobile projects.",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2018/02/tc-backlight-e1689786273147.png?w=1200",
+      "published_at": "2026-12-17T18:09:35+00:00",
+      "fetched_at": "2026-12-17T18:44:03.60171+00:00"
+    },
+    {
+      "id": 11998,
+      "source": "The Verge AI",
+      "title": "Signal president warns AI agents could end meaningful private messaging within two years",
+      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Signal Foundation president Meredith Whittaker warns that AI agents requiring access to messages, emails, calendars, and financial data to perform tasks pose an existential threat to private messaging. She says this breaks the 'blood-brain barrier' between OS and app, meaning even end-to-end encrypted apps may not provide meaningful privacy within one to two years. Signal has begun blocking screenshots on iOS and Android to prevent AI assistants from accessing message content.",
+      "opinion": "A sobering reframing of the privacy threat — the shift from governments demanding backdoors to AI models that inherently need private data to function is the most important insight here.",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Meredith-Whittaker.jpg?quality=90&strip=all&crop=0%2C10.711631919237%2C100%2C78.576736161526&w=1200",
+      "published_at": "2026-12-17T15:00:00+00:00",
+      "fetched_at": "2026-12-17T18:44:07.130191+00:00"
+    },
+    {
+      "id": 11989,
+      "source": "TechCrunch AI",
+      "title": "Meta opens Muse Realtime Voice model to developers via API",
+      "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Meta made its Muse Realtime Voice speech-to-speech model available to developers via API. The model, which powers Meta's Muse assistant, is designed for fast replies with low-level reasoning and includes over 200 preset voices with adjustable personality and style. It competes with Google's Gemini 4 Live and OpenAI's GPT-Live-1, with Meta betting on low cost and strong benchmarks.",
+      "opinion": "The voice API market is getting crowded fast — Meta's 200+ preset voices and existing Muse user base could give it distribution advantages even if the model isn't best-in-class.",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200",
+      "published_at": "2026-12-17T18:00:31+00:00",
+      "fetched_at": "2026-12-17T18:44:03.861937+00:00"
+    },
+    {
+      "id": 11999,
+      "source": "The Verge AI",
+      "title": "Banks disclaim liability for AI agent mistakes as legal framework remains unsettled",
+      "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Citibank, Bank of America, JPMorgan Chase, and PNC Bank are updating policies to disclaim liability when AI agents act on behalf of customers. PNC's terms explicitly state customers are responsible for any agent they authorize. Reuters reported that Meta employees flagged Muse issues including booking non-refundable lodging, fabricating prices, and showing unrecognized bank balances. The legal framework for AI agent liability remains unresolved.",
+      "opinion": "This is a consumer protection crisis in the making — banks disclaiming liability while AI companies disclaim it too leaves customers holding the bag for agent errors no one is accountable for.",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_B.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "published_at": "2026-12-17T13:30:00+00:00",
+      "fetched_at": "2026-12-17T18:44:07.306055+00:00"
+    }
+  ],
+  "sections": [
+    {
+      "name": "Business, Deals & Funding",
+      "articles": [
+        {
+          "id": 12015,
+          "source": "Aeon",
+          "title": "Aeon essay examines why Heaven's Gate belief endures decades after tragedy",
+          "url": "https://aeon.co/essays/how-the-heavens-gate-cult-survived-its-own-mass-suicide",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "An Aeon essay explores how a married couple in Arizona has maintained the Heaven's Gate cult's 1990s website for over 20 years, answering emails and holding unwavering belief that the 39 members who died in 1997 successfully reached the 'Next Level.' The piece examines why proximity to catastrophic disconfirmation failed to produce doubt.",
+          "opinion": "A haunting, philosophically rich examination of certainty and belief persistence — the kind of longform that rewards a slow read.",
+          "image_url": "https://images.aeonmedia.co/images/cbf6e515-7a64-4f56-9979-28e1c3687d92/essay-gettyimages-1321525076.jpg?width=1200&quality=75&format=jpeg",
+          "published_at": "2026-12-17T11:00:00+00:00",
+          "fetched_at": "2026-12-17T18:44:15.502213+00:00"
+        },
+        {
+          "id": 11955,
+          "source": "DeepMind Blog",
+          "title": "Google DeepMind launches Gemini Live 1 and full-duplex Gemini Live Duplex 1",
+          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Google DeepMind announced Gemini Live 1 and Gemini Live Duplex 1 for real-time audio and video conversation. Gemini Live Duplex 1 is a full-duplex model that can simultaneously see, listen, and speak without turn-taking delays. Both are available in Google AI Studio, with Gemini Live 1 also on mobile through the Gemini app.",
+          "opinion": "Full-duplex multimodal conversation is a meaningful UX leap — eliminating turn-taking could make AI voice interactions feel dramatically more natural.",
+          "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png",
+          "published_at": "2026-12-16T20:03:38+00:00",
+          "fetched_at": "2026-12-17T09:17:24.078489+00:00"
+        },
+        {
+          "id": 11986,
+          "source": "HR Dive",
+          "title": "Study finds fewer than 1 in 5 front-line workers feel prepared to meet customer goals",
+          "url": "https://www.hrdive.com/news/front-line-workers-say-theyre-not-empowered-to-help-customers/886044/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "A new study reports that despite company investment in training and development, fewer than 1 in 5 front-line workers feel adequately prepared to meet customer service goals, suggesting current training approaches aren't translating into practical empowerment.",
+          "opinion": "A useful data point for anyone building AI-assisted training or customer service tools — the gap between training investment and felt preparedness is striking.",
+          "image_url": "",
+          "published_at": "2026-12-16T19:54:00+00:00",
+          "fetched_at": "2026-12-17T09:17:50.196188+00:00"
+        },
+        {
+          "id": 12000,
+          "source": "MIT Tech Review AI",
+          "title": "MIT Technology Review charts 10 key AI trends that defined 2026",
+          "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "MIT Technology Review examines 10 major AI trends of 2026: AI scaling is under pressure from data scarcity and skyrocketing compute costs (potentially $6.7 trillion in data center spending by 2030); China trails the US by only 3–6 months and leads in robotics with 80% of global humanoid robot production; the industry is shifting toward smarter algorithms, smaller models, and agentic AI; and public backlash is accelerating amid governance concerns.",
+          "opinion": "A solid year-end synthesis — the China robotics dominance and the shift from brute-force scaling to algorithmic efficiency are the most consequential takeaways.",
+          "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261216_YearInAICharts.jpg?resize=1200,600",
+          "published_at": "2026-12-17T09:40:09+00:00",
+          "fetched_at": "2026-12-17T18:44:08.474579+00:00"
+        },
+        {
+          "id": 11968,
+          "source": "OpenAI",
+          "title": "Matcha brand PerfectTed logged 84,000+ ChatGPT interactions in 2026 as it scales toward $100M ARR",
+          "url": "https://openai.com/business/customer-stories/perfectted",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "PerfectTed, a matcha brand, uses ChatGPT, Codex, and the OpenAI API across operations as it grows toward $100 million ARR. The company logged over 84,000 ChatGPT interactions in 2026, with usage more than doubling between January and November. AI reduced campaign planning from months to weeks and returned roughly 600 hours through event automation.",
+          "opinion": "An unusually detailed corporate AI adoption case study — the internal program with daily tech office hours and automation champions is a replicable playbook.",
+          "image_url": "https://images.ctfassets.net/kftzwdyauwt9/3kRSpMssDsj2roQwcMpnCp/6398dae8b98033ed84cfaf6a7ec747de/PerfectTed-SEO.png?w=1600&h=900&fit=fill",
+          "published_at": "2026-12-17T00:00:00+00:00",
+          "fetched_at": "2026-12-17T09:17:35.595095+00:00"
+        },
+        {
+          "id": 12016,
+          "source": "Rest of World",
+          "title": "Op-ed argues smaller nations need an independent body to verify AI superpowers' safety claims",
+          "url": "https://restofworld.org/2026/ai-safety-verification-smaller-nations/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Vivian Leung argues that nations in Asia, Africa, and Latin America need an independent international organization — potentially under the UN — to verify claims by US and Chinese AI companies about safety testing, compute usage, and model deployments. Technical tools like chip security features and zero-knowledge proofs already exist to enable such verification.",
+          "opinion": "A pragmatic governance proposal — the distinction between model verification and compute verification is a useful framework, though the political feasibility of a UN-based body remains the hard part.",
+          "image_url": "https://restofworld.org/wp-content/uploads/2026/12/illo_ai_verification_sketch_final.jpg",
+          "published_at": "2026-12-17T11:00:00+00:00",
+          "fetched_at": "2026-12-17T18:44:15.750404+00:00"
+        },
+        {
+          "id": 11987,
+          "source": "TechCrunch AI",
+          "title": "Mistral releases Nano and Flash 5 open-weight models to challenge Chinese AI dominance",
+          "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Mistral released two open-weight models: Nano, a tenth the size of standard frontier models that rivals Claude Haiku 5.5, and Flash 5, a 422B-parameter model matching DeepSeek V4.1 Flash while being seven times smaller than Kimi K3.1. Both were pre-trained from scratch with Nvidia and feature novel attention mechanisms. Mistral's VP emphasized European data lineage and safety testing as advantages over Chinese open-source competitors.",
+          "opinion": "A strong competitive positioning play — if the benchmarks hold, Nano running on a single H100 could be a compelling alternative for teams wanting to avoid Chinese model dependencies.",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2026/03/GettyImages-2264771189.jpg?resize=1200,800",
+          "published_at": "2026-12-17T18:29:37+00:00",
+          "fetched_at": "2026-12-17T18:44:03.30569+00:00"
+        },
+        {
+          "id": 11996,
+          "source": "The Rundown AI",
+          "title": "Four US state attorneys general sue AI labs demanding freeze on 'High-Risk AI' development",
+          "url": "https://therundownai.beehiiv.com/p/four-states-sue-ai-labs-over-safety-risks",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Attorneys general from Kentucky, New Hampshire, Rhode Island, and a fourth state filed suit against OpenAI, Anthropic, Google, Meta, SpaceX, and four Chinese AI labs, demanding a freeze on high-risk AI development until independent monitors deem it safe. Key demands include limiting labs to 10% of compute on capability advances and at least 10% on safety research. The suit uses the labs' own public statements as evidence, citing Dario Amodei's support for court orders and Sam Altman's proposal for an AI intelligence ceiling.",
+          "opinion": "A politically significant escalation — using the labs' own safety rhetoric against them is a clever legal strategy, though the enforceability of compute allocation mandates is untested.",
+          "image_url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/96cb8758-aafa-4830-bef4-618905744dec/header-dark.png?t=1797443373",
+          "published_at": "2026-12-17T11:00:00+00:00",
+          "fetched_at": "2026-12-17T18:44:06.491538+00:00"
+        },
+        {
+          "id": 11997,
+          "source": "The Verge AI",
+          "title": "Anthropic launches speech-to-text dictation feature that works across apps from Claude desktop",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Anthropic launched a 'quick write' beta in the Claude desktop app enabling speech-to-text dictation directly into other applications on Windows, Mac, and Linux. Users hold a keyboard shortcut to dictate or use a second shortcut to have Claude generate a draft. Available to Free, Pro, Max, and Ultra users. Anthropic says audio isn't stored and no screenshots are taken. A live translation beta supporting 50 languages in voice mode is also launching on iOS and Android.",
+          "opinion": "A smart expansion of Claude's surface area beyond the chat window — dictation into any app lowers the barrier to casual AI use significantly.",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/claude-quick-write-beta.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+          "published_at": "2026-12-17T18:12:25+00:00",
+          "fetched_at": "2026-12-17T18:44:07.033096+00:00"
+        },
+        {
+          "id": 11988,
+          "source": "TechCrunch AI",
+          "title": "Lovable expands AI app builder to support native iOS and Android development",
+          "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Lovable now supports native iOS and Android app development across all subscription plans, using Expo and React Native. Users can build, test, and submit native mobile apps to app stores using prompt-based vibe-coding. Lovable handles signing certificates, store listings, and privacy practices. The feature puts Lovable in closer competition with Replit and Rork.",
+          "opinion": "Handling the app store submission complexity is the real differentiator here — the build step matters less than the last-mile submission friction that stops most no-code mobile projects.",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2018/02/tc-backlight-e1689786273147.png?w=1200",
+          "published_at": "2026-12-17T18:09:35+00:00",
+          "fetched_at": "2026-12-17T18:44:03.60171+00:00"
+        },
+        {
+          "id": 11998,
+          "source": "The Verge AI",
+          "title": "Signal president warns AI agents could end meaningful private messaging within two years",
+          "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Signal Foundation president Meredith Whittaker warns that AI agents requiring access to messages, emails, calendars, and financial data to perform tasks pose an existential threat to private messaging. She says this breaks the 'blood-brain barrier' between OS and app, meaning even end-to-end encrypted apps may not provide meaningful privacy within one to two years. Signal has begun blocking screenshots on iOS and Android to prevent AI assistants from accessing message content.",
+          "opinion": "A sobering reframing of the privacy threat — the shift from governments demanding backdoors to AI models that inherently need private data to function is the most important insight here.",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Meredith-Whittaker.jpg?quality=90&strip=all&crop=0%2C10.711631919237%2C100%2C78.576736161526&w=1200",
+          "published_at": "2026-12-17T15:00:00+00:00",
+          "fetched_at": "2026-12-17T18:44:07.130191+00:00"
+        },
+        {
+          "id": 11989,
+          "source": "TechCrunch AI",
+          "title": "Meta opens Muse Realtime Voice model to developers via API",
+          "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Meta made its Muse Realtime Voice speech-to-speech model available to developers via API. The model, which powers Meta's Muse assistant, is designed for fast replies with low-level reasoning and includes over 200 preset voices with adjustable personality and style. It competes with Google's Gemini 4 Live and OpenAI's GPT-Live-1, with Meta betting on low cost and strong benchmarks.",
+          "opinion": "The voice API market is getting crowded fast — Meta's 200+ preset voices and existing Muse user base could give it distribution advantages even if the model isn't best-in-class.",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200",
+          "published_at": "2026-12-17T18:00:31+00:00",
+          "fetched_at": "2026-12-17T18:44:03.861937+00:00"
+        },
+        {
+          "id": 11999,
+          "source": "The Verge AI",
+          "title": "Banks disclaim liability for AI agent mistakes as legal framework remains unsettled",
+          "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Citibank, Bank of America, JPMorgan Chase, and PNC Bank are updating policies to disclaim liability when AI agents act on behalf of customers. PNC's terms explicitly state customers are responsible for any agent they authorize. Reuters reported that Meta employees flagged Muse issues including booking non-refundable lodging, fabricating prices, and showing unrecognized bank balances. The legal framework for AI agent liability remains unresolved.",
+          "opinion": "This is a consumer protection crisis in the making — banks disclaiming liability while AI companies disclaim it too leaves customers holding the bag for agent errors no one is accountable for.",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_B.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+          "published_at": "2026-12-17T13:30:00+00:00",
+          "fetched_at": "2026-12-17T18:44:07.306055+00:00"
+        }
+      ]
+    }
+  ],
+  "tweet_headlines": [
+    {
+      "url": "https://x.com/coreyhainesco/status/2133607411877654839",
+      "author": "coreyhainesco",
+      "headline": "Manifold's MCP server gives agents __live marketing data from Google, Reddit, TikTok, and more__ through a single sign-in, with 250 free credits monthly.",
+      "tweet_id": "4391eba9-b6bc-811e-a1c9-c54e1d2eccd7",
+      "source_text": "Excited to announce @manifoldmcp as a Marketing Skills partner! 🎉\n\nManifold gives your agent live marketing data from one sign-in: Google search, AI answers, your own Search Console and Google Analytics, Google Maps, Reddit, TikTok, Instagram, YouTube, LinkedIn, the ad libraries, and more, without an account with each platform.\n\nIt's now in the Marketing Skills tools library. Your agent can pull keyword data, AI visibility, social posts, and competitor ads through Manifold's MCP server, and the integration guide walks it through setup. There's a free plan with 250 credits a month.\n\nThe Marketing Skills mission is to democratize access to the tools and expertise businesses need to grow.\n\nThanks to @jessesibley_ and Manifold for supporting it and for the partnership.",
+      "created_time": "2026-12-17T17:48:00.000Z",
+      "canonical_url": "https://twitter.com/coreyhainesco/status/2133607411877654839",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/nireyal/status/2133584723985473610",
+      "author": "nireyal",
+      "headline": "Nir Eyal asks what AI \"thinking\" pauses __do to our attention__ — a design consideration most builders haven't grappled with yet.",
+      "tweet_id": "4391eba9-b6bc-8184-b6ed-eb4e7a483712",
+      "source_text": "What happens to our attention while we wait for machines to “think”? https://t.co/R3n82p6R8T",
+      "created_time": "2026-12-17T17:48:00.000Z",
+      "canonical_url": "https://twitter.com/nireyal/status/2133584723985473610",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/rsarver/status/2133336602076213646",
+      "author": "rsarver",
+      "headline": "Robert Sarver published the full RFQ for his __AI-designed desk__ — renderings, CAD drawings, materials spec, and electrical diagrams.",
+      "tweet_id": "4391eba9-b6bc-81be-bb30-dbab9e052d37",
+      "source_text": "A few people asked to see the full RFQ for my AI-designed desk.\n\nHere’s the whole thing, including renderings, CAD drawings, materials and electrical diagrams.\n\nFull PDF link in the next tweet https://t.co/1FASHbmGRK https://t.co/NVDiWQg9jG",
+      "created_time": "2026-12-17T15:22:00.000Z",
+      "canonical_url": "https://twitter.com/rsarver/status/2133336602076213646",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/wesbos/status/2133568786024276241",
+      "author": "wesbos",
+      "headline": "Wes Bos built a __1,240-pixel AI-animated Christmas tree__ using a $5 ESP32 and Astra 6.3 for real-time prompt-driven animations.",
+      "tweet_id": "4391eba9-b6bc-81de-a1be-d27b60a17abd",
+      "source_text": "this is the best thing i've built all year \n\n1,240 LED pixels, 3D Printed frame, powered by a $5 ESP32\n\nI have the whole thing rigged up to Astra 6.3 so I can prompt animations and pixel art right onto the tree\n\nFull build and cost breakdown now up → https://t.co/PfIO30cdJW https://t.co/KFVACcFMrJ",
+      "created_time": "2026-12-17T15:12:00.000Z",
+      "canonical_url": "https://twitter.com/wesbos/status/2133568786024276241",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/Zephyr_hg/status/2133557835321811192",
+      "author": "Zephyr_hg",
+      "headline": "Claude can __write your CLAUDE.md by interviewing you__ one question at a time — then asks what's missing.",
+      "tweet_id": "4391eba9-b6bc-8136-8b5b-dd850fe535f7",
+      "source_text": "Claude is f*cking insane for writing your CLAUDE md...\n\nSend it this article with the prompt on the image, and it interviews you one question at a time, writes the file in under a page, and asks you what's missing.\n\nThen go even further with the other 6 setups in the article. https://t.co/pOTcSoILdS https://t.co/HBB4R7U7Xh",
+      "created_time": "2026-12-17T15:12:00.000Z",
+      "canonical_url": "https://twitter.com/Zephyr_hg/status/2133557835321811192",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/UnslothAI/status/2133539182903754816",
+      "author": "UnslothAI",
+      "headline": "Unsloth now fine-tunes __Qwen4 35B on just 8GB VRAM__, running 3x faster with 80% less memory and no accuracy loss.",
+      "tweet_id": "4391eba9-b6bc-8171-a74e-d50e4b4d1f68",
+      "source_text": "You can now fine-tune Qwen4 for free with our notebook! 🔥\n\nQwen4 35B can train locally on 8GB VRAM via Unsloth.\n\nUnsloth trains Qwen4 3x faster with 80% less VRAM and no accuracy loss.\n\nGitHub: https://t.co/aZWYAtakBP\nColab Notebooks + Guide: https://t.co/sZJxzeReHH https://t.co/34ASOV2Miy",
+      "created_time": "2026-12-17T15:07:00.000Z",
+      "canonical_url": "https://twitter.com/UnslothAI/status/2133539182903754816",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/mattyp/status/2133252259081539722",
+      "author": "mattyp",
+      "headline": "Grok Bot's latest demo shows __Apple Watch support, point-and-chat, and Tesla voice integration__ among a dozen new features.",
+      "tweet_id": "4391eba9-b6bc-810f-bfb9-c2449910d11b",
+      "source_text": "What's new in Grok @Bot\n\n00:00 Bot on my wrist ⌚\n00:33 Point & chat\n01:23 Reservations\n02:07 Fin-ance\n02:28 Pages 2.0\n03:06 Shopping cart\n03:47 Reply guy\n04:19 X livestreams\n04:40 Tesla voice\n05:38 Inbox cleanup\n06:12 Canada and UK calls!\n07:04 Flights\n07:25 Team Bot stuff https://t.co/SBAOz1hHrd",
+      "created_time": "2026-12-17T15:07:00.000Z",
+      "canonical_url": "https://twitter.com/mattyp/status/2133252259081539722",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/mardehaym/status/2133510792557531567",
+      "author": "mardehaym",
+      "headline": "A practical breakdown of __moving an enterprise AI agent from demo to production__ in 6 steps — the gap most teams fall into.",
+      "tweet_id": "4391eba9-b6bc-8116-a74c-ec5e387ac046",
+      "source_text": "How to move an enterprise AI agent from a demo into production\n\n(6 steps) https://t.co/SJQOoA6xt7",
+      "created_time": "2026-12-17T15:02:00.000Z",
+      "canonical_url": "https://twitter.com/mardehaym/status/2133510792557531567",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/coreyganim/status/2133282025394294892",
+      "author": "coreyganim",
+      "headline": "One AI consulting engagement netted __$13,058 in profit__ after contractors and software — the full Stripe breakdown is unusually transparent.",
+      "tweet_id": "4391eba9-b6bc-8148-910c-c0d4284d5810",
+      "source_text": "Nobody will show you this.\n\nWhat I actually made this month from one AI consulting client:\n\n+Client paid: $20,055\n-Contractors: $6,016.50\n-Software: $979.68\n+Net profit: $13,058.82\n\nI show you my Stripe invoices, contractor payments, even my credit card statement.\n\nI've always been an open book and plan to stay that way!\n\n00:00 - $20,055 From One Client\n00:45 - From One Email To $45,110\n03:49 - The Real Stripe Invoices\n05:09 - What The Client Bought\n07:22 - The ROI That Justified The Price\n09:10 - Paying My Contractors\n11:29 - My Actual Software Bills\n13:03 - Net Profit, Taxes And My Cut\n14:45 - How To Copy This Offer Ladder",
+      "created_time": "2026-12-17T15:02:00.000Z",
+      "canonical_url": "https://twitter.com/coreyganim/status/2133282025394294892",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/natan_mohart/status/2133566578562322786",
+      "author": "natan_mohart",
+      "headline": "McKinsey finds only __28% of CEOs oversee AI governance__ — BCG adds that just a third of employees say they were properly trained.",
+      "tweet_id": "4391eba9-b6bc-8105-92b0-da7dac7cae2f",
+      "source_text": "The 4 levels of AI adoption, and who owns which decision:\n\n1. Corporate level (board & CEO)\n\"How much do we bet on AI, and what risk do we accept?\"\n\n2. Business level (business unit leaders)\n\"Where does AI change how we compete?\"\n\n3. Functional level (heads of finance, sales, HR, ops)\n\"Which workflows do we redesign around AI?\"\n\n4. Operational level (team leaders & members)\n\"How do we use AI in our work every day?\"\n\nMost companies have gaps at both ends.\n\nAt the top, only 28% have a CEO who oversees AI governance (McKinsey).\n\nAt the bottom, only a third of employees say they were properly trained (BCG).\n\nThe infographic below shows what each level owns and the mistake to watch out for:",
+      "created_time": "2026-12-17T14:57:00.000Z",
+      "canonical_url": "https://twitter.com/natan_mohart/status/2133566578562322786",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/alex_prompter/status/2133476076445896920",
+      "author": "alex_prompter",
+      "headline": "Google published its __framework for building AI agents__, structured around the architecture decisions most teams hit in production.",
+      "tweet_id": "4391eba9-b6bc-815e-850f-f7df35c040b0",
+      "source_text": "Google on how to build AI agents https://t.co/EuQWQbU8VD",
+      "created_time": "2026-12-17T14:57:00.000Z",
+      "canonical_url": "https://twitter.com/alex_prompter/status/2133476076445896920",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/ClaudeDevs/status/2133294172589232285",
+      "author": "ClaudeDevs",
+      "headline": "Anthropic engineers who barely knew Rust used Claude to __migrate the Messages API from Python to Rust__, handing it the goal, logs, and telemetry to verify its own work.",
+      "tweet_id": "4391eba9-b6bc-817d-9eb3-fc1a086e468c",
+      "source_text": "Our engineers who migrated the Messages API from Python to Rust barely knew the language.\n\n@arvin and @bharat discuss how the team gave Claude a goal, the logs, and telemetry to check its work.\n\nWatch the full conversation: https://t.co/lLP1mbSlBd https://t.co/FqOA4dGWJR",
+      "created_time": "2026-12-17T14:57:00.000Z",
+      "canonical_url": "https://twitter.com/ClaudeDevs/status/2133294172589232285",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/milesdeutscher/status/2133363296493510710",
+      "author": "milesdeutscher",
+      "headline": "Miles Deutscher argues __Claude Duet is Anthropic's most underrated feature__ of the year — proactive, creative, and built to run custom skills.",
+      "tweet_id": "4391eba9-b6bc-81fe-89af-ff7d48127b74",
+      "source_text": "Claude Duet is Anthropic's most underrated feature this year.\n\nAlmost nobody is talking about how good it is.\n\nIt's proactive, creative, runs your custom skills, and more.\n\nClaude Duet, mastered: https://t.co/la1qVmyCr9",
+      "created_time": "2026-12-17T12:57:00.000Z",
+      "canonical_url": "https://twitter.com/milesdeutscher/status/2133363296493510710",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/pvergadia/status/2133277875805749317",
+      "author": "pvergadia",
+      "headline": "Priyanka Vergadia on voice agent latency: __\"we'll pick fast models\" is not a latency budget__ when your target is under 800ms.",
+      "tweet_id": "4391eba9-b6bc-815e-bac5-ea5b64017608",
+      "source_text": "Forward Deployed Engineer FDE in 30 Days, Day 15\n\nDesign a voice agent that replies in about 800 ms.\n\n\"We'll pick fast models\" is not a latency budget. \n\nHow to start your AI system design interview answer 👇 https://t.co/vlJDjFWley",
+      "created_time": "2026-12-17T12:57:00.000Z",
+      "canonical_url": "https://twitter.com/pvergadia/status/2133277875805749317",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/pvergadia/status/2133093771562946749",
+      "author": "pvergadia",
+      "headline": "Priyanka Vergadia explains why __dividing tokens by a benchmark gets GPU capacity wrong__ when designing for 2,000 requests per second.",
+      "tweet_id": "4391eba9-b6bc-81d3-9123-efb087a8c784",
+      "source_text": "Forward Deployed Engineer (FDE) in 30 Days, Day 14\n\nHow many GPUs for 2,000 requests per second?\n\nDividing tokens by a benchmark number gets it wrong. \n\nHow to start your AI system design interview answer 👇 https://t.co/ShnNHiyxAq",
+      "created_time": "2026-12-17T02:32:00.000Z",
+      "canonical_url": "https://twitter.com/pvergadia/status/2133093771562946749",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/Zephyr_hg/status/2133109920715403742",
+      "author": "Zephyr_hg",
+      "headline": "Before building an agent, Zephyr says __try one Claude scheduled task__ first — that's when Claude first does work while you're away from the keyboard.",
+      "tweet_id": "4391eba9-b6bc-81b3-a95e-fca4e8096a05",
+      "source_text": "Before you build an agent, set up one scheduled task in Claude and see what it hands you.\n\nAn agent you have to start yourself is still a chat you opened. A task that runs on its own is the first time Claude does work while you're not even at the keyboard.\n\nHonestly I'd start with the inbox one, because you'll read it anyway, and you'll find out fast what it gets wrong.\n\nThe 5 I'd pick from, with the prompt for each:",
+      "created_time": "2026-12-17T02:27:00.000Z",
+      "canonical_url": "https://twitter.com/Zephyr_hg/status/2133109920715403742",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/plotarmordev/status/2133105498622738844",
+      "author": "plotarmordev",
+      "headline": "A __ternary-weight Qwen 27B shrunk from 54 GB to 6 GB__ somehow outperforms the original at tool use — open weight, runs on a laptop, and still not done training.",
+      "tweet_id": "4391eba9-b6bc-8155-9adb-c2b0c4b8dec3",
+      "source_text": "They shrunk a 54 GB Qwen 27B model down to 6 GB by reducing almost every weight to -1, 0, or +1, and it somehow beats the full 54 GB version at using tools.\n\nOpen weight, runs on a regular laptop, and they aren't even done training it yet. https://t.co/jgCqUFPvSM",
+      "created_time": "2026-12-17T02:12:00.000Z",
+      "canonical_url": "https://twitter.com/plotarmordev/status/2133105498622738844",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/milesdeutscher/status/2133318022815465544",
+      "author": "milesdeutscher",
+      "headline": "Miles Deutscher published a full research report on __running a one-person company with Grok Bot__.",
+      "tweet_id": "4391eba9-b6bc-81b6-82f8-e9601f32eece",
+      "source_text": "How to run a one-person company with Grok Bot.\n\nFULL research report: https://t.co/icNZSHRe4C https://t.co/fuRJ2S8fdq",
+      "created_time": "2026-12-17T02:02:00.000Z",
+      "canonical_url": "https://twitter.com/milesdeutscher/status/2133318022815465544",
+      "learning_score": 3
+    }
+  ],
+  "community_headlines": [
+    {
+      "url": "https://medium.com/@Daniel_Suarez/daemon-turns-20-877b84608c68",
+      "author": "nailer",
+      "item_id": "hn:50940215",
+      "headline": "Daniel Suarez marks __Daemon's 20th anniversary__, reflecting on how the novel predicted autonomous AI agents before they existed.",
+      "subreddit": null,
+      "source_text": "Daemon Turns 20",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-17T18:28:22+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://medium.com/@Daniel_Suarez/daemon-turns-20-877b84608c68",
+      "learning_score": 3
+    },
+    {
+      "url": "https://huggingface.co/spaces/huawei-bayerlab/marigold-v2-web",
+      "author": "peter_d_sherman",
+      "item_id": "hn:50939882",
+      "headline": "Marigold V2 applies __diffusion transformers to monocular depth estimation__, improving accuracy on complex real-world scenes.",
+      "subreddit": null,
+      "source_text": "Marigold V2: Revisiting Diffusion Transformers for Monocular Depth Estimation",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-17T18:08:57+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://huggingface.co/spaces/huawei-bayerlab/marigold-v2-web",
+      "learning_score": 3
+    },
+    {
+      "url": "https://labs.ripe.net/author/next-hopself/observing-bgp-during-the-november-rpki-incident/",
+      "author": "next_hopself",
+      "item_id": "hn:50940449",
+      "headline": "RIPE Labs documents how a November RPKI misconfiguration cascaded into a __global BGP routing disruption__ visible from multiple vantage points.",
+      "subreddit": null,
+      "source_text": "Observing BGP During the November RPKI Incident",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-17T18:41:28+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://labs.ripe.net/author/next-hopself/observing-bgp-during-the-november-rpki-incident",
+      "learning_score": 2
+    },
+    {
+      "url": "https://support.google.com/mail/answer/17101213?hl=en",
+      "author": "aniruddh__s",
+      "item_id": "hn:50940391",
+      "headline": "Google reverses its plan to remove __Gmail's 'Send as' feature__, keeping a workflow millions of power users rely on.",
+      "subreddit": null,
+      "source_text": "Google reverses plan to remove Gmail's \"Send as\"",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-17T18:37:56+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://support.google.com/mail/answer/17101213?hl=en",
+      "learning_score": 2
+    },
+    {
+      "url": "https://mistral.ai/news/mistral-5/",
+      "author": "terramex",
+      "item_id": "hn:50940325",
+      "headline": "Mistral ships __Mistral 5 in Nano and Flash__ tiers, deepening its bet on efficient small-model inference.",
+      "subreddit": null,
+      "source_text": "Mistral 5. Nano and Flash",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-17T18:33:57+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://mistral.ai/news/mistral-5",
+      "learning_score": 2
+    },
+    {
+      "url": "https://github.com/Nutriterm/nutriterm",
+      "author": "JeppyG",
+      "item_id": "hn:50940307",
+      "headline": "__Nutriterm__ is a fully offline, open-source nutrition tracker for the terminal — no account, no cloud, no telemetry.",
+      "subreddit": null,
+      "source_text": "Show HN: Nutriterm – An offline, open-source nutrition tracker for the terminal",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-17T18:33:12+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://github.com/Nutriterm/nutriterm",
+      "learning_score": 2
+    },
+    {
+      "url": "https://www.paywithnumey.com/blog/numey-post-mortem",
+      "author": "adambraus",
+      "item_id": "hn:50940300",
+      "headline": "Numey's post-mortem on how their __inflation-indexed digital currency__ got debanked in the latest crypto crackdown.",
+      "subreddit": null,
+      "source_text": "Post-mortem: Our inflation-indexed currency got debanked in the crypto crackdown",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-17T18:32:53+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://paywithnumey.com/blog/numey-post-mortem",
+      "learning_score": 2
+    },
+    {
+      "url": "https://www.tomshardware.com/pc-components/ddr5/finished-32gb-ddr5-rdimm-spot-prices-fall-roughly-38-percent-signaling-possible-downstream-relief-while-contract-pricing-remains-stubbornly-high",
+      "author": "peter_d_sherman",
+      "item_id": "hn:50940265",
+      "headline": "__32GB DDR5 RDIMM spot prices__ dropped roughly 38% — contract pricing hasn't followed yet, but downstream relief may be coming.",
+      "subreddit": null,
+      "source_text": "Finished 32GB DDR5 RDIMM spot prices fall roughly 38%",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-17T18:30:56+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://tomshardware.com/pc-components/ddr5/finished-32gb-ddr5-rdimm-spot-prices-fall-roughly-38-percent-signaling-possible-downstream-relief-while-contract-pricing-remains-stubbornly-high",
+      "learning_score": 2
+    },
+    {
+      "url": "https://nailexcel.com/",
+      "author": "dubovetzky",
+      "item_id": "hn:50940166",
+      "headline": "__NailExcel__ teaches spreadsheet formulas by having you build and test them directly — learn Excel by doing, not by reading docs.",
+      "subreddit": null,
+      "source_text": "Show HN: I built an Excel formula engine to teach Excel by doing",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-17T18:24:50+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://nailexcel.com",
+      "learning_score": 2
+    },
+    {
+      "url": "https://www.modular.com/blog/max-26-8-20-new-models-across-13-architectures-and-mojo-1-3-sum-types",
+      "author": "ashvardanian",
+      "item_id": "hn:50940138",
+      "headline": "Modular's Max 26.8 packs __20 new models across 13 architectures__ and Mojo 1.3 adds sum types.",
+      "subreddit": null,
+      "source_text": "Max 26.8: 20 new models across 13 architectures and Mojo 1.3: Sum types",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-17T18:23:06+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://modular.com/blog/max-26-8-20-new-models-across-13-architectures-and-mojo-1-3-sum-types",
+      "learning_score": 2
+    },
+    {
+      "url": "https://vercel.com/blog/patching-the-linux-kernel-for-99-faster-build-cache-initialization",
+      "author": "eatonphil",
+      "item_id": "hn:50940052",
+      "headline": "Vercel patched the Linux kernel to achieve __99% faster build cache initialization__ and published the work.",
+      "subreddit": null,
+      "source_text": "Patching the Linux kernel for 99% faster build cache initialization",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-17T18:17:26+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://vercel.com/blog/patching-the-linux-kernel-for-99-faster-build-cache-initialization",
+      "learning_score": 2
+    },
+    {
+      "url": "https://franzpay.franzai.com/",
+      "author": "franze",
+      "item_id": "hn:50940042",
+      "headline": "FranzPay offers a __Stripe-compatible play money API__ so AI agents can test payment flows without touching real funds.",
+      "subreddit": null,
+      "source_text": "Show HN: Stripe Compatible Play Money API for Agents",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-17T18:16:52+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://franzpay.franzai.com",
+      "learning_score": 2
+    }
+  ],
+  "dev_headlines": [
+    {
+      "headline": "__v2.1.349__",
+      "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21349",
+      "tag": "Release",
+      "source": "Claude Code Changelog"
+    }
+  ],
+  "human_items": [
+    {
+      "id": 11999,
+      "headline": "Banks disclaim liability for AI agent mistakes as legal framework remains unsettled",
+      "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+      "source": "The Verge AI",
+      "summary": "Citibank, Bank of America, JPMorgan Chase, and PNC Bank are updating policies to disclaim liability when AI agents act on behalf of customers. PNC's terms explicitly state customers are responsible for any agent they authorize. Reuters reported that Meta employees flagged Muse issues including booking non-refundable lodging, fabricating prices, and showing unrecognized bank balances. The legal framework for AI agent liability remains unresolved.",
+      "tag": "workforce",
+      "meaning": "Be explicit about whose work changes and what happens to the people doing it.",
+      "published_at": "2026-12-17T13:30:00+00:00"
+    },
+    {
+      "id": 11986,
+      "headline": "Study finds fewer than 1 in 5 front-line workers feel prepared to meet customer goals",
+      "url": "https://www.hrdive.com/news/front-line-workers-say-theyre-not-empowered-to-help-customers/886044/",
+      "source": "HR Dive",
+      "summary": "A new study reports that despite company investment in training and development, fewer than 1 in 5 front-line workers feel adequately prepared to meet customer service goals, suggesting current training approaches aren't translating into practical empowerment.",
+      "tag": "workforce",
+      "meaning": "Be explicit about whose work changes and what happens to the people doing it.",
+      "published_at": "2026-12-16T19:54:00+00:00"
+    }
+  ],
+  "build_meta": {
+    "generated_at": "2026-12-17T18:58:21.586343+00:00",
+    "source_window_hours": 24,
+    "use_sent": false,
+    "source": "sent_snapshot",
+    "cluster_log": [
+      {
+        "ids": [
+          12015
+        ],
+        "reason": "Standalone essay on Heaven's Gate cult's persistence decades after 1997 mass suicide",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11955
+        ],
+        "reason": "Standalone Google DeepMind announcement of new real-time conversational AI models",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11986
+        ],
+        "reason": "Standalone HR study on front-line worker empowerment gap",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          12000
+        ],
+        "reason": "Standalone MIT Technology Review year-in-review analysis of AI trends in 2026",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11968
+        ],
+        "reason": "Standalone OpenAI customer story about matcha brand PerfectTed using AI at scale",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          12016
+        ],
+        "reason": "Standalone policy argument for international AI verification body for smaller nations",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11987
+        ],
+        "reason": "Standalone Mistral product launch of two new open-weight models",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11996
+        ],
+        "reason": "Standalone lawsuit by four US state attorneys general against major AI companies",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11997
+        ],
+        "reason": "Standalone Anthropic product launch of dictation feature in Claude desktop app",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11988
+        ],
+        "reason": "Standalone Lovable product expansion to native mobile app development",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11998
+        ],
+        "reason": "Standalone warning from Signal president about AI agents threatening private messaging",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11989
+        ],
+        "reason": "Standalone Meta API launch of Muse voice model for developers",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11999
+        ],
+        "reason": "Standalone report on unresolved liability questions for AI agent financial actions",
+        "badge_count": 1,
+        "is_update": false
+      }
+    ],
+    "snapshot_meta": {
+      "created_by": "send_daily_email",
+      "send_mode": "production",
+      "send_started_at": "2026-12-17T18:58:51.534458",
+      "send_completed_at": "2026-12-17T18:58:57.831349",
+      "event_name": "workflow_dispatch",
+      "github_run_id": "50129351505",
+      "github_run_attempt": "1",
+      "force_send": false,
+      "send_reason": ""
+    }
+  },
+  "content_hash": "09ba4f6a9cba935ab13dbd12a59e972ffd97dbb43e88e781be62e85a0ade57cf"
+}
