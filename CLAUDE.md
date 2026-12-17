@@ -20,13 +20,13 @@ Env vars live in `.env.example` and `docs/ENVIRONMENT.md`. Never commit secrets.
 
 Digest LLM calls go through `execution/ai_client.py`. GitHub Actions prep/finalize jobs use the Claude CLI (`LLM_PROVIDER_CHAIN=claude_code`) with `CLAUDE_CODE_OAUTH_TOKEN`. Daily send compiles markdown/HTML from the finalized JSON and does not call Claude. Local runs can still use Anthropic / Gemini / OpenAI HTTP APIs. `@claude` comments use `.github/workflows/claude.yml`, which is separate from digest generation.
 
-Scheduled clocks (America/New_York, dual UTC crons + DST guard via `execution/dst_cron_guard.py`):
+Production clock is **n8n** (America/New_York). It `workflow_dispatch`es GitHub Actions; digests workflows have no GitHub `schedule:`.
 
-- 10:00 PM: `prepare_digest_content.yml`, `prepare_twitter_headlines.yml`, and `prepare_community_headlines.yml` each run on their own `schedule:` and write into Supabase.
-- 7:00 AM: `digest_pipeline.yml` finalizes `data/digests/YYYY-MM-DD.json`, sends via Resend, then publishes the web archive on a job graph that does not `needs` evening prep (so skipped prep cannot skip send). Manual **Run workflow** still runs the full prep + assemble recovery path.
-- 8:00 AM: `digest_heartbeat.yml` alerts if today's production sent snapshot is missing.
+- 10:00 PM: n8n dispatches `prepare_digest_content.yml`, `prepare_twitter_headlines.yml`, and `prepare_community_headlines.yml` (write into Supabase).
+- 7:00 AM: n8n dispatches `digest_pipeline.yml` with `assemble_only=true` → finalize → send → publish (no prep in that needs graph). Manual **Run workflow** with `assemble_only` unchecked still runs full prep + assemble recovery.
+- 8:00 AM: n8n dispatches `digest_heartbeat.yml` if today's production sent snapshot is missing.
 
-Stage workflows also keep `workflow_dispatch` / `workflow_call`.
+See `docs/N8N_DIGEST.md` and importable workflows under `docs/n8n/`.
 
 ## Tests
 
