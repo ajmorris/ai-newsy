@@ -23,7 +23,7 @@ Digest LLM calls go through `execution/ai_client.py`. GitHub Actions prep/finali
 Scheduled clocks (America/New_York, dual UTC crons + DST guard via `execution/dst_cron_guard.py`):
 
 - 10:00 PM: `prepare_digest_content.yml`, `prepare_twitter_headlines.yml`, and `prepare_community_headlines.yml` each run on their own `schedule:` and write into Supabase.
-- 7:00 AM: `digest_pipeline.yml` finalizes `data/digests/YYYY-MM-DD.json`, sends via Resend, then publishes the web archive. Manual **Run workflow** still runs the full prep + assemble recovery path.
+- 7:00 AM: `digest_pipeline.yml` finalizes `data/digests/YYYY-MM-DD.json`, sends via Resend, then publishes the web archive on a job graph that does not `needs` evening prep (so skipped prep cannot skip send). Manual **Run workflow** still runs the full prep + assemble recovery path.
 - 8:00 AM: `digest_heartbeat.yml` alerts if today's production sent snapshot is missing.
 
 Stage workflows also keep `workflow_dispatch` / `workflow_call`.

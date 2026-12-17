@@ -269,11 +269,13 @@ GitHub Actions configuration:
   - `prepare_digest_content.yml` (RSS fetch + analyze into `articles`)
   - `prepare_twitter_headlines.yml` (`digest_extras.tweet_headlines`)
   - `prepare_community_headlines.yml` (`digest_extras.community_headlines`)
-- Morning assemble (`digest_pipeline.yml` at 7:00 AM America/New_York, EST and EDT slots) pulls Supabase state together:
+- Morning assemble (`digest_pipeline.yml` at 7:00 AM America/New_York, EST and EDT slots) pulls Supabase state together on a job graph that does **not** `needs` the evening prep jobs (so skipped prep cannot skip send):
+  - `finalize` → `send` → `publish` on schedule
   - `finalize_digest_payload.yml` rebuilds `data/digests/YYYY-MM-DD.json` and uploads it as an artifact. It does not commit.
   - `daily_digest.yml` compiles markdown/HTML from that artifact and sends via Resend. It does not call Claude. It fails immediately if the JSON is missing (`timeout-minutes: 30`), then pushes the digest file and sent snapshot straight to `main`.
   - `publish_web_archive.yml` runs after send and pushes `frontend/issues` straight to `main`.
-- A manual **Run workflow** on Daily Digest Pipeline still runs the full recovery path (prep + finalize + send + publish) and respects the duplicate-send claim. Wrong DST clock slots are green on purpose and do not send.
+- A manual **Run workflow** on Daily Digest Pipeline still runs the full recovery path (`prepare-*` → `finalize-after-prep` → `send-after-prep` → `publish-after-prep`) and respects the duplicate-send claim. Wrong DST clock slots are green on purpose and do not send.
+- GitHub Actions cron can still start hours late; the DST guard only picks the correct EST/EDT slot, it does not make the queue on time.
 - Generated commits use the workflow `contents: write` token. `CI / test` still runs on pull requests and on pushes to `main`. It is not a required check for those generated pushes.
 - Stage workflows keep `workflow_dispatch` / `workflow_call` for manual or recovery runs.
 - No new captcha secrets are required for current scheduled jobs (they do not call `/api/subscribe`).

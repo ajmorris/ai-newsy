@@ -136,6 +136,7 @@ class WorkflowWiresGuardTests(unittest.TestCase):
         self.assertIn("inputs.pipeline_run", text)
         pipeline = (REPO_ROOT / ".github" / "workflows" / "digest_pipeline.yml").read_text(encoding="utf-8")
         self.assertIn("pipeline_run: true", pipeline)
+        self.assertGreaterEqual(pipeline.count("pipeline_run: true"), 2)
 
 
 if __name__ == "__main__":

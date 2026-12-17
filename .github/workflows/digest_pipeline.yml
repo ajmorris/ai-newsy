@@ -1,7 +1,9 @@
 # Morning assemble + send at 7:00 AM America/New_York.
 # Evening prep (RSS / Twitter / Community) runs on its own 10:00 PM schedules.
-# Scheduled path: finalize → send → publish from Supabase state.
-# Manual Run workflow still runs the full recovery path (prep + assemble + send).
+#
+# Scheduled path uses its own finalize→send→publish jobs (no prep in `needs`)
+# so skipped prep jobs cannot poison the send. Manual Run workflow still runs
+# the full recovery path (prep + assemble + send).
 
 name: Daily Digest Pipeline
 
@@ -58,6 +60,30 @@ jobs:
             } >> "$GITHUB_STEP_SUMMARY"
           fi
 
+  # --- Scheduled morning assemble (prep not in this needs graph) ---
+
+  finalize:
+    needs: [decide]
+    if: ${{ needs.decide.outputs.should_run == 'true' && needs.decide.outputs.run_prep != 'true' }}
+    uses: ./.github/workflows/finalize_digest_payload.yml
+    secrets: inherit
+
+  send:
+    needs: [finalize]
+    if: ${{ always() && needs.finalize.result == 'success' }}
+    uses: ./.github/workflows/daily_digest.yml
+    with:
+      pipeline_run: true
+    secrets: inherit
+
+  publish:
+    needs: [send]
+    if: ${{ always() && needs.send.result == 'success' }}
+    uses: ./.github/workflows/publish_web_archive.yml
+    secrets: inherit
+
+  # --- Manual recovery: prep then assemble ---
+
   prepare-rss:
     needs: [decide]
     if: ${{ needs.decide.outputs.should_run == 'true' && needs.decide.outputs.run_prep == 'true' }}
@@ -76,24 +102,22 @@ jobs:
     uses: ./.github/workflows/prepare_community_headlines.yml
     secrets: inherit
 
-  finalize:
+  finalize-after-prep:
     needs: [decide, prepare-rss, prepare-twitter, prepare-community]
-    if: ${{ always() && needs.decide.outputs.should_run == 'true' && (needs.decide.outputs.run_prep != 'true' || needs.prepare-rss.result == 'success') }}
+    if: ${{ always() && needs.decide.outputs.should_run == 'true' && needs.decide.outputs.run_prep == 'true' && needs.prepare-rss.result == 'success' }}
     uses: ./.github/workflows/finalize_digest_payload.yml
     secrets: inherit
 
-  send:
-    needs: [finalize]
-    if: ${{ needs.finalize.result == 'success' }}
+  send-after-prep:
+    needs: [finalize-after-prep]
+    if: ${{ always() && needs.finalize-after-prep.result == 'success' }}
     uses: ./.github/workflows/daily_digest.yml
     with:
       pipeline_run: true
     secrets: inherit
 
-  # A push from this token does not start the archive workflow's push trigger,
-  # so publish runs here after the sent snapshot is on main.
-  publish:
-    needs: [send]
-    if: ${{ needs.send.result == 'success' }}
+  publish-after-prep:
+    needs: [send-after-prep]
+    if: ${{ always() && needs.send-after-prep.result == 'success' }}
     uses: ./.github/workflows/publish_web_archive.yml
     secrets: inherit

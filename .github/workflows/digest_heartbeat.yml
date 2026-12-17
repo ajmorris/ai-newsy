@@ -68,9 +68,13 @@ jobs:
           api_key = os.environ.get("RESEND_API_KEY", "").strip()
           sender = os.environ.get("EMAIL_FROM", "").strip()
           if not recipient or not api_key or not sender:
-              raise SystemExit(
-                  "Set HEARTBEAT_EMAIL (repository variable) plus RESEND_API_KEY and EMAIL_FROM"
+              # Keep the check-send failure as the signal; missing alert config
+              # should not hide the missed-send root cause.
+              print(
+                  "Skipping alert email: set HEARTBEAT_EMAIL (repository variable) "
+                  "plus RESEND_API_KEY and EMAIL_FROM"
               )
+              raise SystemExit(0)
           body = json.dumps(
               {
                   "from": f"AI Newsy <{sender}>",
