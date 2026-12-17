@@ -116,11 +116,24 @@ class WorkflowScheduleWiringTests(unittest.TestCase):
         self.assertIn("0 12 * * *", pipeline)
         self.assertIn("--local-hour 7", pipeline)
         self.assertIn("run_prep", pipeline)
+        # Scheduled assemble must not put skipped prep jobs in send's needs graph.
+        self.assertIn("finalize-after-prep:", pipeline)
+        self.assertIn("send-after-prep:", pipeline)
+        self.assertRegex(
+            pipeline,
+            r"send:\n(?:.*\n)*?    if: \$\{\{ always\(\) && needs\.finalize\.result == 'success' \}\}",
+        )
+        # Morning finalize depends only on decide (not prep).
+        self.assertRegex(
+            pipeline,
+            r"  finalize:\n    needs: \[decide\]\n",
+        )
 
         heartbeat = (workflows / "digest_heartbeat.yml").read_text(encoding="utf-8")
         self.assertIn("0 12 * * *", heartbeat)
         self.assertIn("0 13 * * *", heartbeat)
         self.assertIn("--local-hour 8", heartbeat)
+        self.assertIn("Skipping alert email", heartbeat)
 
 
 if __name__ == "__main__":
