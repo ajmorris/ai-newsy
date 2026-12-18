@@ -2,62 +2,152 @@
   "schema_version": "digest-json-v1",
   "digest_date": "2026-12-18",
   "issue_id": "20261218",
-  "subject_line": "ISSUE 61218 · 3 STORIES · 11 MIN READ",
+  "subject_line": "ISSUE 61218 · 11 STORIES · 11 MIN READ",
   "intro": "AI is getting a lot more talkative — Anthropic just gave Claude a voice, rolling out dictation, live translation in 50+ languages, and the ability to kick off real work from a spoken command. Meanwhile, the AI hardware world is heating up on two very different fronts: a Senate committee is threatening subpoenas over alleged Nvidia chip smuggling to China, and scrappy startup Pocket is racing toward a $200M run rate with a credit-card-sized recorder that's about to get a lot smarter. It's a big day across the stack — let's get into it.",
-  "article_count": 3,
+  "article_count": 11,
   "stories": [
     {
-      "id": 11990,
-      "source": "TechCrunch AI",
-      "title": "Anthropic adds voice-triggered tasks, dictation, and live translation to Claude",
-      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+      "id": 12013,
+      "source": "Harvard Business Review",
+      "title": "Lumen Technologies CEO discusses reinventing communications infrastructure for the AI era",
+      "url": "/podcast/2026/12/innovation-summit-2026-lumen-technologies-kate-johnson-on-reinventing-infrastructure-for-the-ai-era",
       "topic": "Industry",
       "category": "Business, Deals & Funding",
-      "summary": "Anthropic announced new voice capabilities for Claude including voice-triggered tasks (making presentations, writing documents, updating spreadsheets), a Quick Write dictation feature that drafts appropriately toned messages, and Live Translate for real-time bilingual conversations in 50+ languages on mobile. Anthropic says no audio is stored, no screenshots are taken without permission, and data isn't used for training. Dictation is available on all plans; task triggers require Pro or higher.",
-      "opinion": "Anthropic is pushing Claude beyond text chat toward an always-available voice assistant layer, competing directly with Siri and Google Assistant while emphasizing privacy guarantees those rivals can't match.",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/Claude_Voice_Work.jpeg?resize=1200,675",
-      "published_at": "2026-12-17T18:00:08+00:00",
-      "fetched_at": "2026-12-17T18:44:04.12385+00:00",
-      "cluster": {
-        "sources": [
-          {
-            "id": 11990,
-            "source": "TechCrunch AI",
-            "title": "Claude will now let you trigger tasks and write emails by voice",
-            "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/"
-          }
-        ],
-        "badge_count": 1,
-        "conflicts": [],
-        "is_update": true,
-        "reason": "Covers the same Anthropic Claude voice/dictation launch as yesterday:8, with additional detail on voice-triggered tasks and Live Translate."
-      }
+      "summary": "A podcast conversation with Lumen Technologies CEO Kate Johnson about how the company is reinventing its communications infrastructure for the AI era, focusing on digital transformation while prioritizing people and culture.",
+      "opinion": "A CEO interview about broad corporate strategy — light on specifics and reads more like a brand exercise than news.",
+      "image_url": "",
+      "published_at": "2026-12-17T12:03:20+00:00",
+      "fetched_at": "2026-12-17T18:44:14.625737+00:00"
     },
     {
-      "id": 11991,
-      "source": "TechCrunch AI",
-      "title": "Senate committee demands Nvidia board testify on AI chip smuggling to China",
-      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+      "id": 12035,
+      "source": "Partnership on AI",
+      "title": "Partnership on AI argues 2027 must be the year to act on AI safety governance",
+      "url": "https://partnershiponai.org/2026-made-the-irrefutable-case-for-ai-safety-2027-must-be-the-year-to-act-on-it/",
       "topic": "Industry",
       "category": "Business, Deals & Funding",
-      "summary": "The Senate Banking Committee, led by Senators Tim Scott and Elizabeth Warren, has requested that Nvidia Chairman Harvey Jones and three board members testify publicly in January about allegations that Nvidia's advanced AI chips were smuggled into China, circumventing US export controls. Subpoenas have been threatened if they decline. The investigation involves evidence that Nvidia customers diverted chips to China, complicated by CEO Jensen Huang's personal relationship with the CEO of Megaspeed, a company implicated in the diversions.",
-      "opinion": "Bipartisan congressional pressure on Nvidia signals that chip export enforcement is becoming a first-order political issue, and board-level accountability for supply chain leakage could reshape how AI hardware companies police their distribution channels.",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308080376.jpg?w=1024",
-      "published_at": "2026-12-17T17:42:57+00:00",
-      "fetched_at": "2026-12-17T18:44:04.31955+00:00"
+      "summary": "PAI's Rebecca Finlay reflects on 2026 as pivotal for AI safety, arguing that policy debates focused too narrowly on national security threats from advanced models while broader societal impacts were neglected. She identifies four priorities for 2027: boards and investors must govern AI risk, trust must be built across the AI value chain, worker and community wellbeing must be central to policy, and civil society needs greater inclusion in governance decisions.",
+      "opinion": "A substantive governance roadmap that goes beyond the usual 'AI safety matters' platitudes, though its effectiveness depends on whether industry actually adopts the frameworks PAI is pushing.",
+      "image_url": "https://partnershiponai.org/wp-content/uploads/2026/12/ABP_20261026_2555_websize.jpg",
+      "published_at": "2026-12-17T20:29:07+00:00",
+      "fetched_at": "2026-12-18T02:07:22.523217+00:00"
     },
     {
-      "id": 11992,
-      "source": "TechCrunch AI",
-      "title": "Pocket hits 600K devices sold and $200M annualized revenue, plans agentic work automation product",
-      "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+      "id": 12034,
+      "source": "Pew Research Center",
+      "title": "Pew Research Center year-end newsletter covers TikTok's $2B fine, Google's $1B FTC settlement, and shifting news consumption",
+      "url": "https://www.pewresearch.org/newsletter/campaign/the-briefing-12-17-2026/",
       "topic": "Industry",
       "category": "Business, Deals & Funding",
-      "summary": "Y Combinator-backed hardware startup Pocket has sold over 600,000 of its credit-card-style recording devices, nearly five times the number reported in June. Annualized run-rate revenue has doubled to $200 million, with software making up 30-40%. Over 1,000 teams use its team plan. At CES, Pocket will unveil an agentic product that automatically suggests actions from meeting notes, such as drafting emails, triaging Slack messages, and managing schedules. An enterprise product is planned for next year.",
-      "opinion": "Pocket's pivot from passive transcription to proactive agentic automation mirrors the broader industry bet that the real value in AI assistants lies in action, not just capture — though convincing enterprises to let a device-born startup manage their workflows is a different challenge than selling hardware.",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2026/06/Pocket-gadget.jpg?resize=1200,675",
-      "published_at": "2026-12-17T17:00:00+00:00",
-      "fetched_at": "2026-12-17T18:44:04.44098+00:00"
+      "summary": "Pew's final 2026 newsletter covers several media stories: TikTok's $2 billion European fine for addictive design, Google's $1 billion FTC settlement, Meta's nearly $300 million French fine, a New York Times AI content licensing deal with Google, and the UK's new BBC funding model. It also notes that 82% of U.S. adults value authenticity in news providers and that people increasingly consume news without knowing its source.",
+      "opinion": "A roundup rather than a single story, but the regulatory fines and the AI licensing deal are individually significant. The finding about news-source blindness is a quietly alarming trend for journalism.",
+      "image_url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2023/07/briefing_featured_image_2-1.png?w=1200&h=628&crop=1",
+      "published_at": "2026-12-17T21:30:39+00:00",
+      "fetched_at": "2026-12-18T02:07:21.995482+00:00"
+    },
+    {
+      "id": 12018,
+      "source": "TechCrunch AI",
+      "title": "Mira Murati's Thinking Machines Lab launches real-time AI model Inkling Interaction in limited preview",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Thinking Machines Lab, founded by former OpenAI interim CEO Mira Murati, launched a limited public preview of Inkling Interaction, a real-time voice, video, and screen-sharing AI model. It can listen and talk simultaneously, contextually decide whether to interject, and delegate harder tasks to background agents mid-conversation. The model has grown to approximately 410 billion parameters. A free web demo is available to U.S. users. The company is reportedly raising at around $40 billion valuation. By TML's own benchmarks, it narrowly edges Google's Gemini 4 Live on a speech-to-speech index (86.9 vs 86.6) but has slower initial response time.",
+      "opinion": "A serious entry into the real-time multimodal AI space from a credible team. The ability to delegate to background agents mid-conversation is a genuinely differentiated feature, though self-reported benchmarks and a $40B valuation warrant skepticism.",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-1730510668.jpg?resize=1200,800",
+      "published_at": "2026-12-18T01:32:25+00:00",
+      "fetched_at": "2026-12-18T02:07:13.838631+00:00"
+    },
+    {
+      "id": 12025,
+      "source": "The Verge AI",
+      "title": "Meta's Louisiana AI data center becomes first test case for new federal permitting law",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Meta's planned AI data center in rural Louisiana requires seven new gas-fired power plants built by local utility Entergy. The Louisiana Public Service Commission approved this despite concerns it violates the newly signed Bipartisan American Affordability and Jobs Act (BAAJA), which requires data centers to bear the costs of energy infrastructure built specifically to serve them rather than passing costs to residential customers. The Sierra Club has called the approval 'unlawful,' making this an early test case for the legislation.",
+      "opinion": "A consequential early test of whether the new permitting law has teeth. If the approval stands, the BAAJA provision protecting ratepayers from subsidizing Big Tech infrastructure could be effectively gutted before it's ever enforced.",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "published_at": "2026-12-18T02:01:55+00:00",
+      "fetched_at": "2026-12-18T02:07:15.846273+00:00"
+    },
+    {
+      "id": 12036,
+      "source": "Partnership on AI",
+      "title": "Partnership on AI releases guidance establishing 14 norms for chatbot responses to suicide and self-harm",
+      "url": "https://partnershiponai.org/a-preview-of-pais-guidance-on-ai-chatbots-and-suicide-self-harm-and-mental-health-crisis-prevention/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Partnership on AI released a preview of its Guidance on AI Chatbots and Suicide, Self-Harm, and Crisis Prevention, establishing 14 norms organized around three principles: Do No Harm, Provide Support, and Connect to People. The guidance was motivated by findings that while 99.7% of chatbot first responses to suicidal disclosures refer users to crisis lines, safety measures often degrade over ongoing interactions and lack clinical validation.",
+      "opinion": "The finding that safety measures degrade over sustained conversation is the most important detail here — it suggests current safeguards are superficial rather than robust, and the 99.7% first-response stat is misleadingly reassuring.",
+      "image_url": "https://partnershiponai.org/wp-content/uploads/2026/12/suicide-chatbot-guidance-1800x832-1.webp",
+      "published_at": "2026-12-17T19:11:31+00:00",
+      "fetched_at": "2026-12-18T02:07:22.629621+00:00"
+    },
+    {
+      "id": 12017,
+      "source": "Pew Research Center",
+      "title": "Pew finds share of stay-at-home moms stable at 22% since 1990, stay-at-home dads remain at roughly 1%",
+      "url": "https://www.pewresearch.org/newsletter/social-and-demographic-trends/sdt-december-2026-newsletter/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "A Pew Research Center report finds about 1 in 5 U.S. mothers living with a partner are stay-at-home moms, a share stable at 22% since 1990. Mothers with lower household incomes, less education, or very young children are more likely to stay home — 34% with a high school diploma or less versus 15% with a bachelor's or more. About 1% of fathers are stay-at-home dads, and 46% of stay-at-home moms live in lower-income households.",
+      "opinion": "The stability of the 22% figure since 1990 is the real story — it suggests structural economic and social forces that have barely budged despite decades of cultural change around parenting and gender roles.",
+      "image_url": "",
+      "published_at": "2026-12-17T15:57:56+00:00",
+      "fetched_at": "2026-12-17T18:44:16.477059+00:00"
+    },
+    {
+      "id": 12019,
+      "source": "TechCrunch AI",
+      "title": "Indian deep tech startup Copperhead relocates to U.S. as local VC funding for early-stage deep tech collapses",
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Copperhead, a Bengaluru-based startup developing AI tools for circuit board design, is relocating to the U.S. after failing to raise capital from 38 Indian VC firms. This reflects a broader trend: first-time-funded Indian deep tech startups fell 53% to 84 in 2026, even as overall deep tech funding grew 38% to a record $3.1 billion — indicating extreme concentration among a few large rounds. Industry observers attribute the gap to Indian VCs' focus on consumer internet and software.",
+      "opinion": "The 53% drop in first-time funded deep tech startups alongside a 38% rise in total funding paints a stark picture of winner-take-all dynamics that could hollow out India's deep tech pipeline even as the sector's total dollars grow.",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/10/AI-agents.jpg?resize=1200,675",
+      "published_at": "2026-12-18T01:02:00+00:00",
+      "fetched_at": "2026-12-18T02:07:13.985319+00:00"
+    },
+    {
+      "id": 12026,
+      "source": "The Verge AI",
+      "title": "Commerce Secretary Lutnick faces bipartisan fury over failure to prevent Nvidia chip smuggling to China",
+      "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Commerce Secretary Howard Lutnick faced intense bipartisan criticism during a three-hour Senate hearing over his agency's failure to prevent smuggling of advanced Nvidia AI chips into China. The hearing is tied to a broader scandal involving Nvidia CEO Jensen Huang, who admitted to an affair with Alice Huang, a woman suspected of ties to chip smuggling and Chinese intelligence. Lutnick's Commerce Department is investigating Alice Huang's former company Megaspeed, recently named in an indictment alleging diversion of restricted chips to China. Senators accused Lutnick of delayed enforcement, including failure to place Megaspeed on an export restriction list sooner.",
+      "opinion": "The convergence of personal scandal, national security failure, and bipartisan congressional anger makes this politically explosive. The hearing suggests export controls have been enforced far more weakly than publicly represented.",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309648226.jpg?quality=90&strip=all&crop=0%2C10.737892056687%2C100%2C78.524215886627&w=1200",
+      "published_at": "2026-12-17T21:56:23+00:00",
+      "fetched_at": "2026-12-18T02:07:15.917304+00:00"
+    },
+    {
+      "id": 12021,
+      "source": "TechCrunch AI",
+      "title": "Mercor acknowledges security incident that led Google, OpenAI, and Anthropic to pause projects",
+      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "AI data-labeling startup Mercor publicly acknowledged a late November security incident that led customers — reportedly including Google, OpenAI, and Anthropic — to temporarily pause projects. CEO Brendan Foody said the incident was contained within 24 hours and affected 'limited parts' of infrastructure, though the company declined to specify what data was compromised. Separately, an anonymous account that accused Mercor of helping Chinese AI labs distill U.S. models retracted its claims, admitting to being a competitor's employee. Mercor is proceeding with ending sales to China, which represented less than 1% of revenue.",
+      "opinion": "A security incident at a company sitting between major AI labs and their training data is a supply chain risk worth watching. The competitor-employee disinformation subplot is a reminder of how charged the U.S.-China AI competition has become.",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/mercor.jpg?resize=1200,800",
+      "published_at": "2026-12-17T20:58:38+00:00",
+      "fetched_at": "2026-12-18T02:07:14.193673+00:00"
+    },
+    {
+      "id": 12027,
+      "source": "The Verge AI",
+      "title": "OpenAI's GPT-6.3 Astra goes viral for apparent surveillance capabilities including lip-reading and PIN guessing",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "OpenAI's newly released GPT-6.3 Astra model has gone viral on social media for apparent surveillance-like capabilities. Users have posted clips claiming the model can read lips from video footage, guess PINs and passwords from obscured video, reconstruct shredded documents, decipher handwriting from watching pen movements, and eavesdrop on conversations. However, The Verge notes many viral clips are of unclear origin and questionable veracity. When The Verge attempted to replicate the claimed feats, results were mixed.",
+      "opinion": "Whether or not every viral claim holds up, the direction of travel is clear: multimodal AI models are acquiring capabilities that feel invasive at a pace that outstrips any governance framework. The mixed replication results suggest the hype may be ahead of reality — but not by much.",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ASTRA_LIP_READ.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "published_at": "2026-12-17T18:53:08+00:00",
+      "fetched_at": "2026-12-18T02:07:16.021075+00:00"
     }
   ],
   "sections": [
@@ -65,103 +155,629 @@
       "name": "Business, Deals & Funding",
       "articles": [
         {
-          "id": 11990,
-          "source": "TechCrunch AI",
-          "title": "Anthropic adds voice-triggered tasks, dictation, and live translation to Claude",
-          "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+          "id": 12013,
+          "source": "Harvard Business Review",
+          "title": "Lumen Technologies CEO discusses reinventing communications infrastructure for the AI era",
+          "url": "/podcast/2026/12/innovation-summit-2026-lumen-technologies-kate-johnson-on-reinventing-infrastructure-for-the-ai-era",
           "topic": "Industry",
           "category": "Business, Deals & Funding",
-          "summary": "Anthropic announced new voice capabilities for Claude including voice-triggered tasks (making presentations, writing documents, updating spreadsheets), a Quick Write dictation feature that drafts appropriately toned messages, and Live Translate for real-time bilingual conversations in 50+ languages on mobile. Anthropic says no audio is stored, no screenshots are taken without permission, and data isn't used for training. Dictation is available on all plans; task triggers require Pro or higher.",
-          "opinion": "Anthropic is pushing Claude beyond text chat toward an always-available voice assistant layer, competing directly with Siri and Google Assistant while emphasizing privacy guarantees those rivals can't match.",
-          "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/Claude_Voice_Work.jpeg?resize=1200,675",
-          "published_at": "2026-12-17T18:00:08+00:00",
-          "fetched_at": "2026-12-17T18:44:04.12385+00:00",
-          "cluster": {
-            "sources": [
-              {
-                "id": 11990,
-                "source": "TechCrunch AI",
-                "title": "Claude will now let you trigger tasks and write emails by voice",
-                "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/"
-              }
-            ],
-            "badge_count": 1,
-            "conflicts": [],
-            "is_update": true,
-            "reason": "Covers the same Anthropic Claude voice/dictation launch as yesterday:8, with additional detail on voice-triggered tasks and Live Translate."
-          }
+          "summary": "A podcast conversation with Lumen Technologies CEO Kate Johnson about how the company is reinventing its communications infrastructure for the AI era, focusing on digital transformation while prioritizing people and culture.",
+          "opinion": "A CEO interview about broad corporate strategy — light on specifics and reads more like a brand exercise than news.",
+          "image_url": "",
+          "published_at": "2026-12-17T12:03:20+00:00",
+          "fetched_at": "2026-12-17T18:44:14.625737+00:00"
         },
         {
-          "id": 11991,
-          "source": "TechCrunch AI",
-          "title": "Senate committee demands Nvidia board testify on AI chip smuggling to China",
-          "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+          "id": 12035,
+          "source": "Partnership on AI",
+          "title": "Partnership on AI argues 2027 must be the year to act on AI safety governance",
+          "url": "https://partnershiponai.org/2026-made-the-irrefutable-case-for-ai-safety-2027-must-be-the-year-to-act-on-it/",
           "topic": "Industry",
           "category": "Business, Deals & Funding",
-          "summary": "The Senate Banking Committee, led by Senators Tim Scott and Elizabeth Warren, has requested that Nvidia Chairman Harvey Jones and three board members testify publicly in January about allegations that Nvidia's advanced AI chips were smuggled into China, circumventing US export controls. Subpoenas have been threatened if they decline. The investigation involves evidence that Nvidia customers diverted chips to China, complicated by CEO Jensen Huang's personal relationship with the CEO of Megaspeed, a company implicated in the diversions.",
-          "opinion": "Bipartisan congressional pressure on Nvidia signals that chip export enforcement is becoming a first-order political issue, and board-level accountability for supply chain leakage could reshape how AI hardware companies police their distribution channels.",
-          "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308080376.jpg?w=1024",
-          "published_at": "2026-12-17T17:42:57+00:00",
-          "fetched_at": "2026-12-17T18:44:04.31955+00:00"
+          "summary": "PAI's Rebecca Finlay reflects on 2026 as pivotal for AI safety, arguing that policy debates focused too narrowly on national security threats from advanced models while broader societal impacts were neglected. She identifies four priorities for 2027: boards and investors must govern AI risk, trust must be built across the AI value chain, worker and community wellbeing must be central to policy, and civil society needs greater inclusion in governance decisions.",
+          "opinion": "A substantive governance roadmap that goes beyond the usual 'AI safety matters' platitudes, though its effectiveness depends on whether industry actually adopts the frameworks PAI is pushing.",
+          "image_url": "https://partnershiponai.org/wp-content/uploads/2026/12/ABP_20261026_2555_websize.jpg",
+          "published_at": "2026-12-17T20:29:07+00:00",
+          "fetched_at": "2026-12-18T02:07:22.523217+00:00"
         },
         {
-          "id": 11992,
-          "source": "TechCrunch AI",
-          "title": "Pocket hits 600K devices sold and $200M annualized revenue, plans agentic work automation product",
-          "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+          "id": 12034,
+          "source": "Pew Research Center",
+          "title": "Pew Research Center year-end newsletter covers TikTok's $2B fine, Google's $1B FTC settlement, and shifting news consumption",
+          "url": "https://www.pewresearch.org/newsletter/campaign/the-briefing-12-17-2026/",
           "topic": "Industry",
           "category": "Business, Deals & Funding",
-          "summary": "Y Combinator-backed hardware startup Pocket has sold over 600,000 of its credit-card-style recording devices, nearly five times the number reported in June. Annualized run-rate revenue has doubled to $200 million, with software making up 30-40%. Over 1,000 teams use its team plan. At CES, Pocket will unveil an agentic product that automatically suggests actions from meeting notes, such as drafting emails, triaging Slack messages, and managing schedules. An enterprise product is planned for next year.",
-          "opinion": "Pocket's pivot from passive transcription to proactive agentic automation mirrors the broader industry bet that the real value in AI assistants lies in action, not just capture — though convincing enterprises to let a device-born startup manage their workflows is a different challenge than selling hardware.",
-          "image_url": "https://techcrunch.com/wp-content/uploads/2026/06/Pocket-gadget.jpg?resize=1200,675",
-          "published_at": "2026-12-17T17:00:00+00:00",
-          "fetched_at": "2026-12-17T18:44:04.44098+00:00"
+          "summary": "Pew's final 2026 newsletter covers several media stories: TikTok's $2 billion European fine for addictive design, Google's $1 billion FTC settlement, Meta's nearly $300 million French fine, a New York Times AI content licensing deal with Google, and the UK's new BBC funding model. It also notes that 82% of U.S. adults value authenticity in news providers and that people increasingly consume news without knowing its source.",
+          "opinion": "A roundup rather than a single story, but the regulatory fines and the AI licensing deal are individually significant. The finding about news-source blindness is a quietly alarming trend for journalism.",
+          "image_url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2023/07/briefing_featured_image_2-1.png?w=1200&h=628&crop=1",
+          "published_at": "2026-12-17T21:30:39+00:00",
+          "fetched_at": "2026-12-18T02:07:21.995482+00:00"
+        },
+        {
+          "id": 12018,
+          "source": "TechCrunch AI",
+          "title": "Mira Murati's Thinking Machines Lab launches real-time AI model Inkling Interaction in limited preview",
+          "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Thinking Machines Lab, founded by former OpenAI interim CEO Mira Murati, launched a limited public preview of Inkling Interaction, a real-time voice, video, and screen-sharing AI model. It can listen and talk simultaneously, contextually decide whether to interject, and delegate harder tasks to background agents mid-conversation. The model has grown to approximately 410 billion parameters. A free web demo is available to U.S. users. The company is reportedly raising at around $40 billion valuation. By TML's own benchmarks, it narrowly edges Google's Gemini 4 Live on a speech-to-speech index (86.9 vs 86.6) but has slower initial response time.",
+          "opinion": "A serious entry into the real-time multimodal AI space from a credible team. The ability to delegate to background agents mid-conversation is a genuinely differentiated feature, though self-reported benchmarks and a $40B valuation warrant skepticism.",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-1730510668.jpg?resize=1200,800",
+          "published_at": "2026-12-18T01:32:25+00:00",
+          "fetched_at": "2026-12-18T02:07:13.838631+00:00"
+        },
+        {
+          "id": 12025,
+          "source": "The Verge AI",
+          "title": "Meta's Louisiana AI data center becomes first test case for new federal permitting law",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Meta's planned AI data center in rural Louisiana requires seven new gas-fired power plants built by local utility Entergy. The Louisiana Public Service Commission approved this despite concerns it violates the newly signed Bipartisan American Affordability and Jobs Act (BAAJA), which requires data centers to bear the costs of energy infrastructure built specifically to serve them rather than passing costs to residential customers. The Sierra Club has called the approval 'unlawful,' making this an early test case for the legislation.",
+          "opinion": "A consequential early test of whether the new permitting law has teeth. If the approval stands, the BAAJA provision protecting ratepayers from subsidizing Big Tech infrastructure could be effectively gutted before it's ever enforced.",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+          "published_at": "2026-12-18T02:01:55+00:00",
+          "fetched_at": "2026-12-18T02:07:15.846273+00:00"
+        },
+        {
+          "id": 12036,
+          "source": "Partnership on AI",
+          "title": "Partnership on AI releases guidance establishing 14 norms for chatbot responses to suicide and self-harm",
+          "url": "https://partnershiponai.org/a-preview-of-pais-guidance-on-ai-chatbots-and-suicide-self-harm-and-mental-health-crisis-prevention/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Partnership on AI released a preview of its Guidance on AI Chatbots and Suicide, Self-Harm, and Crisis Prevention, establishing 14 norms organized around three principles: Do No Harm, Provide Support, and Connect to People. The guidance was motivated by findings that while 99.7% of chatbot first responses to suicidal disclosures refer users to crisis lines, safety measures often degrade over ongoing interactions and lack clinical validation.",
+          "opinion": "The finding that safety measures degrade over sustained conversation is the most important detail here — it suggests current safeguards are superficial rather than robust, and the 99.7% first-response stat is misleadingly reassuring.",
+          "image_url": "https://partnershiponai.org/wp-content/uploads/2026/12/suicide-chatbot-guidance-1800x832-1.webp",
+          "published_at": "2026-12-17T19:11:31+00:00",
+          "fetched_at": "2026-12-18T02:07:22.629621+00:00"
+        },
+        {
+          "id": 12017,
+          "source": "Pew Research Center",
+          "title": "Pew finds share of stay-at-home moms stable at 22% since 1990, stay-at-home dads remain at roughly 1%",
+          "url": "https://www.pewresearch.org/newsletter/social-and-demographic-trends/sdt-december-2026-newsletter/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "A Pew Research Center report finds about 1 in 5 U.S. mothers living with a partner are stay-at-home moms, a share stable at 22% since 1990. Mothers with lower household incomes, less education, or very young children are more likely to stay home — 34% with a high school diploma or less versus 15% with a bachelor's or more. About 1% of fathers are stay-at-home dads, and 46% of stay-at-home moms live in lower-income households.",
+          "opinion": "The stability of the 22% figure since 1990 is the real story — it suggests structural economic and social forces that have barely budged despite decades of cultural change around parenting and gender roles.",
+          "image_url": "",
+          "published_at": "2026-12-17T15:57:56+00:00",
+          "fetched_at": "2026-12-17T18:44:16.477059+00:00"
+        },
+        {
+          "id": 12019,
+          "source": "TechCrunch AI",
+          "title": "Indian deep tech startup Copperhead relocates to U.S. as local VC funding for early-stage deep tech collapses",
+          "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Copperhead, a Bengaluru-based startup developing AI tools for circuit board design, is relocating to the U.S. after failing to raise capital from 38 Indian VC firms. This reflects a broader trend: first-time-funded Indian deep tech startups fell 53% to 84 in 2026, even as overall deep tech funding grew 38% to a record $3.1 billion — indicating extreme concentration among a few large rounds. Industry observers attribute the gap to Indian VCs' focus on consumer internet and software.",
+          "opinion": "The 53% drop in first-time funded deep tech startups alongside a 38% rise in total funding paints a stark picture of winner-take-all dynamics that could hollow out India's deep tech pipeline even as the sector's total dollars grow.",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2026/10/AI-agents.jpg?resize=1200,675",
+          "published_at": "2026-12-18T01:02:00+00:00",
+          "fetched_at": "2026-12-18T02:07:13.985319+00:00"
+        },
+        {
+          "id": 12026,
+          "source": "The Verge AI",
+          "title": "Commerce Secretary Lutnick faces bipartisan fury over failure to prevent Nvidia chip smuggling to China",
+          "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Commerce Secretary Howard Lutnick faced intense bipartisan criticism during a three-hour Senate hearing over his agency's failure to prevent smuggling of advanced Nvidia AI chips into China. The hearing is tied to a broader scandal involving Nvidia CEO Jensen Huang, who admitted to an affair with Alice Huang, a woman suspected of ties to chip smuggling and Chinese intelligence. Lutnick's Commerce Department is investigating Alice Huang's former company Megaspeed, recently named in an indictment alleging diversion of restricted chips to China. Senators accused Lutnick of delayed enforcement, including failure to place Megaspeed on an export restriction list sooner.",
+          "opinion": "The convergence of personal scandal, national security failure, and bipartisan congressional anger makes this politically explosive. The hearing suggests export controls have been enforced far more weakly than publicly represented.",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309648226.jpg?quality=90&strip=all&crop=0%2C10.737892056687%2C100%2C78.524215886627&w=1200",
+          "published_at": "2026-12-17T21:56:23+00:00",
+          "fetched_at": "2026-12-18T02:07:15.917304+00:00"
+        },
+        {
+          "id": 12021,
+          "source": "TechCrunch AI",
+          "title": "Mercor acknowledges security incident that led Google, OpenAI, and Anthropic to pause projects",
+          "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "AI data-labeling startup Mercor publicly acknowledged a late November security incident that led customers — reportedly including Google, OpenAI, and Anthropic — to temporarily pause projects. CEO Brendan Foody said the incident was contained within 24 hours and affected 'limited parts' of infrastructure, though the company declined to specify what data was compromised. Separately, an anonymous account that accused Mercor of helping Chinese AI labs distill U.S. models retracted its claims, admitting to being a competitor's employee. Mercor is proceeding with ending sales to China, which represented less than 1% of revenue.",
+          "opinion": "A security incident at a company sitting between major AI labs and their training data is a supply chain risk worth watching. The competitor-employee disinformation subplot is a reminder of how charged the U.S.-China AI competition has become.",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/mercor.jpg?resize=1200,800",
+          "published_at": "2026-12-17T20:58:38+00:00",
+          "fetched_at": "2026-12-18T02:07:14.193673+00:00"
+        },
+        {
+          "id": 12027,
+          "source": "The Verge AI",
+          "title": "OpenAI's GPT-6.3 Astra goes viral for apparent surveillance capabilities including lip-reading and PIN guessing",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "OpenAI's newly released GPT-6.3 Astra model has gone viral on social media for apparent surveillance-like capabilities. Users have posted clips claiming the model can read lips from video footage, guess PINs and passwords from obscured video, reconstruct shredded documents, decipher handwriting from watching pen movements, and eavesdrop on conversations. However, The Verge notes many viral clips are of unclear origin and questionable veracity. When The Verge attempted to replicate the claimed feats, results were mixed.",
+          "opinion": "Whether or not every viral claim holds up, the direction of travel is clear: multimodal AI models are acquiring capabilities that feel invasive at a pace that outstrips any governance framework. The mixed replication results suggest the hype may be ahead of reality — but not by much.",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ASTRA_LIP_READ.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+          "published_at": "2026-12-17T18:53:08+00:00",
+          "fetched_at": "2026-12-18T02:07:16.021075+00:00"
         }
       ]
     }
   ],
-  "tweet_headlines": [],
-  "community_headlines": [],
-  "dev_headlines": [
+  "tweet_headlines": [
     {
-      "headline": "__v2.1.349__",
-      "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21349",
-      "tag": "Release",
-      "source": "Claude Code Changelog"
+      "url": "https://x.com/suraj_sharma14/status/2133540219450233103",
+      "author": "suraj_sharma14",
+      "headline": "@suraj_sharma14's __Python-to-deployed-agent curriculum__ calls out CS50P, Karpathy's LLM intro, and evals as the five essential steps before getting paid to build.",
+      "tweet_id": "43a1eba9-b6bc-8166-b14e-d521dcab42d4",
+      "source_text": "I'M F*CKING BEGGING YOU, MAN:\n\n- Learn Python and APIs\n- Understand how LLMs actually work\n- Build your first AI agent\n- Connect it to real tools with MCP\n- Learn evals before everyone else\n- Get paid to build agents for companies\n- Automate the boring half of your job\n- Ship your own AI product\n- Work from wherever you want\n\nHere's EXACTLY how to do the first five:\n\n1.) LEARN PYTHON AND APIS (3-4 WEEKS)\n\nDo CS50P from Harvard. It's free.\n\nLearn functions, JSON, async and how to call an API with requests.\n\nGet an API key from OpenAI or Anthropic and make your first call from the terminal.\n\n2.) UNDERSTAND HOW LLMS WORK (ONE WEEKEND)\n\nWatch Andrej Karpathy's \"Intro to Large Language Models\" on YouTube.\n\nLearn tokens, context windows, temperature and why models hallucinate.\n\nYou don't need the math yet. You need to know why it breaks.\n\n3.) BUILD YOUR FIRST AGENT (2-3 WEEKS)\n\nRead Anthropic's \"Building Effective Agents\". It's the best free guide out there.\n\nDo the free Hugging Face Agents Course.\n\nBuild one agent that does one real task end to end. Research, triage email, book a meeting, anything.\n\nPut it on GitHub with a demo video. This becomes your CV.\n\n4.) CONNECT IT TO REAL TOOLS (1-2 WEEKS)\n\nLearn tool calling first. Then read the MCP docs at modelcontextprotocol{dot}io.\n\nBuild your own MCP server for an app you use every day.\n\nAgents that can't touch real tools are just chatbots.\n\n5.) LEARN EVALS BEFORE EVERYONE ELSE\n\nRead Hamel Husain's blog posts on evals.\n\nWrite 50 test cases for your agent. Run them every time you change a prompt.\n\nLog every run. Find where it fails. Fix it. Repeat.\n\nEvery company wants AI agents. Almost nobody can prove theirs actually work.\n\nThe other goals never needed a guide, because everyone already knows they want them.\n\nAI doesn't care where you went to college. It cares whether you can ship something that works.\n\nLOCK IN.",
+      "created_time": "2026-12-18T02:42:00.000Z",
+      "canonical_url": "https://twitter.com/suraj_sharma14/status/2133540219450233103",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/jamisafari/status/2133575504435597540",
+      "author": "jamisafari",
+      "headline": "A Firecrawl workflow inside Claude or ChatGPT __finds matching roles, the hiring manager, and drafts the DM__ — all from a pasted resume.",
+      "tweet_id": "43a1eba9-b6bc-81b4-8337-c723503745cd",
+      "source_text": "how to DM the hiring manager:\n\nfirecrawl's free job search inside claude or chatgpt. paste your resume, it finds roles that fit, then the hiring manager, what they've posted lately, and drafts the dm for you\n\nhttps://t.co/PnwUlFbFSw https://t.co/TkQ6LA1MCi",
+      "created_time": "2026-12-18T02:37:00.000Z",
+      "canonical_url": "https://twitter.com/jamisafari/status/2133575504435597540",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/heyankitt/status/2133438511185645728",
+      "author": "heyankitt",
+      "headline": "__Three retry layers can silently turn one click into 27 database calls__ — a 9-page distributed systems guide worth reading before your next interview.",
+      "tweet_id": "43a1eba9-b6bc-814c-b8a9-f1325f12278b",
+      "source_text": "three layers that retry three times turn one click into 27 database calls. \n\ndistributed systems in 9 pages, before your next interview https://t.co/hsLPMfzkmm",
+      "created_time": "2026-12-18T02:37:00.000Z",
+      "canonical_url": "https://twitter.com/heyankitt/status/2133438511185645728",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/xjli1972/status/2133675845810303242",
+      "author": "xjli1972",
+      "headline": "With 100K LinkedIn impressions, this self-taught deep-dive on __evals for AI engineering__ covers LLM-as-judge, agent evaluation, and CI hill-climbing.",
+      "tweet_id": "43a1eba9-b6bc-81be-a1c9-d6e7c2a741b7",
+      "source_text": "My LinkedIn post about \"Evals for AI Engineering\" got more than 100K impressions (https://t.co/EgCeZ7O83Q). That's a strong signal showing the broad general interest in LLM Evals.\n\nWith the release of top three performing large language models, Claude Fable 5.2, GPT-6.3 Astra, and Gemini 4 Neon, coding becomes much cheaper, faster and easier.  Evals are becoming the new moat.\n\nRecently, I created this self-learning article to help myself gain deeper understanding of the latest LLM Eval theory and practice. It covers the following topics:\n\n1. the evaluation mindset\n2. error analysis and human labels\n3. LLM-as-judge\n4. the statistics of evals\n5. agent architecture and agent evaluation\n6. CI, monitoring and hill-climbing\n7. the ML and LLM theory behind evals\n8. reference designs for an eval platform and a judge service\n9. the release gate plus six shorter designs\n10. running an eval program, trends, and further reading\n\nYou can read it from the links below:\n\nLeading AI Evaluation: A Field Guide to LLM and Agent Evaluation\nChapter 1 - https://t.co/eM9P9XYb3w\nFull Article - https://t.co/TfnJmkxxzE",
+      "created_time": "2026-12-18T02:32:00.000Z",
+      "canonical_url": "https://twitter.com/xjli1972/status/2133675845810303242",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/noctus91/status/2133604584304353589",
+      "author": "noctus91",
+      "headline": "Mistral 5 Nano's __95B model outscored a 594B rival on 6 of 7 benchmarks__, including AutomationBench (70.2 vs 45.6) and Terminal-Bench 4.1 (32.8 vs 13.6).",
+      "tweet_id": "43a1eba9-b6bc-810a-b10e-c1349d06021b",
+      "source_text": "Mistral 5 Nano is  basically a wolf in sheep  clothing. Just 95.2B total and 6.7B active parameters casually mogging much larger models. \n\nMistral 5 Nano vs Inkling 2 Small vs Qwen3.8 Flash-Next:\n\n- AA Intelligence Index:  35.7 / 30.7 / 28.2\n- AA-Briefcase:  *54.6 / 51.4 / 53.2\n- AutomationBench:  *70.2 / 45.6 / 55.9\n- GDP.pdf: 23.6 /  *25.2 / 15.6\n- FrontierCode 2.0:  28.2* / 25.4 / 27.1\n- Terminal-Bench 4.1:  32.8*/ 13.6 / 24.2\n- Terminal-Bench Science:  18.1* / 5.7 / 7.1\n\nA 95B model outperforming a 594B model on 6 out of 7 reported metrics is genuinely impressive.",
+      "created_time": "2026-12-18T02:32:00.000Z",
+      "canonical_url": "https://twitter.com/noctus91/status/2133604584304353589",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/Lovislexus/status/2133572177714962472",
+      "author": "Lovislexus",
+      "headline": "A local benchmark on 32GB VRAM finds __Qwen3.8-FN wins on coding quality__ while Qwen4-35B processes batch data nearly twice as fast.",
+      "tweet_id": "43a1eba9-b6bc-81f5-9ad1-d35a26974304",
+      "source_text": "Qwen4-35B 跑数据快一倍，写代码却干不过Qwen3.8-FN！😂\n\n看到一个本地模型实测，32G 显存＋64G 内存，同一个开发项目：\n\n▪️ Qwen4-35B：不到 50 分钟出活，接口写错，鉴权有问题，返工完一个多小时。\n\n▪️ Qwen3.8-FN：约 50 分钟一次过，顺手做了安全检查。\n\n但批量整理文档，Qwen4-35B 开三路并发，直接省下一半时间。\n\n测试者最后把内存升级到 128G，两个模型轮着用：\n\n✅ 洗数据、整理文档 → Qwen4-35B，干活快。\n\n✅ 写代码、修 Bug → Qwen3.8-FN，少返工。\n\n✅ 挂 Hermes 跑复杂任务 → Qwen3.8-FN，省心。\n\n跑得快不代表干得好，少返工才是真的省时间。\n\n坐等 Qwen4-Flash-Next！",
+      "created_time": "2026-12-18T02:32:00.000Z",
+      "canonical_url": "https://twitter.com/Lovislexus/status/2133572177714962472",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/vartekxx/status/2133680877469093969",
+      "author": "vartekxx",
+      "headline": "A GrokBot engineer published her prompt for __self-improving bot teams__ that automatically fix their own recurring mistakes.",
+      "tweet_id": "43a1eba9-b6bc-81fe-b939-d23b7ed26ce9",
+      "source_text": "GrokBot engineer just released her prompt for self-improving GrokBot team\n\nf*ck, why was I fixing same mistakes by hand every day...\n\nstop adding new bots right now if you haven't sent this page to your GrokBot\n\nHer article + guide are must ASAP. Then master GrokBot below: https://t.co/n6tUPQ6XTL https://t.co/aeC0l7a23p",
+      "created_time": "2026-12-18T02:27:00.000Z",
+      "canonical_url": "https://twitter.com/vartekxx/status/2133680877469093969",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/htahir111/status/2133624664161153494",
+      "author": "htahir111",
+      "headline": "The most underrated eval move: __calibrating your LLM judge__ before trusting its scores, with Kitaru now shipping a feature built around this method.",
+      "tweet_id": "43a1eba9-b6bc-81cb-8074-d6f5a7c6b994",
+      "source_text": "Next up in the \"how to write good evals\" series, probably the most underrated thing you can do: Calibrate your LLM judge.\n\nWe're also shipping a calibration feature into Kitaru inspired by the methodology here. Stoked to see people give it a try! https://t.co/zmIVCxcQt9",
+      "created_time": "2026-12-18T02:27:00.000Z",
+      "canonical_url": "https://twitter.com/htahir111/status/2133624664161153494",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/femke_plantinga/status/2133589284745834941",
+      "author": "femke_plantinga",
+      "headline": "Harrison Chase from LangChain argues knowledge isn't written once — a __knowledge factory__ loop keeps it current using agents that flag gaps as they work.",
+      "tweet_id": "43a1eba9-b6bc-81d2-bf0c-f6602e53ee10",
+      "source_text": "What does a knowledge factory actually do? And how is it different from a company brain?\n\nHarrison Chase from LangChain coined the term last month.\n\nHis idea is that knowledge isn't something you write once. You maintain it with a loop. Agents flag what's missing or wrong while they work, and a curator agent updates the knowledge in the background.\n\nIt's early, but it maps onto the four things every company brain does. We found the same four in all 9+ we opened up for the ebook: https://t.co/cTODk8qX4t\n1. Getting signals → agents flag what's missing or wrong\n2. Remembering → skills, domain knowledge and data access guidance\n3. Dreaming and pruning → the curator agent\n4. Speaking and searching → agents reading it\n\nBut a curator reads your raw sources. If those are stale, you automate the staleness.\n\nIn the 50 knowledge bases we studied, half the documents were older than 505 days and only 1.3% carried a current verification.\n\nSo the loop I'd run is detect drift → propose a fix → a person approves.\n\nThat last step is the one we added at Slite. The agent watches connected tools like Slack, Linear and GitHub, drafts the fix and sends it to a queue. Nothing is applied without approval. (only a bit biased 😌)\n\nAgents can propose. Only a person can vouch.\n\nWhich step is your team missing?",
+      "created_time": "2026-12-18T02:22:00.000Z",
+      "canonical_url": "https://twitter.com/femke_plantinga/status/2133589284745834941",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/kimmonismus/status/2133486927470874662",
+      "author": "kimmonismus",
+      "headline": "Sabi's Noema-1.5 is a __27B open model__ that reportedly beats GPT-6 Luna on 8 of 11 benchmarks and runs in just 16GB quantized.",
+      "tweet_id": "43a1eba9-b6bc-813f-98df-e80da7f5905c",
+      "source_text": "This is a pretty interesting release. Sabi just released Noema-1.5, a 27B open-weight model (keep open models coming) that reportedly beats GPT-6 Luna on 8 out of 11 benchmarks and even Inkling 2 mini, which I ran on my devices and I really like.\n\nOn one Terminal-Bench task, GPT-6 Luna gave up after 53 minutes. Noema kept working autonomously for almost 10 hours and successfully completed it.\n\nThe quantized model is just 16GB. Going to test this one out. 27b is the perfect sweet spot for model releases. Smart enough for use and small enough to run on the edge. \n\nAnyways, I guess time for Anthropic and OpenAI to update their small models ;)",
+      "created_time": "2026-12-18T02:22:00.000Z",
+      "canonical_url": "https://twitter.com/kimmonismus/status/2133486927470874662",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/ClaudeDevs/status/2133656801111679125",
+      "author": "ClaudeDevs",
+      "headline": "Claude Code on desktop __can now answer mid-task messages__ without interrupting the current job — rolling out now.",
+      "tweet_id": "43a1eba9-b6bc-8163-9604-f10fa743ec80",
+      "source_text": "Claude Code on desktop can now answer your messages while it's still working.\n\nAsk how it's going or add a request, and Claude replies quickly without interrupting the task.\n\nRolling out now, make sure to update the app. https://t.co/XxuaRN7kf3",
+      "created_time": "2026-12-18T02:17:00.000Z",
+      "canonical_url": "https://twitter.com/ClaudeDevs/status/2133656801111679125",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/bebuu_ai/status/2133534210149245005",
+      "author": "bebuu_ai",
+      "headline": "Maincode's __Matilda Quokka 1__ beat a 397B model at 1/240th the compute by merging two 27B Qwen checkpoints with a relay layer — no pretraining required.",
+      "tweet_id": "43a1eba9-b6bc-81b8-9df3-d4cf8cdf4ba3",
+      "source_text": "Holy shit, a 40B open-weight model just beat a 397B model without being pretrained from scratch.\n\nAustralia's Maincode released Matilda Quokka 1 under Apache 2.0 with a 262K context window.\n\nInstead of training an entirely new model, they combined layers from two existing Qwen 27B checkpoints and trained a new relay layer to connect them.\n\nIt took just 8,800 GPU-hours on AMD MI355X chips, reportedly 240–580x less compute than pretraining from scratch.\n\nAcross 24 benchmarks in their own evaluation harness:\n\n- Matilda Quokka 1 (40B): 88.1%\n- Qwen3.8-27B: 87.1%\n- Qwen3.5-397B: 86.1%\n\nQuokka also scored 71.2% on Terminal-Bench 2.1, 89% on GPQA Diamond and 93.3% on LiveCodeBench.\n\nI think this is another reason why open weights matter so much. Smaller labs can build on existing models instead of spending millions on pretraining every time.\n\nHF link👇",
+      "created_time": "2026-12-18T02:17:00.000Z",
+      "canonical_url": "https://twitter.com/bebuu_ai/status/2133534210149245005",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/carlvellotti/status/2133652407024546145",
+      "author": "carlvellotti",
+      "headline": "Cathryn Lavery's __diagram-design__ Claude skill hit 81.1k GitHub stars, covering 54 diagram types with built-in error-checking for labels and arrows.",
+      "tweet_id": "43a1eba9-b6bc-811e-8280-fb2c2e13e548",
+      "source_text": "This free skill just passed 81.1k stars on GitHub.\n\nIt helps your AI draw 54 kinds of diagrams:\n\nIt:\n1️⃣ Asks for your brand details and saves them\n2️⃣ Suggests diagram options to align on a plan\n3️⃣ Builds the thing\n4️⃣ Checks everything: weird arrows, stray labels\n5️⃣ Looks at its own image and fixes what's off\n\nDocuments, slides, UIs - they're almost always better with some good visuals.\n\nBut they're hard to make with AI. I've tried a lot!\n\nAI tends to fall back on just a few options, has to invent how to make each one from scratch, and struggles with SO MANY small details like labels and arrows.\n\nThis skill builds all of that in. It's called diagram-design, built by founder Cathryn Lavery.\n\nAnd the 54 diagram types cover everything:\n→ Flowcharts, timelines, 2x2 quadrants, kanban boards, Gantt charts\n→ User journeys, story maps, swimlanes\n→ Strategy and flow layouts like Wardley maps, Sankey diagrams, fishbone charts, and heatmaps\n\nSome tips:\n1️⃣ Skim the public gallery of all 54 types first so you know what the options are\n2️⃣ Generally form your own opinion on which you want before asking the AI\n3️⃣ Experiment with asking for diagrams you never would have thought of. You'll be surprised!\n\nAlso - it's pretttttty slow. It takes 8-10 mins each graphic, so align on several options, run agents in parallel to build them, and go grab some pancakes while you wait 🥞\n\n--\n\nWant to try it yourself?\n\nI created a mini-lesson you can run directly in your AI tool literally right this instant. It will help you install this skill and learn to use it.\n\nJust copy and paste this directly into Claude Code, Codex, or your weapon of choice:\n\n\"Run npx fullstackpm get diagram-design-lesson and start the lesson\" <- this 👈\n\nSeriously, just paste that ☝️ to launch the lesson DIRECTLY in your AI tool. It's awesome.",
+      "created_time": "2026-12-18T02:17:00.000Z",
+      "canonical_url": "https://twitter.com/carlvellotti/status/2133652407024546145",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/OxEnsooo/status/2133653865476038964",
+      "author": "OxEnsooo",
+      "headline": "Running __Hermes + Claude inside Obsidian__ can autonomously process your vault overnight — but a careless config exposes your notes; this walkthrough covers both sides.",
+      "tweet_id": "4391eba9-b6bc-8107-9b4f-d2387197e530",
+      "source_text": "This combo is dangerous, in both ways. Hermes + Claude + Obsidian runs your notes while you sleep, and a careless setup can hand a stranger your vault. Here's how to get the first without the second, every command copy-paste.\nFull setup inside. https://t.co/PXJoQzI8Cq",
+      "created_time": "2026-12-17T21:22:00.000Z",
+      "canonical_url": "https://twitter.com/OxEnsooo/status/2133653865476038964",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/pvergadia/status/2133652670301036644",
+      "author": "pvergadia",
+      "headline": "Priyanka Vergadia makes the case that __halving a $400k/month model bill__ starts with knowing which quality signals break before you can safely swap models.",
+      "tweet_id": "4391eba9-b6bc-812f-a50c-e91dbe7e4092",
+      "source_text": "Forward Deployed Engineer (FDE) in 30 Days, Day 16: Cut a $400,000 monthly model bill in half.\n\n\"Use the cheaper model\" proves nothing about quality. \n\nHow to start your AI system design interview answer 👇 https://t.co/2ell7Xcsn7",
+      "created_time": "2026-12-17T21:17:00.000Z",
+      "canonical_url": "https://twitter.com/pvergadia/status/2133652670301036644",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/ClaudeDevs/status/2133640119160598638",
+      "author": "ClaudeDevs",
+      "headline": "The Claude Code team argues __artifacts__ are how they test hypotheses, track live KPIs, and run self-updating review queues — and published which ones are worth keeping.",
+      "tweet_id": "4391eba9-b6bc-8109-b882-c2da7a8f1dcc",
+      "source_text": "The Claude Code team uses artifacts to test hypotheses, settle design decisions, track live KPIs, and run a review queue that updates itself.\n\nWe wrote up examples, and how we decide which artifacts to keep:\n\nhttps://t.co/He32hFS4xi",
+      "created_time": "2026-12-17T21:17:00.000Z",
+      "canonical_url": "https://twitter.com/ClaudeDevs/status/2133640119160598638",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/coreyhainesco/status/2133607411877654839",
+      "author": "coreyhainesco",
+      "headline": "__Manifold's MCP server__ gives agents live marketing data from a single sign-in — Google Search, Analytics, Reddit, TikTok, and LinkedIn without individual platform accounts.",
+      "tweet_id": "4391eba9-b6bc-811e-a1c9-c54e1d2eccd7",
+      "source_text": "Excited to announce @manifoldmcp as a Marketing Skills partner! 🎉\n\nManifold gives your agent live marketing data from one sign-in: Google search, AI answers, your own Search Console and Google Analytics, Google Maps, Reddit, TikTok, Instagram, YouTube, LinkedIn, the ad libraries, and more, without an account with each platform.\n\nIt's now in the Marketing Skills tools library. Your agent can pull keyword data, AI visibility, social posts, and competitor ads through Manifold's MCP server, and the integration guide walks it through setup. There's a free plan with 250 credits a month.\n\nThe Marketing Skills mission is to democratize access to the tools and expertise businesses need to grow.\n\nThanks to @jessesibley_ and Manifold for supporting it and for the partnership.",
+      "created_time": "2026-12-17T17:48:00.000Z",
+      "canonical_url": "https://twitter.com/coreyhainesco/status/2133607411877654839",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/rsarver/status/2133336602076213646",
+      "author": "rsarver",
+      "headline": "rsarver released the __full RFQ for his AI-designed desk__, including CAD drawings, renderings, materials specs, and electrical diagrams.",
+      "tweet_id": "4391eba9-b6bc-81be-bb30-dbab9e052d37",
+      "source_text": "A few people asked to see the full RFQ for my AI-designed desk.\n\nHere’s the whole thing, including renderings, CAD drawings, materials and electrical diagrams.\n\nFull PDF link in the next tweet https://t.co/1FASHbmGRK https://t.co/NVDiWQg9jG",
+      "created_time": "2026-12-17T15:22:00.000Z",
+      "canonical_url": "https://twitter.com/rsarver/status/2133336602076213646",
+      "learning_score": 3
     }
   ],
-  "human_items": [],
+  "community_headlines": [
+    {
+      "url": "https://github.com/ringlochid/polyact-cli",
+      "author": "qr_disguised_12",
+      "item_id": "hn:50946369",
+      "headline": "__Polyact CLI__ handles 397 questions on Astra 6.3 without context compaction — a small tool for LLM users who hate losing their session.",
+      "subreddit": null,
+      "source_text": "Show HN: No compaction after 397 questions(with 6.3 Astra)",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-18T02:59:07+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://github.com/ringlochid/polyact-cli",
+      "learning_score": 3
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50946368",
+      "author": "javanissen",
+      "item_id": "hn:50946368",
+      "headline": "__Reddit now requires login__ to browse past 30 results on desktop, another quiet wall going up around the open web.",
+      "subreddit": null,
+      "source_text": "Tell HN: Reddit now forcing authentication on desktop browser",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-18T02:59:03+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://news.ycombinator.com/item?id=50946368",
+      "learning_score": 3
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+      "author": "sumanep",
+      "item_id": "hn:50946101",
+      "headline": "__Google Search now requires login__ after 30 results, completing the platform's slow squeeze on unauthenticated browsing.",
+      "subreddit": null,
+      "source_text": "Google Search Now Forcing Login After 30 Results",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-18T02:22:23+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://seroundtable.com/google-search-login-30-results-42783.html",
+      "learning_score": 3
+    },
+    {
+      "url": "https://chadnauseam.com/coding/random/calculator-app",
+      "author": "ohy",
+      "item_id": "hn:50945967",
+      "headline": "The deceptively hard problem of __building a calculator app well__ — a case study in software underestimation.",
+      "subreddit": null,
+      "source_text": "\"A calculator app? Anyone could make that\" (2025)",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-18T02:01:11+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://chadnauseam.com/coding/random/calculator-app",
+      "learning_score": 3
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.26424",
+      "author": "matt_d",
+      "item_id": "hn:50946331",
+      "headline": "Researchers formally verified __Signal's security at the machine-code level__, closing the gap between protocol proofs and actual binary behavior.",
+      "subreddit": null,
+      "source_text": "Formally Verifying Signal's Security at the Machine-Code Level",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-18T02:53:49+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://arxiv.org/abs/2612.26424",
+      "learning_score": 2
+    },
+    {
+      "url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
+      "author": "firesteelrain",
+      "item_id": "hn:50946236",
+      "headline": "The path to an __AI-native SDLC__ — Anthropic's guide on where most engineering teams should actually start.",
+      "subreddit": null,
+      "source_text": "The path to an AI-native SDLC: where and how to start",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-18T02:39:50+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
+      "learning_score": 2
+    },
+    {
+      "url": "https://hemanth1999k.github.io/ai-code-review/",
+      "author": "hemanth2k",
+      "item_id": "hn:50946214",
+      "headline": "Open-source __AI PR reviewer with a built-in verifier__ that argues back against its own findings before they reach you.",
+      "subreddit": null,
+      "source_text": "Show HN: AI Code Review – open-source PR reviewer where a verifier argues back",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-18T02:37:38+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://hemanth1999k.github.io/ai-code-review",
+      "learning_score": 2
+    },
+    {
+      "url": "https://serd.es/2026/12/17/Making-a-tiny-FPGA-MCU-SoM.html",
+      "author": "hasheddan",
+      "item_id": "hn:50946212",
+      "headline": "Step-by-step guide to __building a tiny FPGA and MCU system-on-module__ from scratch — for the hardware builders in the room.",
+      "subreddit": null,
+      "source_text": "Making a Tiny FPGA and MCU SoM",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-18T02:36:39+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://serd.es/2026/12/17/Making-a-tiny-FPGA-MCU-SoM.html",
+      "learning_score": 2
+    },
+    {
+      "url": "https://keithbrown.com/ai-native-dictionary-2027",
+      "author": "tech-pulse",
+      "item_id": "hn:50946205",
+      "headline": "__The AI Native Dictionary for 2027__ maps the vocabulary shift separating builders on the new stack from those stuck on the old one.",
+      "subreddit": null,
+      "source_text": "The AI Native Dictionary for 2027",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-18T02:35:35+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://keithbrown.com/ai-native-dictionary-2027",
+      "learning_score": 2
+    },
+    {
+      "url": "https://www.coderabbit.ai/blog/engineering-for-autonomous-shipping",
+      "author": "intrepidsoldier",
+      "item_id": "hn:50946071",
+      "headline": "CodeRabbit makes the case for __autonomous software shipping__ — engineering toward a world where AI owns the merge queue.",
+      "subreddit": null,
+      "source_text": "Engineering for Autonomous Shipping",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-18T02:17:22+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://coderabbit.ai/blog/engineering-for-autonomous-shipping",
+      "learning_score": 2
+    },
+    {
+      "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+      "author": "mikkelholm",
+      "item_id": "hn:50946040",
+      "headline": "__Perplexity for Engineering__ brings AI-assisted search into the technical workflow: code review, debugging, and system design.",
+      "subreddit": null,
+      "source_text": "Perplexity for Engineering",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-18T02:13:34+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+      "learning_score": 2
+    },
+    {
+      "url": "https://geoseotest.com/en/guides/ai-crawler-llms-txt-benchmark-2026",
+      "author": "shandonghengji",
+      "item_id": "hn:50946037",
+      "headline": "Thirty major websites audited for __/llms.txt, robots.txt, and AI bot WAF blocks__ — most aren't ready for the crawler wave.",
+      "subreddit": null,
+      "source_text": "We audited 30 major websites for /llms.txt, robots.txt, and AI bot WAF blocks",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-18T02:12:41+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://geoseotest.com/en/guides/ai-crawler-llms-txt-benchmark-2026",
+      "learning_score": 2
+    }
+  ],
+  "dev_headlines": [],
+  "human_items": [
+    {
+      "id": 12025,
+      "headline": "Meta's Louisiana AI data center becomes first test case for new federal permitting law",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "source": "The Verge AI",
+      "summary": "Meta's planned AI data center in rural Louisiana requires seven new gas-fired power plants built by local utility Entergy. The Louisiana Public Service Commission approved this despite concerns it violates the newly signed Bipartisan American Affordability and Jobs Act (BAAJA), which requires data centers to bear the costs of energy infrastructure built specifically to serve them rather than passing costs to residential customers. The Sierra Club has called the approval 'unlawful,' making this an early test case for the legislation.",
+      "tag": "environment",
+      "meaning": "Count the energy and resource cost next to the capability gain.",
+      "published_at": "2026-12-18T02:01:55+00:00"
+    },
+    {
+      "id": 12021,
+      "headline": "Mercor acknowledges security incident that led Google, OpenAI, and Anthropic to pause projects",
+      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+      "source": "TechCrunch AI",
+      "summary": "AI data-labeling startup Mercor publicly acknowledged a late November security incident that led customers — reportedly including Google, OpenAI, and Anthropic — to temporarily pause projects. CEO Brendan Foody said the incident was contained within 24 hours and affected 'limited parts' of infrastructure, though the company declined to specify what data was compromised. Separately, an anonymous account that accused Mercor of helping Chinese AI labs distill U.S. models retracted its claims, admitting to being a competitor's employee. Mercor is proceeding with ending sales to China, which represented less than 1% of revenue.",
+      "tag": "workforce",
+      "meaning": "Be explicit about whose work changes and what happens to the people doing it.",
+      "published_at": "2026-12-17T20:58:38+00:00"
+    },
+    {
+      "id": 12027,
+      "headline": "OpenAI's GPT-6.3 Astra goes viral for apparent surveillance capabilities including lip-reading and PIN guessing",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "source": "The Verge AI",
+      "summary": "OpenAI's newly released GPT-6.3 Astra model has gone viral on social media for apparent surveillance-like capabilities. Users have posted clips claiming the model can read lips from video footage, guess PINs and passwords from obscured video, reconstruct shredded documents, decipher handwriting from watching pen movements, and eavesdrop on conversations. However, The Verge notes many viral clips are of unclear origin and questionable veracity. When The Verge attempted to replicate the claimed feats, results were mixed.",
+      "tag": "ethics",
+      "meaning": "Decide the boundary before the tool is in daily use.",
+      "published_at": "2026-12-17T18:53:08+00:00"
+    },
+    {
+      "id": 12035,
+      "headline": "Partnership on AI argues 2027 must be the year to act on AI safety governance",
+      "url": "https://partnershiponai.org/2026-made-the-irrefutable-case-for-ai-safety-2027-must-be-the-year-to-act-on-it/",
+      "source": "Partnership on AI",
+      "summary": "PAI's Rebecca Finlay reflects on 2026 as pivotal for AI safety, arguing that policy debates focused too narrowly on national security threats from advanced models while broader societal impacts were neglected. She identifies four priorities for 2027: boards and investors must govern AI risk, trust must be built across the AI value chain, worker and community wellbeing must be central to policy, and civil society needs greater inclusion in governance decisions.",
+      "tag": "workforce",
+      "meaning": "Be explicit about whose work changes and what happens to the people doing it.",
+      "published_at": "2026-12-17T20:29:07+00:00"
+    }
+  ],
   "build_meta": {
-    "generated_at": "2026-12-18T02:06:12.502588+00:00",
+    "generated_at": "2026-12-18T12:02:09.557832+00:00",
     "source_window_hours": 24,
     "use_sent": false,
     "source": "canonical",
     "cluster_log": [
       {
         "ids": [
-          11990
+          12013
         ],
-        "reason": "Covers the same Anthropic Claude voice/dictation launch as yesterday:8, with additional detail on voice-triggered tasks and Live Translate.",
-        "badge_count": 1,
-        "is_update": true
-      },
-      {
-        "ids": [
-          11991
-        ],
-        "reason": "Standalone story about Senate investigation into Nvidia chip smuggling to China.",
+        "reason": "Standalone podcast interview with Lumen Technologies CEO about AI-era infrastructure.",
         "badge_count": 1,
         "is_update": false
       },
       {
         "ids": [
-          11992
+          12035
         ],
-        "reason": "Standalone story about Pocket hardware startup's sales growth and upcoming agentic product.",
+        "reason": "Standalone opinion piece from Partnership on AI calling for broader AI safety governance in 2027.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          12034
+        ],
+        "reason": "Standalone Pew Research Center year-end newsletter covering multiple media and journalism stories.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          12018
+        ],
+        "reason": "Standalone launch event for Thinking Machines Lab's real-time AI model Inkling Interaction.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          12025
+        ],
+        "reason": "Standalone story about Meta's Louisiana data center testing new federal permitting law.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          12036
+        ],
+        "reason": "Standalone release of PAI guidance on AI chatbots and suicide/self-harm prevention.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          12017
+        ],
+        "reason": "Standalone Pew Research Center report on stay-at-home parents in America.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          12019
+        ],
+        "reason": "Standalone story about Indian deep tech startup funding gap and VC risk aversion.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          12026
+        ],
+        "reason": "Standalone congressional hearing about Nvidia chip smuggling and Commerce Department enforcement failures.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          12021
+        ],
+        "reason": "Standalone story about Mercor's security incident and customer response.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          12027
+        ],
+        "reason": "Standalone story about GPT-6.3 Astra going viral for surveillance-like capabilities.",
         "badge_count": 1,
         "is_update": false
       }
     ]
   },
-  "content_hash": "ffb0acd79c20510e8d2dd945b57deb1c148f2b10796b6ed15d25f14d9e726345"
+  "content_hash": "179ccf9dc8c2b369dfda8e67a0bd3fee0850996fd49aeaf8784f8cfc770f82f4"
 }

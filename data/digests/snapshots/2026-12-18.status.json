@@ -1,15 +1,11 @@
 {
   "digest_date": "2026-12-18",
   "event_name": "workflow_dispatch",
-  "github_run_id": "50206468232",
+  "github_run_id": "50290751219",
   "github_run_attempt": "1",
   "send_mode": "production",
   "force_send": false,
   "send_reason": "",
-  "status": "completed",
-  "status_updated_at": "2026-12-18T02:06:57.814207",
-  "articles": 3,
-  "sent": 10,
-  "failed": 0,
-  "sent_snapshot_path": "data/digests/snapshots/2026-12-18.sent.json"
+  "status": "duplicate_prevented",
+  "status_updated_at": "2026-12-18T12:02:47.950940"
 }
