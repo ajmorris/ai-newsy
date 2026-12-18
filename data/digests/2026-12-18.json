@@ -1,0 +1,167 @@
+{
+  "schema_version": "digest-json-v1",
+  "digest_date": "2026-12-18",
+  "issue_id": "20261218",
+  "subject_line": "ISSUE 61218 · 3 STORIES · 11 MIN READ",
+  "intro": "AI is getting a lot more talkative — Anthropic just gave Claude a voice, rolling out dictation, live translation in 50+ languages, and the ability to kick off real work from a spoken command. Meanwhile, the AI hardware world is heating up on two very different fronts: a Senate committee is threatening subpoenas over alleged Nvidia chip smuggling to China, and scrappy startup Pocket is racing toward a $200M run rate with a credit-card-sized recorder that's about to get a lot smarter. It's a big day across the stack — let's get into it.",
+  "article_count": 3,
+  "stories": [
+    {
+      "id": 11990,
+      "source": "TechCrunch AI",
+      "title": "Anthropic adds voice-triggered tasks, dictation, and live translation to Claude",
+      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Anthropic announced new voice capabilities for Claude including voice-triggered tasks (making presentations, writing documents, updating spreadsheets), a Quick Write dictation feature that drafts appropriately toned messages, and Live Translate for real-time bilingual conversations in 50+ languages on mobile. Anthropic says no audio is stored, no screenshots are taken without permission, and data isn't used for training. Dictation is available on all plans; task triggers require Pro or higher.",
+      "opinion": "Anthropic is pushing Claude beyond text chat toward an always-available voice assistant layer, competing directly with Siri and Google Assistant while emphasizing privacy guarantees those rivals can't match.",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/Claude_Voice_Work.jpeg?resize=1200,675",
+      "published_at": "2026-12-17T18:00:08+00:00",
+      "fetched_at": "2026-12-17T18:44:04.12385+00:00",
+      "cluster": {
+        "sources": [
+          {
+            "id": 11990,
+            "source": "TechCrunch AI",
+            "title": "Claude will now let you trigger tasks and write emails by voice",
+            "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/"
+          }
+        ],
+        "badge_count": 1,
+        "conflicts": [],
+        "is_update": true,
+        "reason": "Covers the same Anthropic Claude voice/dictation launch as yesterday:8, with additional detail on voice-triggered tasks and Live Translate."
+      }
+    },
+    {
+      "id": 11991,
+      "source": "TechCrunch AI",
+      "title": "Senate committee demands Nvidia board testify on AI chip smuggling to China",
+      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "The Senate Banking Committee, led by Senators Tim Scott and Elizabeth Warren, has requested that Nvidia Chairman Harvey Jones and three board members testify publicly in January about allegations that Nvidia's advanced AI chips were smuggled into China, circumventing US export controls. Subpoenas have been threatened if they decline. The investigation involves evidence that Nvidia customers diverted chips to China, complicated by CEO Jensen Huang's personal relationship with the CEO of Megaspeed, a company implicated in the diversions.",
+      "opinion": "Bipartisan congressional pressure on Nvidia signals that chip export enforcement is becoming a first-order political issue, and board-level accountability for supply chain leakage could reshape how AI hardware companies police their distribution channels.",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308080376.jpg?w=1024",
+      "published_at": "2026-12-17T17:42:57+00:00",
+      "fetched_at": "2026-12-17T18:44:04.31955+00:00"
+    },
+    {
+      "id": 11992,
+      "source": "TechCrunch AI",
+      "title": "Pocket hits 600K devices sold and $200M annualized revenue, plans agentic work automation product",
+      "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Y Combinator-backed hardware startup Pocket has sold over 600,000 of its credit-card-style recording devices, nearly five times the number reported in June. Annualized run-rate revenue has doubled to $200 million, with software making up 30-40%. Over 1,000 teams use its team plan. At CES, Pocket will unveil an agentic product that automatically suggests actions from meeting notes, such as drafting emails, triaging Slack messages, and managing schedules. An enterprise product is planned for next year.",
+      "opinion": "Pocket's pivot from passive transcription to proactive agentic automation mirrors the broader industry bet that the real value in AI assistants lies in action, not just capture — though convincing enterprises to let a device-born startup manage their workflows is a different challenge than selling hardware.",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/06/Pocket-gadget.jpg?resize=1200,675",
+      "published_at": "2026-12-17T17:00:00+00:00",
+      "fetched_at": "2026-12-17T18:44:04.44098+00:00"
+    }
+  ],
+  "sections": [
+    {
+      "name": "Business, Deals & Funding",
+      "articles": [
+        {
+          "id": 11990,
+          "source": "TechCrunch AI",
+          "title": "Anthropic adds voice-triggered tasks, dictation, and live translation to Claude",
+          "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Anthropic announced new voice capabilities for Claude including voice-triggered tasks (making presentations, writing documents, updating spreadsheets), a Quick Write dictation feature that drafts appropriately toned messages, and Live Translate for real-time bilingual conversations in 50+ languages on mobile. Anthropic says no audio is stored, no screenshots are taken without permission, and data isn't used for training. Dictation is available on all plans; task triggers require Pro or higher.",
+          "opinion": "Anthropic is pushing Claude beyond text chat toward an always-available voice assistant layer, competing directly with Siri and Google Assistant while emphasizing privacy guarantees those rivals can't match.",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/Claude_Voice_Work.jpeg?resize=1200,675",
+          "published_at": "2026-12-17T18:00:08+00:00",
+          "fetched_at": "2026-12-17T18:44:04.12385+00:00",
+          "cluster": {
+            "sources": [
+              {
+                "id": 11990,
+                "source": "TechCrunch AI",
+                "title": "Claude will now let you trigger tasks and write emails by voice",
+                "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/"
+              }
+            ],
+            "badge_count": 1,
+            "conflicts": [],
+            "is_update": true,
+            "reason": "Covers the same Anthropic Claude voice/dictation launch as yesterday:8, with additional detail on voice-triggered tasks and Live Translate."
+          }
+        },
+        {
+          "id": 11991,
+          "source": "TechCrunch AI",
+          "title": "Senate committee demands Nvidia board testify on AI chip smuggling to China",
+          "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "The Senate Banking Committee, led by Senators Tim Scott and Elizabeth Warren, has requested that Nvidia Chairman Harvey Jones and three board members testify publicly in January about allegations that Nvidia's advanced AI chips were smuggled into China, circumventing US export controls. Subpoenas have been threatened if they decline. The investigation involves evidence that Nvidia customers diverted chips to China, complicated by CEO Jensen Huang's personal relationship with the CEO of Megaspeed, a company implicated in the diversions.",
+          "opinion": "Bipartisan congressional pressure on Nvidia signals that chip export enforcement is becoming a first-order political issue, and board-level accountability for supply chain leakage could reshape how AI hardware companies police their distribution channels.",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308080376.jpg?w=1024",
+          "published_at": "2026-12-17T17:42:57+00:00",
+          "fetched_at": "2026-12-17T18:44:04.31955+00:00"
+        },
+        {
+          "id": 11992,
+          "source": "TechCrunch AI",
+          "title": "Pocket hits 600K devices sold and $200M annualized revenue, plans agentic work automation product",
+          "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Y Combinator-backed hardware startup Pocket has sold over 600,000 of its credit-card-style recording devices, nearly five times the number reported in June. Annualized run-rate revenue has doubled to $200 million, with software making up 30-40%. Over 1,000 teams use its team plan. At CES, Pocket will unveil an agentic product that automatically suggests actions from meeting notes, such as drafting emails, triaging Slack messages, and managing schedules. An enterprise product is planned for next year.",
+          "opinion": "Pocket's pivot from passive transcription to proactive agentic automation mirrors the broader industry bet that the real value in AI assistants lies in action, not just capture — though convincing enterprises to let a device-born startup manage their workflows is a different challenge than selling hardware.",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2026/06/Pocket-gadget.jpg?resize=1200,675",
+          "published_at": "2026-12-17T17:00:00+00:00",
+          "fetched_at": "2026-12-17T18:44:04.44098+00:00"
+        }
+      ]
+    }
+  ],
+  "tweet_headlines": [],
+  "community_headlines": [],
+  "dev_headlines": [
+    {
+      "headline": "__v2.1.349__",
+      "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21349",
+      "tag": "Release",
+      "source": "Claude Code Changelog"
+    }
+  ],
+  "human_items": [],
+  "build_meta": {
+    "generated_at": "2026-12-18T02:06:12.502588+00:00",
+    "source_window_hours": 24,
+    "use_sent": false,
+    "source": "canonical",
+    "cluster_log": [
+      {
+        "ids": [
+          11990
+        ],
+        "reason": "Covers the same Anthropic Claude voice/dictation launch as yesterday:8, with additional detail on voice-triggered tasks and Live Translate.",
+        "badge_count": 1,
+        "is_update": true
+      },
+      {
+        "ids": [
+          11991
+        ],
+        "reason": "Standalone story about Senate investigation into Nvidia chip smuggling to China.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          11992
+        ],
+        "reason": "Standalone story about Pocket hardware startup's sales growth and upcoming agentic product.",
+        "badge_count": 1,
+        "is_update": false
+      }
+    ]
+  },
+  "content_hash": "ffb0acd79c20510e8d2dd945b57deb1c148f2b10796b6ed15d25f14d9e726345"
+}
