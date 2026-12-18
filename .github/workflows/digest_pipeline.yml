@@ -1,18 +1,19 @@
-# Morning assemble + send at 7:00 AM America/New_York.
-# Evening prep (RSS / Twitter / Community) runs on its own 10:00 PM schedules.
+# Morning assemble + send. Production clock is n8n (workflow_dispatch).
+# Evening prep runs on its own n8n-triggered workflows.
 #
-# Scheduled path uses its own finalize→send→publish jobs (no prep in `needs`)
-# so skipped prep jobs cannot poison the send. Manual Run workflow still runs
-# the full recovery path (prep + assemble + send).
+# assemble_only=true  → finalize → send → publish (n8n 7:00 AM path)
+# assemble_only=false → full recovery (prep + assemble + send)
 
 name: Daily Digest Pipeline
 
 on:
-  schedule:
-    # 7:00 AM America/New_York (EDT = 11:00 UTC, EST = 12:00 UTC)
-    - cron: '0 11 * * *'
-    - cron: '0 12 * * *'
   workflow_dispatch:
+    inputs:
+      assemble_only:
+        description: "Skip prep; finalize and send from Supabase (n8n morning clock)"
+        required: false
+        type: boolean
+        default: false
 
 permissions:
   actions: write
@@ -30,37 +31,19 @@ jobs:
       should_run: ${{ steps.guard.outputs.should_run }}
       run_prep: ${{ steps.guard.outputs.run_prep }}
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Guard scheduled run to 7:00 AM America/New_York
+      - name: Choose assemble-only vs full recovery
         id: guard
         run: |
-          python3 execution/dst_cron_guard.py \
-            --event-name "${{ github.event_name }}" \
-            --schedule "${{ github.event.schedule }}" \
-            --local-hour 7 \
-            --ny-offset "$(TZ=America/New_York date +%z)"
-
-          should_run="$(grep '^should_run=' "$GITHUB_OUTPUT" | tail -1 | cut -d= -f2)"
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            run_prep="true"
-            echo "Guard: full recovery path (prep + assemble + send)."
-          else
-            run_prep="false"
+          echo "should_run=true" >> "$GITHUB_OUTPUT"
+          if [ "${{ inputs.assemble_only }}" = "true" ]; then
+            echo "run_prep=false" >> "$GITHUB_OUTPUT"
             echo "Guard: morning assemble path (finalize + send only)."
-          fi
-          echo "run_prep=${run_prep}" >> "$GITHUB_OUTPUT"
-
-          if [ "${{ github.event_name }}" = "schedule" ] && [ "${should_run}" != "true" ]; then
-            {
-              echo "## No email sent"
-              echo "This run is the extra clock slot. It is green because nothing was supposed to happen."
-              echo "The 7:00 AM America/New_York run is the one that sends the digest."
-            } >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "run_prep=true" >> "$GITHUB_OUTPUT"
+            echo "Guard: full recovery path (prep + assemble + send)."
           fi
 
-  # --- Scheduled morning assemble (prep not in this needs graph) ---
+  # --- n8n morning / assemble_only path (prep not in this needs graph) ---
 
   finalize:
     needs: [decide]
@@ -82,7 +65,7 @@ jobs:
     uses: ./.github/workflows/publish_web_archive.yml
     secrets: inherit
 
-  # --- Manual recovery: prep then assemble ---
+  # --- Manual / full recovery: prep then assemble ---
 
   prepare-rss:
     needs: [decide]

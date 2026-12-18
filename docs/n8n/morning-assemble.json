@@ -1,0 +1,74 @@
+{
+  "name": "AI Newsy — Morning assemble + send (7 AM ET)",
+  "meta": {
+    "templateCredsSetupCompleted": false
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "America/New_York"
+  },
+  "nodes": [
+    {
+      "id": "schedule-morning",
+      "name": "7 AM Eastern",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [0, 300],
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "cronExpression",
+              "expression": "0 7 * * *"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "dispatch-assemble",
+      "name": "Dispatch assemble + send",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [280, 300],
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.github.com/repos/ajmorris/ai-newsy/actions/workflows/digest_pipeline.yml/dispatches",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Accept",
+              "value": "application/vnd.github+json"
+            },
+            {
+              "name": "X-GitHub-Api-Version",
+              "value": "2022-11-28"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"ref\": \"main\",\n  \"inputs\": {\n    \"assemble_only\": \"true\"\n  }\n}",
+        "options": {}
+      },
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "REPLACE_WITH_GITHUB_PAT_CREDENTIAL",
+          "name": "GitHub Actions PAT"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "7 AM Eastern": {
+      "main": [
+        [
+          { "node": "Dispatch assemble + send", "type": "main", "index": 0 }
+        ]
+      ]
+    }
+  }
+}

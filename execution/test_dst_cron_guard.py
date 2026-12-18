@@ -97,43 +97,45 @@ class GuardCliTests(unittest.TestCase):
 
 
 class WorkflowScheduleWiringTests(unittest.TestCase):
-    def test_prep_and_assemble_have_expected_crons(self) -> None:
+    def test_digest_workflows_are_n8n_dispatch_only(self) -> None:
         workflows = REPO_ROOT / ".github" / "workflows"
         for name in (
             "prepare_digest_content.yml",
             "prepare_twitter_headlines.yml",
             "prepare_community_headlines.yml",
+            "digest_pipeline.yml",
+            "digest_heartbeat.yml",
         ):
             text = (workflows / name).read_text(encoding="utf-8")
-            self.assertIn("schedule:", text, name)
-            self.assertIn("0 2 * * *", text, name)
-            self.assertIn("0 3 * * *", text, name)
-            self.assertIn("execution/dst_cron_guard.py", text, name)
-            self.assertIn("--local-hour 22", text, name)
+            self.assertIn("workflow_dispatch:", text, name)
+            self.assertNotIn("\nschedule:", text, name)
 
         pipeline = (workflows / "digest_pipeline.yml").read_text(encoding="utf-8")
-        self.assertIn("0 11 * * *", pipeline)
-        self.assertIn("0 12 * * *", pipeline)
-        self.assertIn("--local-hour 7", pipeline)
+        self.assertIn("assemble_only", pipeline)
         self.assertIn("run_prep", pipeline)
-        # Scheduled assemble must not put skipped prep jobs in send's needs graph.
+        # Assemble path must not put skipped prep jobs in send's needs graph.
         self.assertIn("finalize-after-prep:", pipeline)
         self.assertIn("send-after-prep:", pipeline)
         self.assertRegex(
             pipeline,
             r"send:\n(?:.*\n)*?    if: \$\{\{ always\(\) && needs\.finalize\.result == 'success' \}\}",
         )
-        # Morning finalize depends only on decide (not prep).
         self.assertRegex(
             pipeline,
             r"  finalize:\n    needs: \[decide\]\n",
         )
 
         heartbeat = (workflows / "digest_heartbeat.yml").read_text(encoding="utf-8")
-        self.assertIn("0 12 * * *", heartbeat)
-        self.assertIn("0 13 * * *", heartbeat)
-        self.assertIn("--local-hour 8", heartbeat)
         self.assertIn("Skipping alert email", heartbeat)
+
+        n8n_docs = (REPO_ROOT / "docs" / "N8N_DIGEST.md").read_text(encoding="utf-8")
+        self.assertIn("assemble_only", n8n_docs)
+        for export_name in (
+            "evening-prep.json",
+            "morning-assemble.json",
+            "heartbeat.json",
+        ):
+            self.assertTrue((REPO_ROOT / "docs" / "n8n" / export_name).is_file(), export_name)
 
 
 if __name__ == "__main__":

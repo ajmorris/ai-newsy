@@ -227,9 +227,10 @@ For signup or web UX changes:
 
 Match local changes to automation:
 
-- `prepare_digest_content.yml`: 10:00 PM NY RSS fetch + single-pass analysis (also manual / callable)
-- `prepare_twitter_headlines.yml` / `prepare_community_headlines.yml`: 10:00 PM NY extras (own schedules; also manual)
-- `digest_pipeline.yml`: 7:00 AM NY assemble (finalize → send → publish); manual Run workflow still does full prep + assemble
+- `prepare_digest_content.yml`: RSS fetch + single-pass analysis (n8n 10:00 PM NY dispatch; also manual / callable)
+- `prepare_twitter_headlines.yml` / `prepare_community_headlines.yml`: extras (n8n 10:00 PM NY; also manual)
+- `digest_pipeline.yml`: n8n 7:00 AM NY assemble (`assemble_only`); manual Run workflow still does full prep + assemble
+- `docs/N8N_DIGEST.md`: n8n clock setup + importable workflows under `docs/n8n/`
 - `finalize_digest_payload.yml`: rebuild/commit digest JSON after prep
 - `daily_digest.yml`: compile markdown/HTML and send after finalize; `timeout-minutes: 10`; fails immediately if today's JSON is missing
 - `publish_web_archive.yml`: regenerate static issue archive on digest updates; fails if fresh daily snapshot is missing

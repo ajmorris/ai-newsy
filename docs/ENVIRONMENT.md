@@ -265,20 +265,20 @@ GitHub Actions configuration:
 - Existing digest workflows continue using `SUPABASE_URL`, `SUPABASE_SECRET_KEY`, and `RESEND_API_KEY`.
 - Digest LLM steps use `CLAUDE_CODE_OAUTH_TOKEN` and `LLM_PROVIDER_CHAIN=claude_code` (not `ANTHROPIC_KEY` / Gemini / OpenAI).
 - `daily_digest.yml` also requires `APP_URL` in repository secrets; use the same canonical origin as Vercel `APP_URL`.
-- Evening prep (10:00 PM America/New_York, EST and EDT slots) is independently scheduled:
+- Production clock is **n8n** (see [`docs/N8N_DIGEST.md`](N8N_DIGEST.md)). Digest workflows have no GitHub `schedule:`; n8n calls `workflow_dispatch`.
+- Evening prep (n8n 10:00 PM America/New_York):
   - `prepare_digest_content.yml` (RSS fetch + analyze into `articles`)
   - `prepare_twitter_headlines.yml` (`digest_extras.tweet_headlines`)
   - `prepare_community_headlines.yml` (`digest_extras.community_headlines`)
-- Morning assemble (`digest_pipeline.yml` at 7:00 AM America/New_York, EST and EDT slots) pulls Supabase state together on a job graph that does **not** `needs` the evening prep jobs (so skipped prep cannot skip send):
-  - `finalize` → `send` → `publish` on schedule
+- Morning assemble (n8n 7:00 AM America/New_York → `digest_pipeline.yml` with `assemble_only=true`) pulls Supabase state together on a job graph that does **not** `needs` evening prep:
+  - `finalize` → `send` → `publish`
   - `finalize_digest_payload.yml` rebuilds `data/digests/YYYY-MM-DD.json` and uploads it as an artifact. It does not commit.
   - `daily_digest.yml` compiles markdown/HTML from that artifact and sends via Resend. It does not call Claude. It fails immediately if the JSON is missing (`timeout-minutes: 30`), then pushes the digest file and sent snapshot straight to `main`.
   - `publish_web_archive.yml` runs after send and pushes `frontend/issues` straight to `main`.
-- A manual **Run workflow** on Daily Digest Pipeline still runs the full recovery path (`prepare-*` → `finalize-after-prep` → `send-after-prep` → `publish-after-prep`) and respects the duplicate-send claim. Wrong DST clock slots are green on purpose and do not send.
-- GitHub Actions cron can still start hours late; the DST guard only picks the correct EST/EDT slot, it does not make the queue on time.
+- A manual **Run workflow** on Daily Digest Pipeline with `assemble_only` unchecked runs the full recovery path (`prepare-*` → `finalize-after-prep` → `send-after-prep` → `publish-after-prep`) and respects the duplicate-send claim.
 - Generated commits use the workflow `contents: write` token. `CI / test` still runs on pull requests and on pushes to `main`. It is not a required check for those generated pushes.
 - Stage workflows keep `workflow_dispatch` / `workflow_call` for manual or recovery runs.
-- No new captcha secrets are required for current scheduled jobs (they do not call `/api/subscribe`).
+- No new captcha secrets are required for current digest jobs (they do not call `/api/subscribe`).
 - If you add API integration tests in GitHub Actions later, mirror captcha and rate-limit vars in repository secrets/vars.
 
 ## Confirmation and unsubscribe verification checklist
@@ -292,7 +292,7 @@ GitHub Actions configuration:
 
 ## Digest heartbeat
 
-`.github/workflows/digest_heartbeat.yml` runs at 8:00 AM America/New_York (EST and EDT UTC slots). It exits successfully only when `data/digests/snapshots/YYYY-MM-DD.sent.json` for the America/New_York date records `send_mode=production`. On failure it emails `HEARTBEAT_EMAIL` through Resend.
+n8n dispatches `.github/workflows/digest_heartbeat.yml` at 8:00 AM America/New_York. It exits successfully only when `data/digests/snapshots/YYYY-MM-DD.sent.json` for the America/New_York date records `send_mode=production`. On failure it emails `HEARTBEAT_EMAIL` through Resend.
 
 - Repository variable: `HEARTBEAT_EMAIL`
 - Repository secrets already used by send: `RESEND_API_KEY`, `EMAIL_FROM`
