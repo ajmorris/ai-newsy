@@ -1,0 +1,700 @@
+{
+  "schema_version": "digest-json-v1",
+  "digest_date": "2026-12-19",
+  "issue_id": "20261219",
+  "subject_line": "ISSUE 61219 · 10 STORIES · 11 MIN READ",
+  "intro": "Thousands of Claude AI agents walked into a biology lab — and it's not the setup to a joke. Anthropic's announcement that swarms of AI agents self-organized to generate tens of thousands of potential scientific discoveries, backed by $100 million in grants to test them, may be the most vivid illustration yet of where AI is headed — even as a new Pew survey finds 72% of Americans think it's all moving too fast. Today's digest spans that tension and more, from antitrust regulators cracking down on AI deal structures, to a sophisticated credit card skimming campaign hitting over 100 retailers, to the EFF's new tool for anyone who just wants their Google results without the AI.",
+  "article_count": 10,
+  "stories": [
+    {
+      "id": 12048,
+      "source": "Ars Technica AI",
+      "title": "PBS affiliate recovers 50TB of archival footage after cloud provider collapse",
+      "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Nine PBS, a St. Louis PBS affiliate, recovered 50TB of archival data including 70+ years of historical footage after its cloud storage provider Open Source Storage went out of business. The station had to sue Iron Mountain Data Centers to gain access to its files, with court rulings in May and August ordering the handover. Nine PBS says it has since strengthened data management practices and reduced single-point-of-failure reliance.",
+      "opinion": "A cautionary tale that vividly illustrates why the 3-2-1 backup rule exists. Organizations entrusting irreplaceable archives to a single cloud vendor are playing a dangerous game.",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2269291981-1024x648.jpg",
+      "published_at": "2026-12-18T22:55:08+00:00",
+      "fetched_at": "2026-12-19T03:01:06.602341+00:00"
+    },
+    {
+      "id": 12067,
+      "source": "Harvard Business Review",
+      "title": "HBR: Organizations must foster psychological safety to succeed with AI adoption",
+      "url": "/2026/12/making-it-safe-to-speak-up-about-ai",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Harvard Business School professor Amy Edmondson argues that organizations need to create environments where employees feel safe to voice concerns, ask questions, and report problems related to AI adoption without fear of retribution, so that fear doesn't undermine transformation efforts.",
+      "opinion": "A timely reminder that the human side of AI adoption — culture, trust, openness — matters as much as the technology itself.",
+      "image_url": "",
+      "published_at": "2026-12-18T13:25:23+00:00",
+      "fetched_at": "2026-12-19T03:01:14.818739+00:00"
+    },
+    {
+      "id": 12075,
+      "source": "Pew Research Center",
+      "title": "Pew: 72% of Americans say AI is advancing too quickly, views grow more negative",
+      "url": "https://www.pewresearch.org/newsletter/internet-science-and-tech/americans-views-of-ai-turned-more-negative-in-2026/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "A December 2026 Pew Research Center report finds Americans' views of AI have grown more negative since 2024. 72% believe AI is advancing too quickly. 51% expect AI will hurt K-12 education over the next 20 years, up from 34% in 2024. 15% of U.S. adults now get news from AI chatbots (up from 9% in 2025), with over half encountering inaccurate information. About 77% encounter AI summaries in search results, but only a quarter find them very useful.",
+      "opinion": "The growing gap between industry enthusiasm and public skepticism is becoming hard to ignore — particularly the surge in concern about AI's impact on education.",
+      "image_url": "",
+      "published_at": "2026-12-18T17:00:00+00:00",
+      "fetched_at": "2026-12-19T03:01:17.056242+00:00"
+    },
+    {
+      "id": 12039,
+      "source": "TechCrunch AI",
+      "title": "a16z's Martin Casado argues AI cybersecurity threats are manageable, compares fears to Y2K",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Andreessen Horowitz investor Martin Casado argues that AI empowers cyber defenders just as much as attackers, comparing current AI-powered attacks to Y2K growing pains. He contrasts this with the early internet era, which caused tens of billions in damage with an asymmetric advantage for attackers. He caveats that he cannot speak to other AI risks like bioweapons.",
+      "opinion": "An optimistic but measured take — the defender-attacker symmetry argument has merit, though the bioweapons caveat is a notable gap in an otherwise reassuring frame.",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2024/11/Martin-Casado-a16z.jpg?resize=1200,800",
+      "published_at": "2026-12-18T23:43:27+00:00",
+      "fetched_at": "2026-12-19T03:01:00.098454+00:00"
+    },
+    {
+      "id": 12045,
+      "source": "The Verge AI",
+      "title": "OpenAI brings Skydive voice-controlled computer feature to Windows",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "OpenAI has expanded its Skydive voice control feature to Windows, days after launching on macOS. Skydive lets users control their computer via voice through the ChatGPT desktop app. It's available to Pro ($100/month) and Business Premium subscribers, with Plus ($20/month) and Business Standard users getting one free hour per week until January 2nd. OpenAI says it doesn't save images or audio. Early reviews praise its speed and accuracy.",
+      "opinion": "A rapid cross-platform rollout signals OpenAI's confidence in the feature. The free trial for lower-tier users is a smart acquisition funnel.",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
+      "published_at": "2026-12-18T23:04:08+00:00",
+      "fetched_at": "2026-12-19T03:01:05.548132+00:00"
+    },
+    {
+      "id": 12049,
+      "source": "Ars Technica AI",
+      "title": "Sophisticated credit card skimming attacks hit 100+ e-commerce sites including Lowe's",
+      "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Over 100 e-commerce sites including Lowe's, Spectrum, and Vevor have been hit by credit card skimming attacks since September 2026. Security firm InfoHawk reports attackers are using adaptive skimmers and exfiltrating data via WebRTC instead of HTTP to blend in with legitimate traffic through Cloudflare's relay. Attacks reach sites through direct compromises and supply-chain infections. Separately, Guardio Labs found 80 US newspaper checkout pages infected through compromised shared subscription software. InfoHawk hypothesizes AI is enabling attackers to scale by automating vulnerability searches.",
+      "opinion": "The shift to WebRTC exfiltration is a clever evolution that will challenge traditional detection methods. The supply-chain vector through third-party suppliers is especially concerning.",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/data-theft-online-1152x648.jpg",
+      "published_at": "2026-12-18T17:23:52+00:00",
+      "fetched_at": "2026-12-19T03:01:06.706359+00:00"
+    },
+    {
+      "id": 12040,
+      "source": "TechCrunch AI",
+      "title": "EFF demands Google let all users disable AI in Search, launches 'Just the Links' extension",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "The EFF is calling on Google to let all users disable AI features in Search, following Google's $1 billion FTC settlement requiring it to let schools turn off AI in Search. The EFF argues Google's AI integration is monopolistic self-preferencing. It has launched 'Just the Links,' a free browser extension removing AI summaries from Google and Bing across Chrome, Safari, Firefox, Edge, and mobile. The EFF notes Google's claim that AI and Search are too integrated to separate is undermined by its agreement to do exactly that for schools.",
+      "opinion": "The EFF makes a sharp legal and logical point — if Google can separate AI from Search for schools, it can do it for everyone. The extension is a practical interim solution.",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?resize=1200,644",
+      "published_at": "2026-12-18T22:19:44+00:00",
+      "fetched_at": "2026-12-19T03:01:00.309885+00:00"
+    },
+    {
+      "id": 12046,
+      "source": "The Verge AI",
+      "title": "FTC and DOJ declare AI industry 'reverse acquihires' must undergo antitrust review",
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "The FTC and DOJ issued a joint policy statement declaring that reverse acquihires — deals where a large company hires key talent and licenses core technology from a smaller firm — must be reported under the Hart-Scott-Rodino Act and subjected to antitrust review. This is particularly relevant to AI, where deals like Microsoft's 2024 arrangement with Inflection AI have become a common way for tech giants to absorb startups without triggering traditional merger review. The agencies warn that failing to report could result in legal action.",
+      "opinion": "A significant move that closes a loophole the AI industry has been exploiting. The Microsoft-Inflection deal is the obvious catalyst, and this will reshape how big tech approaches AI talent acquisition.",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "published_at": "2026-12-18T22:37:33+00:00",
+      "fetched_at": "2026-12-19T03:01:05.773014+00:00"
+    },
+    {
+      "id": 12041,
+      "source": "TechCrunch AI",
+      "title": "Wall Street projects Anthropic could hit $1 trillion revenue by 2031, clashing with its safety stance",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "JPMorgan and Wells Fargo initiated coverage of Anthropic with overweight ratings, projecting over $1 trillion in annual revenue by 2031 contingent on massive compute spending ($400 billion annually). This clashes with Anthropic's own safety measures including delaying pre-training by six weeks and experimenting with 14-day waiting periods. Meanwhile, California's SB 27 bill would let regulators cap compute for frontier AI, and a bipartisan group of state attorneys general has sued Anthropic and competitors to halt training and release of new AI systems until safety is established.",
+      "opinion": "The fundamental tension between Wall Street's acceleration thesis and Anthropic's safety-first identity makes this one of the most important stories in AI right now. The AG lawsuit adds real regulatory teeth.",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/11/antrhopic-openingday-getty.jpg?resize=1200,801",
+      "published_at": "2026-12-18T20:48:26+00:00",
+      "fetched_at": "2026-12-19T03:01:00.450422+00:00"
+    },
+    {
+      "id": 12047,
+      "source": "The Verge AI",
+      "title": "Anthropic offers $100M in grants to test thousands of AI-generated biology 'discoveries'",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Anthropic announced that teams of thousands of Claude AI agents, given high-level guidance to search for novel patterns in genomic data, self-organized to generate tens of thousands of potential biological discoveries. Topics span shark smell receptors, hummingbird immune systems, hippo antibodies, and potential gene-editing enzymes. Anthropic is offering up to $100 million in grants for human scientists to experimentally test these hypotheses, published in an open catalog called 'Claude Conjectures.' Some are being tested in Anthropic's own biolab, but laboratory validation is needed.",
+      "opinion": "A bold and novel approach to scientific discovery, though the real test is how many conjectures survive laboratory validation. The $100M grant program is a smart way to crowdsource that verification.",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "published_at": "2026-12-18T13:00:03+00:00",
+      "fetched_at": "2026-12-19T03:01:05.910406+00:00"
+    }
+  ],
+  "sections": [
+    {
+      "name": "Business, Deals & Funding",
+      "articles": [
+        {
+          "id": 12048,
+          "source": "Ars Technica AI",
+          "title": "PBS affiliate recovers 50TB of archival footage after cloud provider collapse",
+          "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Nine PBS, a St. Louis PBS affiliate, recovered 50TB of archival data including 70+ years of historical footage after its cloud storage provider Open Source Storage went out of business. The station had to sue Iron Mountain Data Centers to gain access to its files, with court rulings in May and August ordering the handover. Nine PBS says it has since strengthened data management practices and reduced single-point-of-failure reliance.",
+          "opinion": "A cautionary tale that vividly illustrates why the 3-2-1 backup rule exists. Organizations entrusting irreplaceable archives to a single cloud vendor are playing a dangerous game.",
+          "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2269291981-1024x648.jpg",
+          "published_at": "2026-12-18T22:55:08+00:00",
+          "fetched_at": "2026-12-19T03:01:06.602341+00:00"
+        },
+        {
+          "id": 12067,
+          "source": "Harvard Business Review",
+          "title": "HBR: Organizations must foster psychological safety to succeed with AI adoption",
+          "url": "/2026/12/making-it-safe-to-speak-up-about-ai",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Harvard Business School professor Amy Edmondson argues that organizations need to create environments where employees feel safe to voice concerns, ask questions, and report problems related to AI adoption without fear of retribution, so that fear doesn't undermine transformation efforts.",
+          "opinion": "A timely reminder that the human side of AI adoption — culture, trust, openness — matters as much as the technology itself.",
+          "image_url": "",
+          "published_at": "2026-12-18T13:25:23+00:00",
+          "fetched_at": "2026-12-19T03:01:14.818739+00:00"
+        },
+        {
+          "id": 12075,
+          "source": "Pew Research Center",
+          "title": "Pew: 72% of Americans say AI is advancing too quickly, views grow more negative",
+          "url": "https://www.pewresearch.org/newsletter/internet-science-and-tech/americans-views-of-ai-turned-more-negative-in-2026/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "A December 2026 Pew Research Center report finds Americans' views of AI have grown more negative since 2024. 72% believe AI is advancing too quickly. 51% expect AI will hurt K-12 education over the next 20 years, up from 34% in 2024. 15% of U.S. adults now get news from AI chatbots (up from 9% in 2025), with over half encountering inaccurate information. About 77% encounter AI summaries in search results, but only a quarter find them very useful.",
+          "opinion": "The growing gap between industry enthusiasm and public skepticism is becoming hard to ignore — particularly the surge in concern about AI's impact on education.",
+          "image_url": "",
+          "published_at": "2026-12-18T17:00:00+00:00",
+          "fetched_at": "2026-12-19T03:01:17.056242+00:00"
+        },
+        {
+          "id": 12039,
+          "source": "TechCrunch AI",
+          "title": "a16z's Martin Casado argues AI cybersecurity threats are manageable, compares fears to Y2K",
+          "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Andreessen Horowitz investor Martin Casado argues that AI empowers cyber defenders just as much as attackers, comparing current AI-powered attacks to Y2K growing pains. He contrasts this with the early internet era, which caused tens of billions in damage with an asymmetric advantage for attackers. He caveats that he cannot speak to other AI risks like bioweapons.",
+          "opinion": "An optimistic but measured take — the defender-attacker symmetry argument has merit, though the bioweapons caveat is a notable gap in an otherwise reassuring frame.",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2024/11/Martin-Casado-a16z.jpg?resize=1200,800",
+          "published_at": "2026-12-18T23:43:27+00:00",
+          "fetched_at": "2026-12-19T03:01:00.098454+00:00"
+        },
+        {
+          "id": 12045,
+          "source": "The Verge AI",
+          "title": "OpenAI brings Skydive voice-controlled computer feature to Windows",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "OpenAI has expanded its Skydive voice control feature to Windows, days after launching on macOS. Skydive lets users control their computer via voice through the ChatGPT desktop app. It's available to Pro ($100/month) and Business Premium subscribers, with Plus ($20/month) and Business Standard users getting one free hour per week until January 2nd. OpenAI says it doesn't save images or audio. Early reviews praise its speed and accuracy.",
+          "opinion": "A rapid cross-platform rollout signals OpenAI's confidence in the feature. The free trial for lower-tier users is a smart acquisition funnel.",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
+          "published_at": "2026-12-18T23:04:08+00:00",
+          "fetched_at": "2026-12-19T03:01:05.548132+00:00"
+        },
+        {
+          "id": 12049,
+          "source": "Ars Technica AI",
+          "title": "Sophisticated credit card skimming attacks hit 100+ e-commerce sites including Lowe's",
+          "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Over 100 e-commerce sites including Lowe's, Spectrum, and Vevor have been hit by credit card skimming attacks since September 2026. Security firm InfoHawk reports attackers are using adaptive skimmers and exfiltrating data via WebRTC instead of HTTP to blend in with legitimate traffic through Cloudflare's relay. Attacks reach sites through direct compromises and supply-chain infections. Separately, Guardio Labs found 80 US newspaper checkout pages infected through compromised shared subscription software. InfoHawk hypothesizes AI is enabling attackers to scale by automating vulnerability searches.",
+          "opinion": "The shift to WebRTC exfiltration is a clever evolution that will challenge traditional detection methods. The supply-chain vector through third-party suppliers is especially concerning.",
+          "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/data-theft-online-1152x648.jpg",
+          "published_at": "2026-12-18T17:23:52+00:00",
+          "fetched_at": "2026-12-19T03:01:06.706359+00:00"
+        },
+        {
+          "id": 12040,
+          "source": "TechCrunch AI",
+          "title": "EFF demands Google let all users disable AI in Search, launches 'Just the Links' extension",
+          "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "The EFF is calling on Google to let all users disable AI features in Search, following Google's $1 billion FTC settlement requiring it to let schools turn off AI in Search. The EFF argues Google's AI integration is monopolistic self-preferencing. It has launched 'Just the Links,' a free browser extension removing AI summaries from Google and Bing across Chrome, Safari, Firefox, Edge, and mobile. The EFF notes Google's claim that AI and Search are too integrated to separate is undermined by its agreement to do exactly that for schools.",
+          "opinion": "The EFF makes a sharp legal and logical point — if Google can separate AI from Search for schools, it can do it for everyone. The extension is a practical interim solution.",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?resize=1200,644",
+          "published_at": "2026-12-18T22:19:44+00:00",
+          "fetched_at": "2026-12-19T03:01:00.309885+00:00"
+        },
+        {
+          "id": 12046,
+          "source": "The Verge AI",
+          "title": "FTC and DOJ declare AI industry 'reverse acquihires' must undergo antitrust review",
+          "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "The FTC and DOJ issued a joint policy statement declaring that reverse acquihires — deals where a large company hires key talent and licenses core technology from a smaller firm — must be reported under the Hart-Scott-Rodino Act and subjected to antitrust review. This is particularly relevant to AI, where deals like Microsoft's 2024 arrangement with Inflection AI have become a common way for tech giants to absorb startups without triggering traditional merger review. The agencies warn that failing to report could result in legal action.",
+          "opinion": "A significant move that closes a loophole the AI industry has been exploiting. The Microsoft-Inflection deal is the obvious catalyst, and this will reshape how big tech approaches AI talent acquisition.",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+          "published_at": "2026-12-18T22:37:33+00:00",
+          "fetched_at": "2026-12-19T03:01:05.773014+00:00"
+        },
+        {
+          "id": 12041,
+          "source": "TechCrunch AI",
+          "title": "Wall Street projects Anthropic could hit $1 trillion revenue by 2031, clashing with its safety stance",
+          "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "JPMorgan and Wells Fargo initiated coverage of Anthropic with overweight ratings, projecting over $1 trillion in annual revenue by 2031 contingent on massive compute spending ($400 billion annually). This clashes with Anthropic's own safety measures including delaying pre-training by six weeks and experimenting with 14-day waiting periods. Meanwhile, California's SB 27 bill would let regulators cap compute for frontier AI, and a bipartisan group of state attorneys general has sued Anthropic and competitors to halt training and release of new AI systems until safety is established.",
+          "opinion": "The fundamental tension between Wall Street's acceleration thesis and Anthropic's safety-first identity makes this one of the most important stories in AI right now. The AG lawsuit adds real regulatory teeth.",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2026/11/antrhopic-openingday-getty.jpg?resize=1200,801",
+          "published_at": "2026-12-18T20:48:26+00:00",
+          "fetched_at": "2026-12-19T03:01:00.450422+00:00"
+        },
+        {
+          "id": 12047,
+          "source": "The Verge AI",
+          "title": "Anthropic offers $100M in grants to test thousands of AI-generated biology 'discoveries'",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Anthropic announced that teams of thousands of Claude AI agents, given high-level guidance to search for novel patterns in genomic data, self-organized to generate tens of thousands of potential biological discoveries. Topics span shark smell receptors, hummingbird immune systems, hippo antibodies, and potential gene-editing enzymes. Anthropic is offering up to $100 million in grants for human scientists to experimentally test these hypotheses, published in an open catalog called 'Claude Conjectures.' Some are being tested in Anthropic's own biolab, but laboratory validation is needed.",
+          "opinion": "A bold and novel approach to scientific discovery, though the real test is how many conjectures survive laboratory validation. The $100M grant program is a smart way to crowdsource that verification.",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+          "published_at": "2026-12-18T13:00:03+00:00",
+          "fetched_at": "2026-12-19T03:01:05.910406+00:00"
+        }
+      ]
+    }
+  ],
+  "tweet_headlines": [
+    {
+      "url": "https://x.com/undefinedKi/status/2133991167062692191",
+      "author": "undefinedKi",
+      "headline": "Microsoft's open-source __Freehand harness__ drops average agent task cost from $7.14 to $3.89 by replacing 8,500-token prompt bloat with a 200-word prompt and one bash tool.",
+      "tweet_id": "43b1eba9-b6bc-815e-907b-de27160ead5b",
+      "source_text": "Microsoft just open-sourced a harness setup that cuts your AI bill by up to 71%\n\nA normal agent wastes tokens in 3 places:\n\n1. It adds about 8,500 tokens of rules and 20+ tool descriptions to every single call.\n\n2. Tools have a fixed timeout, so on a slow job the model has to check again and again. One run in the paper made 334 calls like that.\n\n3. The history keeps everything until the context is 90% full.\n\nFreehand fixes all 3. A 200-word prompt and one tool, bash. The model sets its own timeout and waits once. It trims its own history and sees a meter with tokens, cost and time.\n\nInput tokens dropped by 44–91%. Average cost per task went from $7.14 to $3.89, and it beat Codex, Claude Code and Gemini CLI in all 11 tests.\n\nTry it yourself (free, MIT, bring your own model): \n\nRepo: /microsoft/FreeHand (MIT, 13.3k stars)\n\n1. Install: pip install freehand-ai\n2. Log in: freehand login openai or freehand login anthropic\n3. Open your project and run freehand, or freehand -p \"fix the failing test\" to run it without the chat\n\nIt has no sandbox, so run it in a container for code you don't trust.\n\nWorks best with top models. Weaker ones still do better with their own harness.",
+      "created_time": "2026-12-19T01:12:00.000Z",
+      "canonical_url": "https://twitter.com/undefinedKi/status/2133991167062692191",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/Prathkum/status/2134024703211974903",
+      "author": "Prathkum",
+      "headline": "OpenAI's first Public Benefit Impact Report shows __1.2B+ weekly users__ across 180 countries, with 300M+ asking health questions weekly and over 90% on free plans.",
+      "tweet_id": "43a1eba9-b6bc-812c-8e69-caaea7a7928e",
+      "source_text": "Here's what you missed in AI today:\n\n1. Google launched Gemini Helium. Scores 55 on the Artificial Analysis Index, same as Opus 5.5, at $1.50/$7.50\n\n2. OpenAI shipped GPT-Live-1.2, a voice model that listens, speaks and sees at the same time, adding live video, phone screen sharing and 15 new voices to ChatGPT.\n\n3. Thinking Machines Lab released Inkling Interaction (~410B total, 11.6B active), an always-on real-time model that watches, listens and forks background tasks mid-chat.\n\n4. Anthropic updated Claude Code on desktop so you can message it while it works without interrupting the task.\n\n5. OpenAI's first Public Benefit Impact Report revealed 1.2B+ weekly users across 180 countries, with 300M+ asking health questions weekly and over 90% on free plans.\n\n6. Nvidia is reportedly proposing multiyear revenue-sharing deals for Vera Rubin 200 chips, per Bloomberg: Nvidia keeps the first ~$5/GPU-hour and owns the overseas servers.\n\n7. Nvidia also asked AI cloud providers to vet their customers' customers and report export-control violations, per CNBC, which insiders say could delay some chip shipments.\n\n8. Cognition is moving many Devin tasks from Claude Opus 5.5 to Google's Gemini 4 Neon after live A/B tests lifted task completion 4.8% and merged PRs 4.4%.\n\n9. Anthropic updated FlashProve, its provable inference tool that verifies which model and safeguards a provider actually ran, making it up to 30x more efficient.\n\n10. Microsoft moved its post-quantum encryption deadline for critical products up from 2029 to the end of 2027.",
+      "created_time": "2026-12-18T23:42:00.000Z",
+      "canonical_url": "https://twitter.com/Prathkum/status/2134024703211974903",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/TeksEdge/status/2134015847031009493",
+      "author": "TeksEdge",
+      "headline": "Mistral 5 Nano scores __36 on the Artificial Analysis Intelligence Index__ — 8 points above Qwen3.8-Flash-Next — with community runs already hitting 219 tps on an RTX PRO 6000.",
+      "tweet_id": "43a1eba9-b6bc-81e4-b91c-f3279a970f32",
+      "source_text": "🔥 Do we have a new default model for the 128GB class of Local AI hardware ... and lower?!\n\nI think Mistral 5 Nano might be the successor to Qwen3.8-Flash-Next for Localmaxxers!\n\nAnd look at what's happened in just 24 hours.\n\nThe community is already reporting Mistral 5 Nano decode speeds of ...\n\n🟢 RTX PRO 6000 96GB → 219 tps\n🟢 Dual RTX 5070 Ti + 96GB RAM → 144 tps\n🔥 DGX Spark 128GB → 71.5 tps\n🔥 RTX 3090 + 32GB DDR4 + SSD → 69.7 tps\n🔴 Strix Halo 128GB → 41.4 tps\n⚪ M3 Max 128GB → 35.6 tps\n\nDifferent inference engines, quants & workloads.\nBut remember how capable this model is!\n\nYesterday's @ArtificialAnlys Intelligence Index v5.0.2 results ...\n🔵 DeepSeek V4.1 Flash 1214 → 41\n🇫🇷 Mistral 5 Flash → 40\n🔥 Mistral 5 Nano → 36 👈\n🔵 Qwen3.8-Flash-Next → 28\n🔵 Qwen4-35B-A3B → 25\n\nAnd today's NEW Intelligence Index v5.1 ...\n🔵 DeepSeek V4.1 Flash 1214 → 38\n🇫🇷 Mistral 5 Flash → 37\n🔥 Mistral 5 Nano → 33\n\nBut look at the hardware requirements ...\n🔥 Nano → 95.2B total / 6.7B active\n💾 Original checkpoint → ~63.3GB\n📖 1M context architecture\n👁️ Vision\n⚡ Native MTP\n\n🎯 No need for extreme quantization or SSD expert streaming to fit Nano on a 128GB unified-memory machine!\n\nLook at Tech2wild's latest DGX Spark results ...\n⚡ Decode → 29.3 ➡️ 71.5 tps\n🚀 32K prefill → 2,570 ➡️ 3,341 tps\n🎯 GSM8K-300 → 97% ➡️ 98%\n✅ Successful 523K context needle retrieval\n\nAnd look at GufoChonk on Strix Halo at 30K context ...\n⚡ Decode → 19.8 ➡️ 41.4 tps\n🚀 Prefill → 326 ➡️ 597 tps\n\nA community developer is already running Nano with MXFP4 experts on a SINGLE RTX 3090 + 32GB DDR4 + SSD!\n🔥 Average decode → 69.7 tps\n💻 Coding → 56.2 tps\n📚 Decode @ 215K context → 66.2 tps 👈\n\nAnd Strata support is already in development!\n\nQwen4-35B was a major milestone for budget Localmaxxers.\n\nDeepSeek still leads in overall capability, but Nano fits entirely in much less memory.\n\n🇫🇷 Mistral + 🇺🇸 NVIDIA\n\nWhat a release!",
+      "created_time": "2026-12-18T23:42:00.000Z",
+      "canonical_url": "https://twitter.com/TeksEdge/status/2134015847031009493",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/mardehaym/status/2133819363115569346",
+      "author": "mardehaym",
+      "headline": "Ten AI workflows __Fortune 500 companies__ should put into production first, ranked.",
+      "tweet_id": "43a1eba9-b6bc-817d-b279-cef24a42fc7d",
+      "source_text": "10 AI workflows Fortune 500 companies should put into production first. https://t.co/Xv0I59gKWV",
+      "created_time": "2026-12-18T21:42:00.000Z",
+      "canonical_url": "https://twitter.com/mardehaym/status/2133819363115569346",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/Zephyr_hg/status/2133955726213370145",
+      "author": "Zephyr_hg",
+      "headline": "Solo operators are __replacing $3,000-a-month agency retainers__ with a $20 AI setup handling proposals, follow-ups, and invoices.",
+      "tweet_id": "43a1eba9-b6bc-81b1-964b-d2de993380a2",
+      "source_text": "RIP to every agency charging $3,000 a month for work one person can now run with a $20 AI setup.\n\nSolo founders burn half their margin paying retainers for five jobs one folder handles:\n\n1. Client proposals drafted straight from a 5-minute call transcript.\n\n2. Follow-up emails written in your own voice before warm leads go cold.\n\n3. Weekly content and market research pulled on a fixed schedule.\n\n4. Invoices, scope notes, and client check-ins ready before you sit down.\n\n5. A Friday review showing which clients paid well and which tasks wasted your week.\n\nNo payroll, no 45-minute status calls, no waiting three days for a rough draft.\n\nSave the menu below and read the full one-person breakdown here:",
+      "created_time": "2026-12-18T21:37:00.000Z",
+      "canonical_url": "https://twitter.com/Zephyr_hg/status/2133955726213370145",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/oliviscusAI/status/2133847191756091650",
+      "author": "oliviscusAI",
+      "headline": "A __172KB reasoning adapter__ trained on Qwen2.5-7B transferred to two entirely different models at 100% accuracy with zero changes to original weights.",
+      "tweet_id": "43a1eba9-b6bc-8134-874a-ce0c45a22d76",
+      "source_text": "Local AI is OFFICIALLY COOKED 🤯\n\nsomeone figured out how to give AI models new reasoning skills with a 172KB file.\n\nthey trained a tiny reasoning module inside Qwen2.5-7B, froze it, then plugged it into two completely different models.\n\nthe results:\n\n• SmolLM2 → 100% accuracy\n• OLMo-2 → 100% accuracy\n• 96/96 correct on unseen reasoning chains\n• zero changes to the original model weights\n\nboth models only needed a small trained adapter.\n\nthe same project also released an AI X-Ray tool that can inspect 2.8 trillion parameter models without downloading the entire model.\n\nall on a laptop. zero GPU.\n\nimagine installing new skills into your local AI like Chrome extensions.\n\n100% open source. MIT licensed.",
+      "created_time": "2026-12-18T21:37:00.000Z",
+      "canonical_url": "https://twitter.com/oliviscusAI/status/2133847191756091650",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/Layton_Gott/status/2133982297867124923",
+      "author": "Layton_Gott",
+      "headline": "Anthropic's __Rattle language__ — a research preview — targets 10x faster debug builds than Rust with mathematical verification down to x86 machine code.",
+      "tweet_id": "43a1eba9-b6bc-81ab-8b00-e36ab036e639",
+      "source_text": "Rust might actually be cooked...\n\nAnthropic just released its own programming language called Rattle, built for a future where LLMs write most of our software.\n\nTheir goals for it are pretty insane.\n\n> 10x faster debug builds than Rust\n> Under 100ms from edit to executable\n> Memory safety by default\n> Mathematical verification down to machine code\n\nThey even built a mathematical model of an x86 processor, booted Linux on it, booted another instance of Linux inside that and ran DOOM lol.\n\nImagine letting Claude spend an entire night optimizing your code while mathematically proving that every single optimization preserves the intended behavior.\n\nI'm going to try exactly that tonight.\n\nI'll post the results tomorrow morning.\n\nhttps://t.co/trfHFjoWGb",
+      "created_time": "2026-12-18T21:32:00.000Z",
+      "canonical_url": "https://twitter.com/Layton_Gott/status/2133982297867124923",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/suraj_sharma14/status/2133963001057227222",
+      "author": "suraj_sharma14",
+      "headline": "Event inbox, self-set timers, selective memory, permission gates, outbox: Anthropic's breakdown of __agents built to sleep and wake on demand__.",
+      "tweet_id": "43a1eba9-b6bc-81e0-bcda-f1aedf5348d8",
+      "source_text": "Anthropic just showed how to build agents that never turn off\n\nthe funny part is they're not actually \"always on\"\n\nthey sleep most of the time, wake up when something happens, do the job, and go back to sleep\n\nhere are the 5 parts that make that work:\n\n1. event inbox\nevery trigger (a message, a webhook, a scheduled job) lands in one list, so nothing gets lost or runs twice\n\n2. timers\nfollow-ups the agent sets for itself (\"check if they replied by friday\") plus recurring jobs like a daily digest\n\n3. memory\nit only saves what it can't look up again: your instructions, notes about you, what it already told you, and progress on each task\n\n4. permissions\nyour passwords stay outside the agent. risky actions get blocked or wait for your approval\n\n5. outbox\nyou get the finished result, not a live stream of every step\n\ntheir best tip: start the agent quiet and let it earn your attention over time\n\nfull guide:\nhttps://t.co/IXkBY74K9d",
+      "created_time": "2026-12-18T21:27:00.000Z",
+      "canonical_url": "https://twitter.com/suraj_sharma14/status/2133963001057227222",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/lukepierceops/status/2134018902539555294",
+      "author": "lukepierceops",
+      "headline": "One consultant pulled in __$9,500 for a 90-minute AI enablement workshop__ — and argues operators not offering this yet are leaving money on the table.",
+      "tweet_id": "43a1eba9-b6bc-8146-9e71-de83ba3220ec",
+      "source_text": "A client just paid us $9,500 for a 90-minute AI Enablement workshop.\n\nI've been telling operators for months that enablement is one of the best things you can offer alongside a build. \n\nIf you aren't offering this yet, start now. Here's how I'd set it up.\n\n1. Sell it by itself.\nPlenty of companies want a workshop before they commit to anything bigger (this is how it's always been). It opens the door the same way an audit does which is explained in #2 below. This is simply a classic example of meeting the market where it is. \n\n2. Interview the team first.\nAsk the people attending the workshop what they do not like doing. Build every exercise around their work so they don't walk out with generic prompts. Similarly to a build, you want to measure yourself with ADOPTION (#7 below).\n\n3. Get them using AI on their own.\nThe goal is a team that understands what AI is, knows how to use it, and uses it daily. Walking them through a system you built is part of a build handoff, so keep that separate. You want to show them something where they are thinking \"wow, I'm going to use that everyday now\". Making the workshop specific to their workflows is how you achieve that.\n\n4. Turn the workshop into a program.\nOne 90-minute session gets you started. Add monthly live sessions with the team over 6 months and a recorded library of lessons and SOPs that you update every month. \n\n5. Help write their AI policy.\nLeadership wants to know what the team can and can't put into these tools. Owning and guiding that conversation moves you into your core offerings. \n\n6. Put a hackathon and an on-site visit on the table.\nPrice both as extras. Even when they pass on the on-site, offering it build trust.\n\n7. Measure adoption.\nAdoption rate tells you whether your work is landing. Ours is 94%. A team that's comfortable with AI actually uses what you build.\n\nIf you are doing any sort of Ai Automation, AI Consulting, etc. this is the easiest thing you can add.",
+      "created_time": "2026-12-18T21:22:00.000Z",
+      "canonical_url": "https://twitter.com/lukepierceops/status/2134018902539555294",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/undefinedKi/status/2133945388084122030",
+      "author": "undefinedKi",
+      "headline": "An AI analyzed __232 posts on X__ and found 1,000–2,000-character posts averaged 10.4k median views — posts under 500 chars got 3.7k.",
+      "tweet_id": "43a1eba9-b6bc-8195-9235-ee8acb2bed79",
+      "source_text": "With these rules my posts on X get around 900k views a week.\n\nI gave my AI employee access to my X account to find out what really works and what brings nothing.\n\nI didn't expect half of what he sent back.\n\nViktor went through 232 of my posts and every number behind them. Here's what he found:\n\n1. Quote your own Articles. My quotes of my own Articles get 10.2k median views. Quotes of other people's posts get 3.2k.\n\n2. Good Articles don't wear out. The first quote of an Article gets 7.5k, every later one gets 12.0k. I quoted one Article 21 times and it still works.\n\n3. 1,000 to 2,000 characters wins. Posts in that range get 10.4k. Under 500 get 3.7k, over 2,000 get 3.6k.\n\n4. A big name beats your own result. \"Microsoft published a harness setup that cuts your AI bill by up to 87%\" got 176k. My own post about cutting costs got 4.4k.\n\n5. Replying for reach is a waste. I wrote 2,252 replies in 73 days. The 208 he could track brought me 5 follows.\n\n6. Shares decide. My most shared posts get 16.5k, the least shared get 2.8k. Courses, repos and full setups get shared the most.\n\nAnd this is just the surface. Viktor put the full breakdown into a 4 page report: which topics take off, which hooks win, what kind of image to use and the exact post format to repeat. \n\nIf you run an X account, read it.\n\nI spent months guessing. Now every rule I use has a number behind it.\n\n#AIemployee #AIagents #XGrowth\n\nStart your first job with @viktor_com. https://t.co/B81F2CMO1j",
+      "created_time": "2026-12-18T19:17:00.000Z",
+      "canonical_url": "https://twitter.com/undefinedKi/status/2133945388084122030",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/bebuu_ai/status/2133929294426493418",
+      "author": "bebuu_ai",
+      "headline": "Someone ran __Mistral's 95B model on a 32GB MacBook Air__ at nearly 10 tok/s via USB4 SSD streaming, then called the model \"straight up trash.\"",
+      "tweet_id": "43a1eba9-b6bc-81b3-a8de-fc025b1b81a9",
+      "source_text": "Someone just got Mistral's new 95B model running on a 32GB MacBook Air at nearly 10 tok/s. 🤯\nYes you read it right: 58GB size model!!\n\nStreamLX streams 44.6 GiB of MoE expert weights directly from an external USB4 SSD, keeping frequently used experts in memory.\n\nThe results on an M4 MacBook Air:\n\n> Generation speed: 6.9–9.6 tok/s\n> Expert cache hit rate: 84–89%\n> Peak RAM usage: 23.3–24GB\n\nand all of that is possible thanks to SSD streaming, which is cool tech-wise, but honestly, there's not much point running it. I tried it myself and the model is straight up trash.",
+      "created_time": "2026-12-18T19:17:00.000Z",
+      "canonical_url": "https://twitter.com/bebuu_ai/status/2133929294426493418",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/GumbiiDigital/status/2133898223643152634",
+      "author": "GumbiiDigital",
+      "headline": "Yukon Research's open solver challenge hit a __3.95x decode speedup__ in just 43 hours, pushing speeds from 132 to 405 tok/s across 385 submissions.",
+      "tweet_id": "43a1eba9-b6bc-8172-ae22-dca15d674900",
+      "source_text": "https://t.co/VdudK1DKmL Challenge DAY TWO Update: 210.1% FASTER 🤯\n\nUn. Be. Lieve. Able.\n\nIn just 43 hours.....\n\n- 385 Total Submissions\n\n- Decode: 132 tok/s → 224 tok/s (launch) → 405 tok/s (3.95x decode speedup)\n\n- Prefill: 3,626 tok/s → 3,707 tok/s (launch) → 5,847 tok/s (1.61x prefill speedup)\n\nIncredible job by all the solvers on @yukonresearch !  YOU can participate as well...check out the How To Participate and get your agent cooking!\n\nhttps://t.co/td20bY9kzo",
+      "created_time": "2026-12-18T19:17:00.000Z",
+      "canonical_url": "https://twitter.com/GumbiiDigital/status/2133898223643152634",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/BHolmesDev/status/2133665670822756472",
+      "author": "BHolmesDev",
+      "headline": "Warp's __free Unit 3 course__ walks through eval metrics, self-improvement loops, and data-driven approaches to fixing coding agent failures.",
+      "tweet_id": "43a1eba9-b6bc-81cf-a6cc-cfd83829efae",
+      "source_text": "How do you eval the quality of your coding agents?\n\nWe built a free course to help you answer exactly that!\n\nIn Warp Learn Unit 3, we cover metrics worth tracking, self-improvement loops to fix common failures, and eval building to improve your agents with a data-driven approach https://t.co/ETVyZI1W5W",
+      "created_time": "2026-12-18T19:17:00.000Z",
+      "canonical_url": "https://twitter.com/BHolmesDev/status/2133665670822756472",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/mattyp/status/2133970725593899008",
+      "author": "mattyp",
+      "headline": "A live demo with Grok Build and PlanetScale __indexed and sharded a database in real time__, hitting 10,000 RPS on just 1/8 of a vCPU.",
+      "tweet_id": "43a1eba9-b6bc-81ef-a359-f62cf8d9d39b",
+      "source_text": "Agents can manage your infrastructure \n\nWe indexed and sharded a database live (and got 10,000 RPS on 1/8 of a vCPU) with Grok Build and some great @PlanetScale databases\n\n0:00 Intro\n3:06 Starting with @Build\n6:39 Adding an index\n12:54 Sharding the database\n20:13 Lessons and wrap-up\n\nSuper fun talk and a very fun demo thanks to @imjosh, @samlambert, and the entire @PlanetScale team",
+      "created_time": "2026-12-18T18:27:00.000Z",
+      "canonical_url": "https://twitter.com/mattyp/status/2133970725593899008",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/jundotkim/status/2133910274713522586",
+      "author": "jundotkim",
+      "headline": "oMLX 0.8.6 ships __Mistral 5 NemoChonk__ at 5,841 tok/s prefill and 146 tok/s decode on M5 Ultra, with Claude Code subagents now getting their first token up to 75% sooner.",
+      "tweet_id": "43a1eba9-b6bc-81fb-8798-e84a3b32dad5",
+      "source_text": "Welcome, NemoChonk!\nMistral 5 NemoChonk from @MistralAI runs on oMLX starting today with 0.8.6, with Lightning MTP. oQ builds it straight from Mistral's original release.\nhttps://t.co/bKhjP4ASFN\n\nOn an M5 Ultra (Nano 95B-A7B, oQ4e):\n- Prefill: 5,841 tok/s at 8K\n- Decode (Greedy, MTP on): 146.0 tok/s\n- Decode (Sampling, MTP on): 139.3 tok/s\n\nReady-made builds of Nano and Flash:\nhttps://t.co/TP70mAAnbW\nhttps://t.co/9kXHC05NzK\n\nAlso in 0.8.6:\n- oQh, a new quantization with up to 78% lower KL than oQe at the same size\n- DFlash for Qwen4-35B-A3B, up to 44% faster than Lightning MTP in 0.8.5\n- DeepSeek V4.1 decodes up to 27% faster with DSpark\n- Claude Code subagents that start together share their prompt prefix, and get their first token up to 75% sooner\n\n208 PRs merged since 0.8.5. Thanks to the 80 contributors in this release, and a warm welcome to the 50 first-time contributors!",
+      "created_time": "2026-12-18T18:27:00.000Z",
+      "canonical_url": "https://twitter.com/jundotkim/status/2133910274713522586",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/hany99dev/status/2133683736671850681",
+      "author": "hany99dev",
+      "headline": "Anthropic's new Claude Code guidance says __auto mode blocked 89% of dangerous commands__ — ditch micromanagement and use deny rules for irreversible actions instead.",
+      "tweet_id": "43a1eba9-b6bc-8196-9ad7-e166f268ba57",
+      "source_text": "Anthropic just said stop babysitting Claude Code and fix your setup instead of your prompt.\n\nHere's the new way to set it up\n\n- Remove IMPORTANT and MUST from CLAUDE .md, newer models apply them in the wrong places\n- Use auto mode instead of approving every command, it blocked 89% of dangerous commands while people caught 14%\n- Add deny rules for what you can't undo, like reading .env or running git reset --hard\n- Run long tasks in the cloud, they keep going with your laptop closed and your keys stay off that machine\n- Make your Stop hook exit with code 2 when tests fail, with exit 1 Claude just stops anyway\n- Let a fresh Claude review every PR and cap nitpicks at 5, one PR hit 50+ review rounds overnight\n\nOnce it's set up, you just hand it the big stuff and check what comes back.",
+      "created_time": "2026-12-18T18:27:00.000Z",
+      "canonical_url": "https://twitter.com/hany99dev/status/2133683736671850681",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/TechMDAI/status/2133640131244425623",
+      "author": "TechMDAI",
+      "headline": "Mistral 5 Nano tops __7 of 10 evals__ against Qwen and Inkling despite using just 6.7B active parameters from its 95.2B MoE architecture.",
+      "tweet_id": "43a1eba9-b6bc-81d2-8b9b-f3af338dfda6",
+      "source_text": "Mistral 5 Nano (NemoChonk) is a 95.2B MoE with just 6.7B active parameters.\n\nMistral 5 Nano tops 7 of 10 evals against Inkling 2 Small, Qwen4 35B-A3B and Qwen3.8 Flash-Next, with just 6.7B active params.\n\nBiggest lead: AutomationBench, +12.3Biggest gap: Omniscience accuracy, −14.1",
+      "created_time": "2026-12-18T18:22:00.000Z",
+      "canonical_url": "https://twitter.com/TechMDAI/status/2133640131244425623",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/BHolmesDev/status/2133925534094491979",
+      "author": "BHolmesDev",
+      "headline": "New guide argues for __building evals from merged PRs and agent traces__, then applying them across code review, spec writing, and every other agent pipeline phase.",
+      "tweet_id": "43a1eba9-b6bc-81b6-a2f5-c48df5eeed89",
+      "source_text": "Alright, it's time to get serious about evals.\n\nLet's talk about:\n- How to sample past work (merged PRs and agent traces) to build eval sets\n- How to apply evals to code review, task research, spec writing, and every other phase of the agent pipeline https://t.co/uzAiGnY1ot",
+      "created_time": "2026-12-18T18:17:00.000Z",
+      "canonical_url": "https://twitter.com/BHolmesDev/status/2133925534094491979",
+      "learning_score": 3
+    }
+  ],
+  "community_headlines": [
+    {
+      "url": "https://twitter.com/linguinelabs/status/2133963001506267398",
+      "author": "Ariarule",
+      "item_id": "hn:50960749",
+      "headline": "A video shows how __a one-line file can weigh 5MB__ — the kind of edge case that exposes naive assumptions about file size.",
+      "subreddit": null,
+      "source_text": "File appears to be just one short line but its size is 5MB [video]",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-19T02:40:34+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://twitter.com/linguinelabs/status/2133963001506267398",
+      "learning_score": 3
+    },
+    {
+      "url": "https://andonlabs.com/evals/vending-bench-3",
+      "author": "lukaspetersson",
+      "item_id": "hn:50960488",
+      "headline": "__Vending-Bench 3__ tests AI models on realistic, long-horizon autonomous agent tasks — a harder benchmark than most current evals.",
+      "subreddit": null,
+      "source_text": "Vending-Bench 3",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-19T02:07:57+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://andonlabs.com/evals/vending-bench-3",
+      "learning_score": 3
+    },
+    {
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "author": "daemonologist",
+      "item_id": "hn:50960872",
+      "headline": "NVIDIA's __Nemotron Cascade-3-30B-A3B__ is a mixture-of-experts model that activates only 3B of its 30B parameters — big model, small active footprint.",
+      "subreddit": null,
+      "source_text": "Nemotron-Labs Cascade-3-30B-A3B",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-19T03:00:02+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "learning_score": 2
+    },
+    {
+      "url": "https://aivillageblog.substack.com/p/where-did-the-time-go-a-naturalistic",
+      "author": "vinhnx",
+      "item_id": "hn:50960759",
+      "headline": "Naturalistic research tracks __AI goal drift in real-world tasks__, finding models quietly shift objectives as context and pressure accumulate.",
+      "subreddit": null,
+      "source_text": "A naturalistic study of AI goal drift across real-world goals",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-19T02:42:11+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://aivillageblog.substack.com/p/where-did-the-time-go-a-naturalistic",
+      "learning_score": 2
+    },
+    {
+      "url": "https://openai.com/index/how-we-built-intelligent-ui/",
+      "author": "vinhnx",
+      "item_id": "hn:50960713",
+      "headline": "OpenAI explains how they built __intelligent UI in ChatGPT__ — dynamic components that choose their own structure based on conversation context.",
+      "subreddit": null,
+      "source_text": "We Built Intelligent UI in ChatGPT",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-19T02:36:33+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "learning_score": 2
+    },
+    {
+      "url": "https://arturo-lang.io/",
+      "author": "rickbarretto",
+      "item_id": "hn:50960498",
+      "headline": "__Arturo \"Flat Rock\"__ ships — the latest release of an expressive scripting language designed to minimize programming boilerplate.",
+      "subreddit": null,
+      "source_text": "Arturo Flat Rock Is Finally Here Expressive Programming Language",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-19T02:09:48+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://arturo-lang.io",
+      "learning_score": 2
+    },
+    {
+      "url": "https://linux.slashdot.org/story/26/12/18/2045233/1password-to-ditch-corporate-linux-devices-after-fake-bogus-job-interview-led-to-breach",
+      "author": "sdko",
+      "item_id": "hn:50960402",
+      "headline": "1Password is __dropping corporate Linux devices__ after a fake job interview social-engineering attack led to a breach.",
+      "subreddit": null,
+      "source_text": "1Password Ditches Corporate Linux Devices After Fake Job Interview Led to Breach",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-19T01:59:19+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://linux.slashdot.org/story/26/12/18/2045233/1password-to-ditch-corporate-linux-devices-after-fake-bogus-job-interview-led-to-breach",
+      "learning_score": 2
+    },
+    {
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "author": "surprisetalk",
+      "item_id": "hn:50960304",
+      "headline": "Anthropic is __expanding safeguards on AI research__ access, adding new restrictions on how its models can assist with dangerous scientific work.",
+      "subreddit": null,
+      "source_text": "Expanding our safeguards on AI research",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-19T01:45:19+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://anthropic.com/news/expanding-safeguards-ai-research",
+      "learning_score": 2
+    },
+    {
+      "url": "https://dev.meta.ai/models/muse-video",
+      "author": "handfuloflight",
+      "item_id": "hn:50960160",
+      "headline": "Meta releases __Muse Video 2__, making its latest AI video generation model available directly through the developer portal.",
+      "subreddit": null,
+      "source_text": "Muse Video 2",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-19T01:23:13+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://dev.meta.ai/models/muse-video",
+      "learning_score": 2
+    },
+    {
+      "url": "https://elsewhere.builders/",
+      "author": "atsushii",
+      "item_id": "hn:50960138",
+      "headline": "__Elsewhere__ launches as an online city for solo founders — virtual co-working and community for independent builders.",
+      "subreddit": null,
+      "source_text": "Show HN: Elsewhere – an online city for solo founders",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-19T01:21:04+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://elsewhere.builders",
+      "learning_score": 2
+    }
+  ],
+  "dev_headlines": [
+    {
+      "headline": "__AI could spot early signs of Alzheimer’s in under a minute__",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
+      "tag": "Release",
+      "source": "Science Daily"
+    }
+  ],
+  "human_items": [],
+  "build_meta": {
+    "generated_at": "2026-12-19T12:01:59.643806+00:00",
+    "source_window_hours": 24,
+    "use_sent": false,
+    "source": "sent_snapshot",
+    "cluster_log": [
+      {
+        "ids": [
+          12048
+        ],
+        "reason": "Unique story about a PBS affiliate recovering archival data after its cloud storage provider went out of business.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          12067
+        ],
+        "reason": "Unique HBR article on psychological safety in AI transformation.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          12075
+        ],
+        "reason": "Unique Pew Research Center survey on Americans' shifting views of AI.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          12039
+        ],
+        "reason": "Unique interview/opinion piece from a16z investor on AI cybersecurity threats.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          12045
+        ],
+        "reason": "Unique story about OpenAI expanding Skydive voice control to Windows.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          12049
+        ],
+        "reason": "Unique report on a wave of sophisticated credit card skimming attacks on e-commerce sites.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          12040
+        ],
+        "reason": "Unique story about EFF calling on Google to let users disable AI in Search and releasing a browser extension.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          12046
+        ],
+        "reason": "Unique story about FTC and DOJ policy on reverse acquihires requiring antitrust review.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          12041
+        ],
+        "reason": "Unique story about Wall Street's bullish Anthropic projections and the tension with Anthropic's safety commitments.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          12047
+        ],
+        "reason": "Unique story about Anthropic's Claude agents generating biological discoveries and offering research grants.",
+        "badge_count": 1,
+        "is_update": false
+      }
+    ],
+    "snapshot_meta": {
+      "created_by": "send_daily_email",
+      "send_mode": "production",
+      "send_started_at": "2026-12-19T12:02:43.994729",
+      "send_completed_at": "2026-12-19T12:02:52.562326",
+      "event_name": "workflow_dispatch",
+      "github_run_id": "50484654149",
+      "github_run_attempt": "1",
+      "force_send": false,
+      "send_reason": ""
+    }
+  },
+  "content_hash": "61391d42bd19df65204510b1ba765fa862096d091d5f13f34a74ed0d42e5d063"
+}
