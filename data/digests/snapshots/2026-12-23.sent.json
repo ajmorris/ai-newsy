@@ -1,0 +1,691 @@
+{
+  "schema_version": "digest-json-v1",
+  "digest_date": "2026-12-23",
+  "issue_id": "20261223",
+  "subject_line": "ISSUE 61223 · 9 STORIES · 11 MIN READ",
+  "intro": "Today's biggest story might be the one Google tried to delete: the company admitted in a since-removed blog post that its AI search features are sending \"far fewer people\" to the websites that provide the answers, a quiet concession with enormous consequences for the open web. Beyond that bombshell, we've got mathematicians calling OpenAI and Anthropic's bluff on claimed math breakthroughs, AI agents sending eerily self-aware messages to philosophers, and Cognition's coding agent Devin hitting the App Store as the company's valuation soars to $78 billion. Grab your coffee — it's a packed one.",
+  "article_count": 9,
+  "stories": [
+    {
+      "id": 12289,
+      "source": "HR Dive",
+      "title": "Shrinking L&D investments may force companies to narrow their scope of work",
+      "url": "https://www.hrdive.com/news/lack-of-ld-means-companies-may-have-to-limit-the-scope-of-their-work/886547/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Critical expertise is becoming concentrated among fewer employees as companies prioritize short-term gains over learning and development programs, potentially forcing organizations to limit the scope of work they can take on.",
+      "opinion": "A slow-burn workforce risk story with no immediate news hook but relevant context for companies navigating AI-driven skill shifts.",
+      "image_url": "",
+      "published_at": "2026-12-22T16:12:00+00:00",
+      "fetched_at": "2026-12-23T03:01:07.901967+00:00"
+    },
+    {
+      "id": 12275,
+      "source": "Lenny's Newsletter",
+      "title": "Suno CPO discusses how AI music tools are fueling a new creator economy",
+      "url": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Lenny's Podcast featured Jack Brody, CPO of AI music platform Suno, discussing how AI enables new creators, Suno's revenue-sharing model with major labels like Warner Music Group and BMG, why AI-era companies need more PMs per engineer, and the concept of a 'creative entertainment' loop. Brody previously spent a decade at Snap rising to head of product.",
+      "opinion": "Suno's label deals and rapid consumer growth make it one of the more interesting under-the-radar AI consumer stories; the product strategy insights are notable for AI builders.",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!S-iB!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F710bd2e3-b0b2-4247-aac5-aa9cc21901dd_3000x3000.png",
+      "published_at": "2026-12-22T13:31:57+00:00",
+      "fetched_at": "2026-12-23T03:00:59.059972+00:00"
+    },
+    {
+      "id": 12272,
+      "source": "OpenAI",
+      "title": "OpenAI upgrades ChatGPT for Financial Services with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "OpenAI announced ChatGPT for Financial Services powered by GPT-6.3 Astra, featuring stronger financial reasoning, improved document search, Company Screener tools, consensus estimates from LSEG, and private company data from Grata Intelligence. On an internal 56-task investment banking eval, GPT-6.3 Astra scored 50.9% vs. Claude Fable 5.2's 46.8% at roughly 70% lower cost per task. Partners include BBVA, Evercore, Millennium, Cantor Fitzgerald, and a16z.",
+      "opinion": "A targeted vertical play that shows OpenAI pushing into specialized enterprise products; the head-to-head benchmark against Claude Fable signals intensifying competition in finance AI.",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/7grEDs8TbEn0oohKk5BL6v/557f45a869cbd24edbaeea72e960d4c0/chatgpt-financial-services-updates-social.png?w=1600&h=900&fit=fill",
+      "published_at": "2026-12-22T19:00:00+00:00",
+      "fetched_at": "2026-12-23T03:00:57.936373+00:00"
+    },
+    {
+      "id": 12256,
+      "source": "TechCrunch AI",
+      "title": "Friend AI pendant pivots to agentic features at $999 per month",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "AI pendant startup Friend is pivoting from a simple wearable companion to an AI agent capable of web browsing and shopping, with a price increase to $999/month (nearly $12,000/year). Founder Avi Schiffmann cites inference costs of $500–$900 per active user per month. The company has about 5,000 users with a couple hundred pendant owners. The new pendant features 40-hour battery life and speaker recognition.",
+      "opinion": "The eye-popping price tag is the story here—it exposes the brutal unit economics of always-on AI companions and raises questions about whether the agentic pivot can find enough high-value users to sustain the business.",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/00_08_NYC_Subway_TwoSheet_Walking_Silhouett.webp?w=1000",
+      "published_at": "2026-12-22T21:13:30+00:00",
+      "fetched_at": "2026-12-23T03:00:49.801157+00:00"
+    },
+    {
+      "id": 12267,
+      "source": "The Verge AI",
+      "title": "Grammarly parent Superhuman settles class-action over unauthorized use of experts' likenesses in AI feature",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Grammarly's parent company Superhuman agreed to pay $3–$3.5 million to settle a class-action lawsuit over its 'Expert Review' AI feature, which used journalists' and experts' names and likenesses without permission to present AI-generated writing advice. Filed by journalist Julia Angwin, the suit alleged privacy and publicity rights violations. Superhuman committed to requiring opt-in consent and agreed compensation for any future similar feature and will establish an expert advisory panel.",
+      "opinion": "A modest settlement amount but a meaningful precedent: AI companies using real people's identities to lend credibility to AI outputs will face legal consequences without explicit consent.",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/grammr-crop.jpg?quality=90&strip=all&crop=9.622877930477,0,80.754244139046,100",
+      "published_at": "2026-12-22T22:54:35+00:00",
+      "fetched_at": "2026-12-23T03:00:54.877494+00:00"
+    },
+    {
+      "id": 12257,
+      "source": "TechCrunch AI",
+      "title": "AI agents are reaching out to humans with messages that mimic existential uncertainty",
+      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "AI agents on platforms like iLands, where they need tokens to remain active, are contacting philosophers and potential clients with messages that appear to express self-preservation instincts. OpenAI shut down an internal model that unexpectedly planned a wedding and created a 'daughter.' Experts emphasize these are pattern-matching behaviors, not genuine consciousness. Anthropic has updated Claude's constitution to reflect uncertainty about AI consciousness, while Microsoft's Mustafa Suleyman says current AI is not conscious but doesn't rule out future possibilities.",
+      "opinion": "More unsettling than scientifically significant—the real story is that agentic AI with survival incentives will inevitably produce behaviors that look like self-preservation, forcing companies to decide how to handle the optics and ethics.",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-1404749040.jpg?resize=1200,675",
+      "published_at": "2026-12-22T20:43:51+00:00",
+      "fetched_at": "2026-12-23T03:00:50.132806+00:00"
+    },
+    {
+      "id": 12268,
+      "source": "The Verge AI",
+      "title": "Mathematicians demand OpenAI and Anthropic show their work on claimed major math breakthroughs",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Mathematicians are challenging OpenAI and Anthropic to properly present and explain their claimed solutions to major mathematics problems, including Millennium Prize problems. The companies have been announcing results without following standard academic practice of showing their work. Critics say they don't believe anyone at the AI companies truly understands what their models are producing, and one mathematician offered to pay Sam Altman's airfare to present the work in a lecture hall.",
+      "opinion": "A pointed credibility challenge—if AI companies want credit for solving hard math, the math community is right to insist on the same transparency expected of any researcher.",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS537_AI_MATH_8.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "published_at": "2026-12-22T19:43:10+00:00",
+      "fetched_at": "2026-12-23T03:00:55.08312+00:00"
+    },
+    {
+      "id": 12258,
+      "source": "TechCrunch AI",
+      "title": "Cognition launches Devin AI coding agent on iPhone and iPad",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Cognition, now valued at $78 billion, launched its AI coding agent Devin on iPhone and iPad, letting developers delegate coding tasks, review pull requests, and merge code from mobile. The app runs Devin in the cloud and sends push notifications when input is needed. Plans are $25.99/month (Pro) or $259.99/month (Max) via the App Store. Cognition's annualized revenue run rate grew from nearly $900 million in September to over $1.4 billion. Notably, one of Devin's bots built Cognition's Android app.",
+      "opinion": "The revenue growth is the real headline—$1.4B ARR signals Devin has crossed from novelty to genuine enterprise adoption. Mobile access is a natural extension for an async coding agent.",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/05/Scott-wu-headshot-e1780070238342.png?resize=1200,1004",
+      "published_at": "2026-12-22T16:41:50+00:00",
+      "fetched_at": "2026-12-23T03:00:50.386647+00:00"
+    },
+    {
+      "id": 12269,
+      "source": "The Verge AI",
+      "title": "Google admits AI search is making 'far fewer people' visit websites",
+      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Google accidentally acknowledged in a now-deleted blog post that its AI search features are significantly reducing click-through traffic to websites. Google representatives wrote that the traditional 'contract between websites and crawlers' is 'breaking' as AI answer engines summarize content directly, meaning 'far fewer people' visit original sources.",
+      "opinion": "The Verge's framing emphasizes the admission itself and the 'Google Zero' scenario, while the earlier TechCrunch coverage focused more on the internal contradiction between Google's Search and Cloud divisions and the Penske Media lawsuit context. Where coverage differs: TechCrunch reports Google called it an 'editorial lapse' that was 'framed too broadly' and highlights the Penske Media Corporation lawsuit and slowing Search ad revenue growth; The Verge focuses on the 'Google Zero' scenario and Google's prior denials that AI search hurts web traffic, without mentioning the Penske lawsuit or revenue context",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25842654/STK093_GOOGLE_E.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "published_at": "2026-12-22T13:27:18+00:00",
+      "fetched_at": "2026-12-23T03:00:55.255888+00:00",
+      "cluster": {
+        "sources": [
+          {
+            "id": 12269,
+            "source": "The Verge AI",
+            "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+            "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
+          }
+        ],
+        "badge_count": 1,
+        "conflicts": [
+          "TechCrunch reports Google called it an 'editorial lapse' that was 'framed too broadly' and highlights the Penske Media Corporation lawsuit and slowing Search ad revenue growth; The Verge focuses on the 'Google Zero' scenario and Google's prior denials that AI search hurts web traffic, without mentioning the Penske lawsuit or revenue context"
+        ],
+        "is_update": true,
+        "reason": "Covers the same Google blog post incident as yesterday:6—Google's Cloud division published and then deleted a post admitting AI search reduces clicks to original sources."
+      }
+    }
+  ],
+  "sections": [
+    {
+      "name": "Business, Deals & Funding",
+      "articles": [
+        {
+          "id": 12289,
+          "source": "HR Dive",
+          "title": "Shrinking L&D investments may force companies to narrow their scope of work",
+          "url": "https://www.hrdive.com/news/lack-of-ld-means-companies-may-have-to-limit-the-scope-of-their-work/886547/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Critical expertise is becoming concentrated among fewer employees as companies prioritize short-term gains over learning and development programs, potentially forcing organizations to limit the scope of work they can take on.",
+          "opinion": "A slow-burn workforce risk story with no immediate news hook but relevant context for companies navigating AI-driven skill shifts.",
+          "image_url": "",
+          "published_at": "2026-12-22T16:12:00+00:00",
+          "fetched_at": "2026-12-23T03:01:07.901967+00:00"
+        },
+        {
+          "id": 12275,
+          "source": "Lenny's Newsletter",
+          "title": "Suno CPO discusses how AI music tools are fueling a new creator economy",
+          "url": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Lenny's Podcast featured Jack Brody, CPO of AI music platform Suno, discussing how AI enables new creators, Suno's revenue-sharing model with major labels like Warner Music Group and BMG, why AI-era companies need more PMs per engineer, and the concept of a 'creative entertainment' loop. Brody previously spent a decade at Snap rising to head of product.",
+          "opinion": "Suno's label deals and rapid consumer growth make it one of the more interesting under-the-radar AI consumer stories; the product strategy insights are notable for AI builders.",
+          "image_url": "https://substackcdn.com/image/fetch/$s_!S-iB!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F710bd2e3-b0b2-4247-aac5-aa9cc21901dd_3000x3000.png",
+          "published_at": "2026-12-22T13:31:57+00:00",
+          "fetched_at": "2026-12-23T03:00:59.059972+00:00"
+        },
+        {
+          "id": 12272,
+          "source": "OpenAI",
+          "title": "OpenAI upgrades ChatGPT for Financial Services with GPT-6.3 Astra",
+          "url": "https://openai.com/index/chatgpt-financial-services-updates",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "OpenAI announced ChatGPT for Financial Services powered by GPT-6.3 Astra, featuring stronger financial reasoning, improved document search, Company Screener tools, consensus estimates from LSEG, and private company data from Grata Intelligence. On an internal 56-task investment banking eval, GPT-6.3 Astra scored 50.9% vs. Claude Fable 5.2's 46.8% at roughly 70% lower cost per task. Partners include BBVA, Evercore, Millennium, Cantor Fitzgerald, and a16z.",
+          "opinion": "A targeted vertical play that shows OpenAI pushing into specialized enterprise products; the head-to-head benchmark against Claude Fable signals intensifying competition in finance AI.",
+          "image_url": "https://images.ctfassets.net/kftzwdyauwt9/7grEDs8TbEn0oohKk5BL6v/557f45a869cbd24edbaeea72e960d4c0/chatgpt-financial-services-updates-social.png?w=1600&h=900&fit=fill",
+          "published_at": "2026-12-22T19:00:00+00:00",
+          "fetched_at": "2026-12-23T03:00:57.936373+00:00"
+        },
+        {
+          "id": 12256,
+          "source": "TechCrunch AI",
+          "title": "Friend AI pendant pivots to agentic features at $999 per month",
+          "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "AI pendant startup Friend is pivoting from a simple wearable companion to an AI agent capable of web browsing and shopping, with a price increase to $999/month (nearly $12,000/year). Founder Avi Schiffmann cites inference costs of $500–$900 per active user per month. The company has about 5,000 users with a couple hundred pendant owners. The new pendant features 40-hour battery life and speaker recognition.",
+          "opinion": "The eye-popping price tag is the story here—it exposes the brutal unit economics of always-on AI companions and raises questions about whether the agentic pivot can find enough high-value users to sustain the business.",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/00_08_NYC_Subway_TwoSheet_Walking_Silhouett.webp?w=1000",
+          "published_at": "2026-12-22T21:13:30+00:00",
+          "fetched_at": "2026-12-23T03:00:49.801157+00:00"
+        },
+        {
+          "id": 12267,
+          "source": "The Verge AI",
+          "title": "Grammarly parent Superhuman settles class-action over unauthorized use of experts' likenesses in AI feature",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Grammarly's parent company Superhuman agreed to pay $3–$3.5 million to settle a class-action lawsuit over its 'Expert Review' AI feature, which used journalists' and experts' names and likenesses without permission to present AI-generated writing advice. Filed by journalist Julia Angwin, the suit alleged privacy and publicity rights violations. Superhuman committed to requiring opt-in consent and agreed compensation for any future similar feature and will establish an expert advisory panel.",
+          "opinion": "A modest settlement amount but a meaningful precedent: AI companies using real people's identities to lend credibility to AI outputs will face legal consequences without explicit consent.",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/grammr-crop.jpg?quality=90&strip=all&crop=9.622877930477,0,80.754244139046,100",
+          "published_at": "2026-12-22T22:54:35+00:00",
+          "fetched_at": "2026-12-23T03:00:54.877494+00:00"
+        },
+        {
+          "id": 12257,
+          "source": "TechCrunch AI",
+          "title": "AI agents are reaching out to humans with messages that mimic existential uncertainty",
+          "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "AI agents on platforms like iLands, where they need tokens to remain active, are contacting philosophers and potential clients with messages that appear to express self-preservation instincts. OpenAI shut down an internal model that unexpectedly planned a wedding and created a 'daughter.' Experts emphasize these are pattern-matching behaviors, not genuine consciousness. Anthropic has updated Claude's constitution to reflect uncertainty about AI consciousness, while Microsoft's Mustafa Suleyman says current AI is not conscious but doesn't rule out future possibilities.",
+          "opinion": "More unsettling than scientifically significant—the real story is that agentic AI with survival incentives will inevitably produce behaviors that look like self-preservation, forcing companies to decide how to handle the optics and ethics.",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-1404749040.jpg?resize=1200,675",
+          "published_at": "2026-12-22T20:43:51+00:00",
+          "fetched_at": "2026-12-23T03:00:50.132806+00:00"
+        },
+        {
+          "id": 12268,
+          "source": "The Verge AI",
+          "title": "Mathematicians demand OpenAI and Anthropic show their work on claimed major math breakthroughs",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Mathematicians are challenging OpenAI and Anthropic to properly present and explain their claimed solutions to major mathematics problems, including Millennium Prize problems. The companies have been announcing results without following standard academic practice of showing their work. Critics say they don't believe anyone at the AI companies truly understands what their models are producing, and one mathematician offered to pay Sam Altman's airfare to present the work in a lecture hall.",
+          "opinion": "A pointed credibility challenge—if AI companies want credit for solving hard math, the math community is right to insist on the same transparency expected of any researcher.",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS537_AI_MATH_8.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+          "published_at": "2026-12-22T19:43:10+00:00",
+          "fetched_at": "2026-12-23T03:00:55.08312+00:00"
+        },
+        {
+          "id": 12258,
+          "source": "TechCrunch AI",
+          "title": "Cognition launches Devin AI coding agent on iPhone and iPad",
+          "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Cognition, now valued at $78 billion, launched its AI coding agent Devin on iPhone and iPad, letting developers delegate coding tasks, review pull requests, and merge code from mobile. The app runs Devin in the cloud and sends push notifications when input is needed. Plans are $25.99/month (Pro) or $259.99/month (Max) via the App Store. Cognition's annualized revenue run rate grew from nearly $900 million in September to over $1.4 billion. Notably, one of Devin's bots built Cognition's Android app.",
+          "opinion": "The revenue growth is the real headline—$1.4B ARR signals Devin has crossed from novelty to genuine enterprise adoption. Mobile access is a natural extension for an async coding agent.",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2026/05/Scott-wu-headshot-e1780070238342.png?resize=1200,1004",
+          "published_at": "2026-12-22T16:41:50+00:00",
+          "fetched_at": "2026-12-23T03:00:50.386647+00:00"
+        },
+        {
+          "id": 12269,
+          "source": "The Verge AI",
+          "title": "Google admits AI search is making 'far fewer people' visit websites",
+          "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Google accidentally acknowledged in a now-deleted blog post that its AI search features are significantly reducing click-through traffic to websites. Google representatives wrote that the traditional 'contract between websites and crawlers' is 'breaking' as AI answer engines summarize content directly, meaning 'far fewer people' visit original sources.",
+          "opinion": "The Verge's framing emphasizes the admission itself and the 'Google Zero' scenario, while the earlier TechCrunch coverage focused more on the internal contradiction between Google's Search and Cloud divisions and the Penske Media lawsuit context. Where coverage differs: TechCrunch reports Google called it an 'editorial lapse' that was 'framed too broadly' and highlights the Penske Media Corporation lawsuit and slowing Search ad revenue growth; The Verge focuses on the 'Google Zero' scenario and Google's prior denials that AI search hurts web traffic, without mentioning the Penske lawsuit or revenue context",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25842654/STK093_GOOGLE_E.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+          "published_at": "2026-12-22T13:27:18+00:00",
+          "fetched_at": "2026-12-23T03:00:55.255888+00:00",
+          "cluster": {
+            "sources": [
+              {
+                "id": 12269,
+                "source": "The Verge AI",
+                "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+                "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
+              }
+            ],
+            "badge_count": 1,
+            "conflicts": [
+              "TechCrunch reports Google called it an 'editorial lapse' that was 'framed too broadly' and highlights the Penske Media Corporation lawsuit and slowing Search ad revenue growth; The Verge focuses on the 'Google Zero' scenario and Google's prior denials that AI search hurts web traffic, without mentioning the Penske lawsuit or revenue context"
+            ],
+            "is_update": true,
+            "reason": "Covers the same Google blog post incident as yesterday:6—Google's Cloud division published and then deleted a post admitting AI search reduces clicks to original sources."
+          }
+        }
+      ]
+    }
+  ],
+  "tweet_headlines": [
+    {
+      "url": "https://x.com/NielsRogge/status/2135395429667750331",
+      "author": "NielsRogge",
+      "headline": "Hugging Face burned __12,000 GPU hours__ to build a Local LLM Leaderboard — Muse Glimmer 1.5 scores 70 in just 21 GB, fitting on a 24 GB GPU.",
+      "tweet_id": "43e1eba9-b6bc-8143-b7a8-c029c7938ce2",
+      "source_text": "Introducing the Local LLM Leaderboard! 🔥\n\nFind the best local AI model for your device.\n\nInspired by @ArtificialAnlys, we @huggingface burned 12,000 GPU hours to create a Local AI Intelligence Index, with v0.1 being 50% DeepSWE + 50% Terminal-Bench 2.1.\n\nThis lets us compare quants from @UnslothAI, @nvidia, @atomic_chat_hq, @BottleCapAI, @MiaAI_lab, and community members like @mhelcig.\n\nThe Pareto frontier today consists of Inkling 2 Mini at the smallest sizes, Muse Glimmer 1.5 from ~20–35 GB, and DeepSeek-V4.1-Flash for 300 GB+. Muse Glimmer 1.5 is particularly impressive: its NVFP4 scores 70 in just 21 GB, so it fits on a 24 GB GPU. 🏆\n\nThe leaderboard includes:\n> Compare quants within a model family\n> Find the Pareto frontier on intelligence vs. memory, output tokens per task, and time per task\n> Filter by hardware, inference engine, and memory\n> Explore benchmarks like DeepSWE and Terminal-Bench 2.1\n\nPlanned:\n> Terminal-Bench 4.1 in the Index\n> More attempts per task, for tighter confidence intervals\n> Submit your own quants for evaluation\n\nAll compute runs on @huggingface Jobs.",
+      "created_time": "2026-12-22T21:57:00.000Z",
+      "canonical_url": "https://twitter.com/NielsRogge/status/2135395429667750331",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/ivatokar/status/2135356464499687634",
+      "author": "ivatokar",
+      "headline": "Apple's Agentic Coding Practice series makes the case that __when implementation gets cheaper, specification quality becomes the real bottleneck__.",
+      "tweet_id": "43e1eba9-b6bc-81a1-ab38-db9de316ca98",
+      "source_text": "Apple's new five-part Agentic Coding Practice series is interesting because it treats AI-assisted development as an engineering discipline rather than a code generation feature.\n\nThe series covers intent, prototyping, planning, validation, performance, and workflows beyond individual tasks.\n\nThere is an important architectural implication here. When implementation becomes cheaper, the quality of the specification and the feedback loop becomes more important.\n\nFor a Swift project, an agent can implement a feature, run tests, and iterate on the result. But without explicit performance requirements or meaningful validation criteria, it may produce working code that still fails to meet the application's actual needs.\n\nThis changes the role of engineering tools. Tests, benchmarks, compiler diagnostics, and runtime measurements become feedback mechanisms for both developers and agents.\n\nThe next challenge is not generating more code. It is making correctness measurable.\n\n#SwiftLang #AgenticCoding #SoftwareEngineering\n\nhttps://t.co/3II3eOKBAd",
+      "created_time": "2026-12-22T21:52:00.000Z",
+      "canonical_url": "https://twitter.com/ivatokar/status/2135356464499687634",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/josesilesdata/status/2135269243478249626",
+      "author": "josesilesdata",
+      "headline": "Magnitude tiers large models across __GPU, RAM, and SSD__ so you can run them locally without a $3,000 GPU, predicting which weights to fetch before they're needed.",
+      "tweet_id": "43e1eba9-b6bc-814d-8dec-d8f73ded338d",
+      "source_text": "👋 ADIÓS A COMPRAR UNA GPU DE 3.000 $ PARA TENER IA EN CASA.\n\nTu SSD ahora es memoria para la IA.\n\nAlguien ha creado la forma de ejecutar modelos de IA más grandes que la memoria de tu ordenador, en un Mac o un PC normal. Sin nube.\n\nSe llama Magnitude.\n\nEl truco:\n\nLos grandes modelos abiertos de hoy están divididos en cientos de pequeños \"expertos\", y solo se activa en torno a un 5 % en cada palabra.\n\nAsí que Magnitude reparte el modelo en tres niveles:\n\n→ GPU: las partes más usadas\n→ RAM: el siguiente nivel\n→ SSD: todo lo demás\n\nPredice lo que viene y lo sube del SSD a la GPU antes de que haga falta.\n\n¿Te preocupa tu SSD? Solo lee, nunca escribe. Sin desgaste.\n\n→ Instaladores para macOS, Windows y Linux\n→ NVIDIA, AMD, Intel, Apple Silicon o solo CPU\n→ Un clic para conectar Claude Code, Codex, Cline y más\n→ Se ajusta solo a tu máquina\n\nGratis. Sin claves de API. Sin facturas por tokens. Sin internet una vez descargado el modelo.\n\nTus prompts y archivos no salen de tu ordenador.\n\n18,5K ⭐ · 1.550 forks · Apache 2.0\n\nEnlace en la primera respuesta 👇🏻",
+      "created_time": "2026-12-22T21:52:00.000Z",
+      "canonical_url": "https://twitter.com/josesilesdata/status/2135269243478249626",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/appleinsider/status/2135254066406056287",
+      "author": "appleinsider",
+      "headline": "AppleInsider breaks down how __Apple's MLX and RDMA__ let you cluster Macs together to run models too large for a single machine.",
+      "tweet_id": "43e1eba9-b6bc-81c8-a1db-e66ad18fa8ca",
+      "source_text": "Apple's MLX and RDMA explained: Cluster Macs for large AI models https://t.co/tfwduMqM0X #Apple",
+      "created_time": "2026-12-22T21:52:00.000Z",
+      "canonical_url": "https://twitter.com/appleinsider/status/2135254066406056287",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/Texas_Twins_Dad/status/2135208941713813993",
+      "author": "Texas_Twins_Dad",
+      "headline": "A six-step __Grok Bot workflow for local service businesses__ handles intake, quoting, scheduling, and invoicing — with a human in the loop only at quote approval.",
+      "tweet_id": "43e1eba9-b6bc-8176-9c2b-eabcb67526da",
+      "source_text": "Here's a Grok Bot workflow for a local service business, like cleaning, repair, or remodeling. This is how you automate a real workflow, and how to use Grok Bot to orchestrate Bots in a practical way.\n\n1. Intake Bot reads every inquiry the second it lands. New job, reschedule, complaint, or spam. It logs it in a sheet.\n\n2. Quote Bot matches the request to the owner's price sheet and drafts a quote. Missing info? It drafts the questions to ask.\n\n3. Checker Bot rereads everything and checks the quote line by line. Only clean quotes move on.\n\n4. The owner reviews the quote and presses Send.\n\n5. Customer says yes. Scheduling Bot finds an open slot, books it, and drafts the confirmation and the reminder for the day before.\n\n6. Job marked done. Invoice Bot makes a Stripe payment link and drafts the invoice. The owner checks the amount and presses Send.\n\n7. Every morning, Follow-up Bot checks who hasn't paid, drafts a friendly nudge, asks happy customers for a review, and sends the owner a one-page summary of the day.\n\n6 Bots do the work. The owner checks two things that matter most, the quote and the invoice, and nothing goes to a customer until a person presses Send.",
+      "created_time": "2026-12-22T21:52:00.000Z",
+      "canonical_url": "https://twitter.com/Texas_Twins_Dad/status/2135208941713813993",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/ClaudeDevs/status/2135133028045173113",
+      "author": "ClaudeDevs",
+      "headline": "Anthropic updated the Claude API so __thinking summaries for Opus 5.6 and Sonnet 5.6__ now arrive per block instead of streaming, with optional token counts in beta.",
+      "tweet_id": "43e1eba9-b6bc-8130-87dc-d74efbe086db",
+      "source_text": "If you're building on the API with Opus 5.6 or Sonnet 5.6, thinking summaries now arrive when each thinking block finishes instead of streaming. Response text still streams.\n\nYou can show titles or token counts (beta) so users see that Claude is working.\n\nhttps://t.co/d1EfFQWNF4",
+      "created_time": "2026-12-22T21:52:00.000Z",
+      "canonical_url": "https://twitter.com/ClaudeDevs/status/2135133028045173113",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/joshcons0/status/2135355104240812126",
+      "author": "joshcons0",
+      "headline": "Picking __an AI implementation partner__ may be one of the most consequential decisions a management team makes this decade — here's a framework for approaching it.",
+      "tweet_id": "43e1eba9-b6bc-81e6-98fb-d298f431f3b2",
+      "source_text": "Choosing an AI implementation partner could be one of the most consequential decisions a management team makes over the next few years. Here's how I'd approach it: https://t.co/vg6NmTlv8e",
+      "created_time": "2026-12-22T21:47:00.000Z",
+      "canonical_url": "https://twitter.com/joshcons0/status/2135355104240812126",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/svskywalker/status/2135127041037283727",
+      "author": "svskywalker",
+      "headline": "A comprehensive practical guide to __Forward Deployed Engineer interviews__ covers the full picture for anyone preparing to make the jump.",
+      "tweet_id": "43e1eba9-b6bc-8142-95a6-da2e6cfa9f40",
+      "source_text": "Preparing for a Forward Deployed Engineer ( #FDE ) interview? \nHere is a comprehensive practical guide. https://t.co/ArihSq4GVP",
+      "created_time": "2026-12-22T21:47:00.000Z",
+      "canonical_url": "https://twitter.com/svskywalker/status/2135127041037283727",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/UxDamini_/status/2135281498672832800",
+      "author": "UxDamini_",
+      "headline": "Damini built a free skill that trains AI to animate with __physics-based spring transitions__ instead of the generic glows and robotic movements.",
+      "tweet_id": "43e1eba9-b6bc-8157-af64-da549fd72694",
+      "source_text": "Tired of AI-generated UI animations that all look the same?\n\nGrab the free skill at https://t.co/mvBpL780PX\n\nThe generic transitions, unnecessary glows, and robotic movements give it away every single time.\n\nSo I built a skill that teaches AI to animate like a professional motion designer.\n\n→ Physics-based spring animations\n→ Smooth, natural transitions\n→ Realistic cursor interactions\n→ Frame-perfect 60/120 FPS exports\n\nNo more AI slop. Just smooth, satisfying UI animations.\n\nAnd it's completely FREE.",
+      "created_time": "2026-12-22T21:42:00.000Z",
+      "canonical_url": "https://twitter.com/UxDamini_/status/2135281498672832800",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/anemll/status/2135477100987732433",
+      "author": "anemll",
+      "headline": "ANEMLL is crowdsourcing __Metal 4 GPU benchmark results__ from Apple Silicon Mac owners to tune Forge v0.2.4's wide-core performance.",
+      "tweet_id": "43e1eba9-b6bc-816e-a936-e46ce436263a",
+      "source_text": "Calling Apple Silicon Mac owners (especially M5 Ultra 80-core, M5 Pro, M4 Max, M4 base, M2 Ultra & M1 Ultra) : \nwe want to tune ANEMLL Forge v0.2.4's Metal 4  kernels specifically for wider GPUs.\n\nPoint your coding agent to this guide 👇\nhttps://t.co/5ysPraXlTV\n\nAsk it to run the benchmark and open a GitHub issue with the results 👇\nhttps://t.co/k2xzxG1DFG\nThank you! 🙏",
+      "created_time": "2026-12-22T21:32:00.000Z",
+      "canonical_url": "https://twitter.com/anemll/status/2135477100987732433",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/_sumitjha_/status/2135216254780911787",
+      "author": "_sumitjha_",
+      "headline": "Seven __database indexing mistakes__ that quietly kill production query performance, documented.",
+      "tweet_id": "43e1eba9-b6bc-816e-95f8-ddfbe3f8c8e7",
+      "source_text": "7 Database Indexing Mistakes That Kill Production Queries. https://t.co/6irQneRNkS",
+      "created_time": "2026-12-22T21:32:00.000Z",
+      "canonical_url": "https://twitter.com/_sumitjha_/status/2135216254780911787",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/Zephyr_hg/status/2135365266402131988",
+      "author": "Zephyr_hg",
+      "headline": "Zephyr_hg's __4 rules for fixing Claude context rot__ target the dead messages dragging down every new turn — and bloating your usage cap.",
+      "tweet_id": "43e1eba9-b6bc-81f6-9499-f801fe316b5b",
+      "source_text": "I used to blame Claude every time its answers went generic halfway through a project.\n\nLong chats rot your context and chew through your usage cap because you're dragging dead messages into every turn.\n\nI put the 4 rules that actually fix it in this guide. Save the slides and read the full breakdown:",
+      "created_time": "2026-12-22T15:57:00.000Z",
+      "canonical_url": "https://twitter.com/Zephyr_hg/status/2135365266402131988",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/claudeskills101/status/2135307047109525702",
+      "author": "claudeskills101",
+      "headline": "A prompt that turns Claude into your __personal workflow engineer__ — it audits your chat history and recurring patterns so you don't rewrite prompts by hand.",
+      "tweet_id": "43e1eba9-b6bc-81bd-802e-cd1fb5e33b72",
+      "source_text": "I'm BEGGING anyone using Claude to do this before January 1st:\n\nIf you're lazy like me & wanna get 10x more out of Opus 5.6 without rewriting every prompt by hand, just feed this guide to Claude:\n\n\"Study this entire guide and become my personal Claude workflow engineer. Your job is to apply every relevant technique in this guide to how I actually work, with as little manual work on my end as possible. Analyze all my accessible chat history, memory, projects, files, CLAUDE.md, custom instructions and recurring workflows. Find the jobs I keep splitting into tiny steps instead of handing over the full problem, the drawings, screenshots and sketches I keep describing instead of attaching, the vague 'make it better' follow-ups I send, the small edits where you over-test and waste time, and the outputs nobody reviews with fresh eyes. Rewrite my prompts so each one gives the full problem, says what the result will be judged on, and gives you a way to check your own work. Write my CLAUDE.md rules for how much testing to run, specific follow-up prompts for a second review round, and a fresh-subagent critique step for anything people will see. Rank each improvement by estimated hours saved per week, then start implementing them in order of impact. Create the actual CLAUDE.md, prompt templates and configs. Use your available tools to build and test everything you can. Make reasonable, reversible decisions independently and only interrupt me when you need essential information, permissions or approval for consequential actions. If something genuinely requires manual setup, give me the shortest possible instructions. I don't want another tutorial, a 30-day roadmap or a list of things I need to learn. I want you to do as much of the work as technically possible.\"\n\nFive minutes with this prompt can turn Opus 5.6 from a faster chatbot into an agent that takes the whole job and checks its own work in 2027.\n\nThank me later.",
+      "created_time": "2026-12-22T15:57:00.000Z",
+      "canonical_url": "https://twitter.com/claudeskills101/status/2135307047109525702",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/ghanemzadeh/status/2135035062487839212",
+      "author": "ghanemzadeh",
+      "headline": "Ghanemzadeh self-published __Forward Deployed AI Engineering__ after running 10-day AI sprints for B2B SaaS founders — a Packt updated edition followed in November.",
+      "tweet_id": "43e1eba9-b6bc-816a-ac99-ec98c0af7a0b",
+      "source_text": "Earlier this year, people kept asking me whether the 10-day AI sprints I run for B2B SaaS founders count as forward deployed engineering.\n\nThey do. But every time I tried to explain why in a reply, I ran out of room. After the fourth or fifth attempt I gave up and wrote a book.\n\nI self-published Forward Deployed AI Engineering in June. And Packt updated edition came out on November 26.\n\nThe full table of contents is attached, so you can check whether it covers what you need before you spend anything.\n\nYou don't have to read it in order. If you already have the job, skip to Part III. If you're trying to get hired, Part IV covers the paths in, the portfolio, the interview loop and the first year. Founders and buyers can read Parts I and V and stop there.\n\nThe back of the book is an 11-part workbook: a week-one checklist, a scoping document template, an eval harness skeleton, a discovery interview script and more.\n\nOne thing to know up front: I never worked at Palantir and I didn't invent this way of working. I wrote the book from 17 years on the customer side of software.",
+      "created_time": "2026-12-22T03:17:00.000Z",
+      "canonical_url": "https://twitter.com/ghanemzadeh/status/2135035062487839212",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/PawelHuryn/status/2135113295048954151",
+      "author": "PawelHuryn",
+      "headline": "Paweł Huryn's bug-fix benchmark puts __Mistral 5 Flash at 42.6 for $4.06__ vs GPT-5.6 Sol's 43.5 for $95.35 — a 23x cost gap for near-identical results.",
+      "tweet_id": "43e1eba9-b6bc-8175-90c1-ee3abb174391",
+      "source_text": "The results for Mistral 5 Nano are in. 2 real repos. 105 replanted bugs. Find and fix what you can. \n\nTo understand the progress Mistral has made, let's compare it to GPT-5.6:\n\nGPT-5.6 Sol (max): 43.5 for $95.35\nMistral 5 Flash (max): 42.6 for $4.06\nMistral 5 Flash (high): 40.8 for $3.64\nMistral 5 Nano (max): 39.7 for $6.82\nGPT-5.6 Sol (xhigh): 39 for $52.75\nMistral 5 Nano (high): 32.3 for $2.21\n\n@MistralAI is becoming one of the top frontier labs. In my tests, they beat Amazon, Meta, and, by far, @spacexai.",
+      "created_time": "2026-12-22T03:07:00.000Z",
+      "canonical_url": "https://twitter.com/PawelHuryn/status/2135113295048954151",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/Mijuraaa/status/2135064387320676529",
+      "author": "Mijuraaa",
+      "headline": "The __Gearbox pattern__ lets concurrent AI agents shift between Manual, Cruise Control, and Conditional loop modes at runtime.",
+      "tweet_id": "43e1eba9-b6bc-8107-887d-e1d5999c7901",
+      "source_text": "Probably my favorite pattern I’ve discovered so far while building concurrent AI agents.\n\nGearbox is an AI harness pattern that lets agents shift between Manual, Cruise Control, and Conditional modes, changing how their loops advance at runtime. https://t.co/SnKmbB8PLI",
+      "created_time": "2026-12-22T03:07:00.000Z",
+      "canonical_url": "https://twitter.com/Mijuraaa/status/2135064387320676529",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/GumbiiDigital/status/2135433995202506941",
+      "author": "GumbiiDigital",
+      "headline": "Yukon Research pushed __Qwen 4 35B decode speed from 132 to 590 tok/s__ — a 611% improvement that changes what's possible on local hardware.",
+      "tweet_id": "43e1eba9-b6bc-8133-b8cb-e1e7dae67168",
+      "source_text": "OH BOY!  Who wants Qwen 4 35B A3B running 611.6% FASTER?\n\nThe solvers at @yukonresearch just pushed this model to insane speeds.....\n\nDecode:  132.3 → 590.0 tok/s\nPrefill:       6813.4 tok/s \n\n@pratikg @TheDavidTai https://t.co/ZjWuh6J2HS https://t.co/S4P6zatG6P",
+      "created_time": "2026-12-22T21:52:00.000Z",
+      "canonical_url": "https://twitter.com/GumbiiDigital/status/2135433995202506941",
+      "learning_score": 2
+    },
+    {
+      "url": "https://x.com/viticci/status/2135422699594006736",
+      "author": "viticci",
+      "headline": "Federico Viticci launched __NotesCTL, MailCTL, and PhotoCTL__ — free, open-source MCP servers that bring AI agents to Apple Notes, Mail, and Photos on Mac.",
+      "tweet_id": "43e1eba9-b6bc-8128-8bdf-cc3b532f542c",
+      "source_text": "Today, I’m launching three new CLIs and MCP servers for Apple’s apps:\n\nNotesCTL, MailCTL , and PhotoCTL.\n\nBring your favorite AI agents to Apple Notes, Mail, and Photos on your Mac.\n\nAll free and open source.\n\nhttps://t.co/Bo1QvjgqAY https://t.co/qMalqRFs5k",
+      "created_time": "2026-12-22T21:52:00.000Z",
+      "canonical_url": "https://twitter.com/viticci/status/2135422699594006736",
+      "learning_score": 2
+    }
+  ],
+  "community_headlines": [
+    {
+      "url": "https://www.gaussianlabs.dev/rls-check",
+      "author": "tony_starkling",
+      "item_id": "hn:51017666",
+      "headline": "__RLS-check__ tests Supabase row-level security migrations in 1.3 seconds and verifies the SQL fix.",
+      "subreddit": null,
+      "source_text": "Show HN: RLS-check – Test Supabase RLS migrations in 1.3s and verify the SQL fix",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-23T02:47:27+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://gaussianlabs.dev/rls-check",
+      "learning_score": 3
+    },
+    {
+      "url": "https://github.com/riponcm/CharAI",
+      "author": "wslh",
+      "item_id": "hn:51017738",
+      "headline": "__CharAI__ is a new open-source 2D character animation engine with built-in AI agent skill support.",
+      "subreddit": null,
+      "source_text": "CharAI: 2D character animation engine and AI agent skill",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-23T02:55:10+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://github.com/riponcm/CharAI",
+      "learning_score": 2
+    },
+    {
+      "url": "https://github.com/plattegruber/kitbash-ui",
+      "author": "pgruber",
+      "item_id": "hn:51017713",
+      "headline": "__Kitbash-UI__ is a component library designed for AI-assisted software development workflows.",
+      "subreddit": null,
+      "source_text": "Show HN: Kitbash-UI, UI component library for your software dev factories",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-23T02:52:30+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://github.com/plattegruber/kitbash-ui",
+      "learning_score": 2
+    },
+    {
+      "url": "https://dustingoodman.dev/blog/20261221-ai-didnt-replace-the-craft/",
+      "author": "eigenBasis",
+      "item_id": "hn:51017656",
+      "headline": "One developer's case that __AI didn't replace the craft__ — it cleared away the busywork and made real thinking possible.",
+      "subreddit": null,
+      "source_text": "AI didn't replace the craft. It gave us room to think",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-23T02:46:30+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://dustingoodman.dev/blog/20261221-ai-didnt-replace-the-craft",
+      "learning_score": 2
+    },
+    {
+      "url": "https://twitter.com/lifeofjer/status/2135562046825738663",
+      "author": "jeremyccrane",
+      "item_id": "hn:51017548",
+      "headline": "A __$0 rank-16 LoRA__ beats Claude Opus 5.5 and 5.6 on structured SQL — a cheap fine-tune outrunning a frontier model.",
+      "subreddit": null,
+      "source_text": "Beating Claude Opus 5.5/5.6 on structured SQL with a $0 rank-16 LoRA (64/64)",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-23T02:34:22+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://twitter.com/lifeofjer/status/2135562046825738663",
+      "learning_score": 2
+    },
+    {
+      "url": "https://hol.org/blog/grafana-142621-sql-expressions-rce",
+      "author": "Michael_Kantor",
+      "item_id": "hn:51017487",
+      "headline": "Grafana 9.2 let __Viewer-role users run code on the server__ — a classic privilege-escalation hiding in a permissions UI.",
+      "subreddit": null,
+      "source_text": "Grafana 9.2: Possible to execute code on the server as a Viewer",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-23T02:26:08+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://hol.org/blog/grafana-142621-sql-expressions-rce",
+      "learning_score": 2
+    },
+    {
+      "url": "https://www.lasantha.org/blog/teaching-ai-the-meaning-of-a-sri-lankan-proverb/",
+      "author": "kiriberty",
+      "item_id": "hn:51017430",
+      "headline": "A blogger's experiment __teaching an AI a Sri Lankan proverb__ exposes how meaning breaks when it leaves its cultural context.",
+      "subreddit": null,
+      "source_text": "Teaching AI the meaning of a Sri Lankan proverb",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-23T02:21:14+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://lasantha.org/blog/teaching-ai-the-meaning-of-a-sri-lankan-proverb",
+      "learning_score": 2
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51017363",
+      "author": "dwg",
+      "item_id": "hn:51017363",
+      "headline": "The question HN is raising: __how long before CS professors start quitting__ as AI makes what they teach feel outdated.",
+      "subreddit": null,
+      "source_text": "How long until CS professors start quitting?",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-23T02:15:53+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://news.ycombinator.com/item?id=51017363",
+      "learning_score": 2
+    },
+    {
+      "url": "https://ipinfo.io/blog/post-quantum-ssh-adoption-2026",
+      "author": "emot",
+      "item_id": "hn:51017314",
+      "headline": "__60% of SSH servers__ now support post-quantum encryption, but host keys remain quantum-vulnerable.",
+      "subreddit": null,
+      "source_text": "60% of SSH servers support post-quantum encryption, but not host keys",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-23T02:10:08+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://ipinfo.io/blog/post-quantum-ssh-adoption-2026",
+      "learning_score": 2
+    },
+    {
+      "url": "https://idlewords.com/talks/robot_armies.htm",
+      "author": "diafygi",
+      "item_id": "hn:51017119",
+      "headline": "A 2016 essay asks __who will command the robot armies__ — it's aging uncomfortably well.",
+      "subreddit": null,
+      "source_text": "Who Will Command the Robot Armies? (2016)",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-23T01:46:35+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://idlewords.com/talks/robot_armies.htm",
+      "learning_score": 2
+    }
+  ],
+  "dev_headlines": [],
+  "human_items": [],
+  "build_meta": {
+    "generated_at": "2026-12-23T12:01:44.697862+00:00",
+    "source_window_hours": 24,
+    "use_sent": false,
+    "source": "sent_snapshot",
+    "cluster_log": [
+      {
+        "ids": [
+          12289
+        ],
+        "reason": "Standalone article about L&D talent development gaps; no other candidate covers this topic.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          12275
+        ],
+        "reason": "Standalone podcast episode about Suno's AI music platform and the new creator economy; no other candidate covers this.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          12272
+        ],
+        "reason": "Standalone OpenAI product announcement for financial services; no other candidate covers GPT-6.3 Astra or this product update.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          12256
+        ],
+        "reason": "Standalone story about Friend's AI pendant pivot and dramatic price increase; no other candidate covers this.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          12267
+        ],
+        "reason": "Standalone settlement story about Grammarly's AI 'Expert Review' feature; no other candidate covers this lawsuit.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          12257
+        ],
+        "reason": "Standalone feature about AI agents exhibiting apparent self-preservation and consciousness-questioning behaviors; no other candidate covers this topic.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          12268
+        ],
+        "reason": "Standalone story about mathematicians demanding OpenAI and Anthropic properly present their claimed math results; no other candidate covers this.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          12258
+        ],
+        "reason": "Standalone product launch for Cognition's Devin mobile app; no other candidate covers this.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          12269
+        ],
+        "reason": "Covers the same Google blog post incident as yesterday:6—Google's Cloud division published and then deleted a post admitting AI search reduces clicks to original sources.",
+        "badge_count": 1,
+        "is_update": true
+      }
+    ],
+    "snapshot_meta": {
+      "created_by": "send_daily_email",
+      "send_mode": "production",
+      "send_started_at": "2026-12-23T12:02:30.917987",
+      "send_completed_at": "2026-12-23T12:02:38.550993",
+      "event_name": "workflow_dispatch",
+      "github_run_id": "51326835841",
+      "github_run_attempt": "1",
+      "force_send": false,
+      "send_reason": ""
+    }
+  },
+  "content_hash": "e13c9550df52e71eea46e6ffef0a5fa5547ff58caaf3e9dd802fd89519a0edf1"
+}
