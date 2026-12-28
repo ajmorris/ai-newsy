@@ -1,0 +1,515 @@
+{
+  "schema_version": "digest-json-v1",
+  "digest_date": "2026-12-28",
+  "issue_id": "20261228",
+  "subject_line": "ISSUE 61228 · 3 STORIES · 11 MIN READ",
+  "intro": "As 2026 draws to a close, a wave of AI-powered cyberattacks is sweeping across Asia-Pacific — hitting payment firms, government portals, and energy infrastructure — underscoring just how rapidly AI has become a weapon of choice for threat actors. Meanwhile, the industry is scrambling to play defense, with Google locking down its models against cryptographic misuse and a unanimous chip export bill sitting on the President's desk amid dramatic warnings about geopolitical fallout. Today's digest is a snapshot of a world grappling with AI's sharpest double edge: its power to protect and its power to compromise.",
+  "article_count": 3,
+  "stories": [
+    {
+      "id": 12379,
+      "source": "DeepMind Blog",
+      "title": "Google adds cryptanalysis guardrails to Gemini AI models",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Google is adding dedicated safeguards to its Gemini AI models to prevent them from being used to break or weaken widely used cryptographic schemes. The move is a proactive response to recent advances in AI-assisted and quantum cryptanalysis that suggest some widespread schemes may be less secure than previously believed. Google updated its generative AI policy to explicitly prohibit using its models to reduce cryptographic security. The restrictions follow a joint statement by major tech companies about transitioning to post-quantum cryptography, prompted by government warnings and research from Anthropic and OpenAI. Google says the guardrails, starting with the Carbon and Neon models, should only affect a narrow set of requests and not impede legitimate defensive security or development work.",
+      "opinion": "A meaningful step toward responsible AI deployment in security-sensitive domains, though the real test will be enforcement and whether other providers follow suit with similar restrictions. Where coverage differs: DeepMind Blog frames this as a proactive measure driven by AI and quantum cryptanalysis advances; TechCrunch AI reports it as following a joint industry statement and specific research from Anthropic and OpenAI that identified weaknesses",
+      "image_url": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w1200-h630-n-nu-rw",
+      "published_at": "2026-12-27T14:50:31+00:00",
+      "fetched_at": "2026-12-28T03:00:51.52586+00:00",
+      "cluster": {
+        "sources": [
+          {
+            "id": 12379,
+            "source": "DeepMind Blog",
+            "title": "Dedicated cryptanalysis safeguards for Gemini",
+            "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+          },
+          {
+            "id": 12377,
+            "source": "TechCrunch AI",
+            "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+            "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+          }
+        ],
+        "badge_count": 2,
+        "conflicts": [
+          "DeepMind Blog frames this as a proactive measure driven by AI and quantum cryptanalysis advances; TechCrunch AI reports it as following a joint industry statement and specific research from Anthropic and OpenAI that identified weaknesses"
+        ],
+        "is_update": false,
+        "reason": "Both describe Google adding cryptanalysis safeguards to Gemini to prevent it from being used to break or weaken cryptographic schemes."
+      }
+    },
+    {
+      "id": 12376,
+      "source": "TechCrunch AI",
+      "title": "Trump warns chip export bill could provoke Chinese attack on Taiwan",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "President Trump warned congressional Republicans that a bipartisan chip export control bill could lead to World War III and make a Chinese attack on Taiwan 'inevitable,' contradicting his statement days earlier that he would sign the legislation. The bill, which passed both the House and Senate unanimously, restricts China's access to advanced AI chips. China had already threatened 'resolute countermeasures' after Trump's initial support. The bill becomes law unless Trump vetoes it before year's end.",
+      "opinion": "A dramatic reversal that injects uncertainty into what seemed like settled bipartisan tech policy, with major implications for semiconductor supply chains and U.S.-China relations regardless of whether the veto materializes.",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2309447015.jpg?w=1024",
+      "published_at": "2026-12-27T22:15:00+00:00",
+      "fetched_at": "2026-12-28T03:00:49.575689+00:00"
+    },
+    {
+      "id": 12378,
+      "source": "TechCrunch AI",
+      "title": "Asia-Pacific faces surge of AI-linked cyberattacks as 2026 ends",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Asia-Pacific is experiencing a wave of cyberattacks as 2026 ends. Over 50 Chinese third-party payment firms were hit by suspected AI-assisted attacks during Christmas week, exploiting ERP software connections to banking systems. Japan disclosed breaches affecting its digital government portal (300,000 people) and Japan Post Bank. South Korea reported a suspected AI-linked attack compromising 860,000 travelers' data, a breach at KEPCO exposing classified military documents, and a university data incident. Singapore's NHG Health exposed data of 1.1 million people, with AI potentially involved.",
+      "opinion": "The simultaneous timing across multiple countries suggests either coordinated campaigns or copycat exploitation of common vulnerabilities, and the AI-assisted nature of the Chinese payment firm attacks marks an escalation in the financial sector threat landscape.",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2023/10/GettyImages-1310129244.jpg?resize=1200,646",
+      "published_at": "2026-12-27T17:00:00+00:00",
+      "fetched_at": "2026-12-28T03:00:50.098169+00:00"
+    }
+  ],
+  "sections": [
+    {
+      "name": "Business, Deals & Funding",
+      "articles": [
+        {
+          "id": 12379,
+          "source": "DeepMind Blog",
+          "title": "Google adds cryptanalysis guardrails to Gemini AI models",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Google is adding dedicated safeguards to its Gemini AI models to prevent them from being used to break or weaken widely used cryptographic schemes. The move is a proactive response to recent advances in AI-assisted and quantum cryptanalysis that suggest some widespread schemes may be less secure than previously believed. Google updated its generative AI policy to explicitly prohibit using its models to reduce cryptographic security. The restrictions follow a joint statement by major tech companies about transitioning to post-quantum cryptography, prompted by government warnings and research from Anthropic and OpenAI. Google says the guardrails, starting with the Carbon and Neon models, should only affect a narrow set of requests and not impede legitimate defensive security or development work.",
+          "opinion": "A meaningful step toward responsible AI deployment in security-sensitive domains, though the real test will be enforcement and whether other providers follow suit with similar restrictions. Where coverage differs: DeepMind Blog frames this as a proactive measure driven by AI and quantum cryptanalysis advances; TechCrunch AI reports it as following a joint industry statement and specific research from Anthropic and OpenAI that identified weaknesses",
+          "image_url": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w1200-h630-n-nu-rw",
+          "published_at": "2026-12-27T14:50:31+00:00",
+          "fetched_at": "2026-12-28T03:00:51.52586+00:00",
+          "cluster": {
+            "sources": [
+              {
+                "id": 12379,
+                "source": "DeepMind Blog",
+                "title": "Dedicated cryptanalysis safeguards for Gemini",
+                "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+              },
+              {
+                "id": 12377,
+                "source": "TechCrunch AI",
+                "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+                "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+              }
+            ],
+            "badge_count": 2,
+            "conflicts": [
+              "DeepMind Blog frames this as a proactive measure driven by AI and quantum cryptanalysis advances; TechCrunch AI reports it as following a joint industry statement and specific research from Anthropic and OpenAI that identified weaknesses"
+            ],
+            "is_update": false,
+            "reason": "Both describe Google adding cryptanalysis safeguards to Gemini to prevent it from being used to break or weaken cryptographic schemes."
+          }
+        },
+        {
+          "id": 12376,
+          "source": "TechCrunch AI",
+          "title": "Trump warns chip export bill could provoke Chinese attack on Taiwan",
+          "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "President Trump warned congressional Republicans that a bipartisan chip export control bill could lead to World War III and make a Chinese attack on Taiwan 'inevitable,' contradicting his statement days earlier that he would sign the legislation. The bill, which passed both the House and Senate unanimously, restricts China's access to advanced AI chips. China had already threatened 'resolute countermeasures' after Trump's initial support. The bill becomes law unless Trump vetoes it before year's end.",
+          "opinion": "A dramatic reversal that injects uncertainty into what seemed like settled bipartisan tech policy, with major implications for semiconductor supply chains and U.S.-China relations regardless of whether the veto materializes.",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2309447015.jpg?w=1024",
+          "published_at": "2026-12-27T22:15:00+00:00",
+          "fetched_at": "2026-12-28T03:00:49.575689+00:00"
+        },
+        {
+          "id": 12378,
+          "source": "TechCrunch AI",
+          "title": "Asia-Pacific faces surge of AI-linked cyberattacks as 2026 ends",
+          "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Asia-Pacific is experiencing a wave of cyberattacks as 2026 ends. Over 50 Chinese third-party payment firms were hit by suspected AI-assisted attacks during Christmas week, exploiting ERP software connections to banking systems. Japan disclosed breaches affecting its digital government portal (300,000 people) and Japan Post Bank. South Korea reported a suspected AI-linked attack compromising 860,000 travelers' data, a breach at KEPCO exposing classified military documents, and a university data incident. Singapore's NHG Health exposed data of 1.1 million people, with AI potentially involved.",
+          "opinion": "The simultaneous timing across multiple countries suggests either coordinated campaigns or copycat exploitation of common vulnerabilities, and the AI-assisted nature of the Chinese payment firm attacks marks an escalation in the financial sector threat landscape.",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2023/10/GettyImages-1310129244.jpg?resize=1200,646",
+          "published_at": "2026-12-27T17:00:00+00:00",
+          "fetched_at": "2026-12-28T03:00:50.098169+00:00"
+        }
+      ]
+    }
+  ],
+  "tweet_headlines": [
+    {
+      "url": "https://x.com/kaivectorf/status/2137209415002419393",
+      "author": "kaivectorf",
+      "headline": "Elon Musk argues you can __run 10 businesses with Grok Bot__ by assigning each bot a specific employee role.",
+      "tweet_id": "4431eba9-b6bc-8144-a5e1-ce68def563af",
+      "source_text": "Elon Musk on how to run 10 businesses with Grok Bot: https://t.co/7bp9b2laPX https://t.co/ePAQEGv0Bj",
+      "created_time": "2026-12-27T17:42:00.000Z",
+      "canonical_url": "https://twitter.com/kaivectorf/status/2137209415002419393",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/umar_who_code/status/2137207806579417258",
+      "author": "umar_who_code",
+      "headline": "Grok's __doubled weekly limits expire January 4__ — one developer's guide to keeping a lean bot team around a full-time engineering job.",
+      "tweet_id": "4431eba9-b6bc-81e4-ab34-f49842ac0ba4",
+      "source_text": "Elon told everyone to run Grok Bot like a team of employees with specific roles.\n\nEvery bot you add is more runs from the same weekly limit, and the doubled limits end January 4.\n\nHow I'd keep a small bot team lean around a full-time engineering job: https://t.co/QxSYaGVF9F",
+      "created_time": "2026-12-27T17:42:00.000Z",
+      "canonical_url": "https://twitter.com/umar_who_code/status/2137207806579417258",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/shushant_l/status/2137155553759723690",
+      "author": "shushant_l",
+      "headline": "Anthropic quietly posted its __Forward Deployed Engineer learning path__ — 11 courses, 9.5 hours, and 8 of 11 free.",
+      "tweet_id": "4431eba9-b6bc-814b-a632-fe5007161d7d",
+      "source_text": "Anthropic quietly put its Forward Deployed Engineer learning path online.\n\n11 courses. Roughly 9.5 hours total. And 8 of the 11 are completely free to anyone.\n\nIf you're building with Claude in 2027, save this roadmap:\n\n1. AI Capabilities and Limitations (limits, reliability, trust)\nhttps://t.co/p76jjzYq1Z\n\n2. Claude Platform 101 (API, tools, agents)\nhttps://t.co/CSj8CfnW1H\n\n3. Claude Code 101 (coding, rapid prototyping)\nhttps://t.co/cpfayIaGaA\n\n4. Claude Code in Action (hooks, permissions, checks)\nhttps://t.co/O0HsrOHCWr\n\n5. Introduction to Model Context Protocol (MCP servers, tools, integrations)\nhttps://t.co/PgvtGV1LZm\n\n6. Introduction to Agent Skills (reusable workflows)\nhttps://t.co/tm364SZteu\n\nQuick note: the full FDE track requires a Claude Partner Network login (courses 3, 10, and 11 are partner-only), while the other 8 are open to everyone.\n\nAll free Anthropic Academy courses:\nhttps://t.co/2WOVUxqJ45\n\nFull Claude FDE path:\nhttps://t.co/bEI51MKZGE\n\nBookmark this for the weekend and share it with a builder who wants to go deeper with Claude.",
+      "created_time": "2026-12-27T17:42:00.000Z",
+      "canonical_url": "https://twitter.com/shushant_l/status/2137155553759723690",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/gregisenberg/status/2137196360676069418",
+      "author": "gregisenberg",
+      "headline": "Greg Isenberg breaks down __how he builds AI agent factories__ for content, ads, software, research, sales, and support.",
+      "tweet_id": "4431eba9-b6bc-81cc-a2ff-fcda180e3990",
+      "source_text": "how i build ai agent factories (content, software, ads, ideas, research, sales, support, etc): https://t.co/s1hd4BSYso",
+      "created_time": "2026-12-27T17:17:00.000Z",
+      "canonical_url": "https://twitter.com/gregisenberg/status/2137196360676069418",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/coreyhainesco/status/2137179200507515206",
+      "author": "coreyhainesco",
+      "headline": "One developer's marketing stack: __three clients feeding a shared brand brain__, live MCP connectors, and a human approval gate before anything goes live.",
+      "tweet_id": "4431eba9-b6bc-8185-82e6-c513d7b631e2",
+      "source_text": "How my marketing agents actually connect to my tools without going off the rails.\n\nThree clients on top, one shared brand brain and approval gate in the middle, and live MCP connectors grouped by job.\n\nNothing public ships without a human yes. https://t.co/6mlJI8s2N4",
+      "created_time": "2026-12-27T17:17:00.000Z",
+      "canonical_url": "https://twitter.com/coreyhainesco/status/2137179200507515206",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/aria_connect/status/2136887611994112269",
+      "author": "aria_connect",
+      "headline": "A 24-year-old British builder claims he's made __$510k since subscribing to Claude__ in April and published the 8 monetization methods behind it.",
+      "tweet_id": "4431eba9-b6bc-818f-b9a4-d8ed4826844a",
+      "source_text": "Bir yılı aşkın süredir AI’ya para harcadığımın boşa gittiğini hissediyorum, tek kuruş bile kazanamadım😭\n\nBu yazıya neden daha erken denk getirilmedim!!!\n\nKod bile yazamayan bu 24 yaşındaki İngiliz genç, bu yılın nisan ayında Claude’a abone olduğundan beri 510 bin dolar gelir elde etmesini sağlayan 8 para kazanma yöntemini tamamen açıkladı\n\nHatta her yöntem için kullandığı promptları bile hazırlamış……\n\nBu yazıyı doğrudan GPT, Muse, Claude, Gemini ve Grok’una ilet ve şu promptu ekle:\n\n«Lütfen bağımsız bir girişimcilik danışmanı gözüyle bu yazıdaki 8 iş modelinin kâr etme mantığını, müşteri edinme kanallarını, maliyet yapısını ve kopyalanabilirliğini derinlemesine inceleyin; hayatta kalanların yanlılığını ve yazarın kişisel kaynaklarının etkisini hesaba katmayın.\n\nErişebildiğiniz tüm geçmiş konuşmaları ve uzun süreli hafızayı kullanarak beceri birikimimi, sahip olduğum kaynakları, ilgi alanlarımı ve potansiyel rekabet avantajlarımı kapsamlı biçimde değerlendirin; özellikle de benim için sıradanlaşmış ama ticari değerinin farkına henüz varmadığım yeteneklere özellikle odaklanın.\n\nİnternet üzerinden araştırma yaparak gerçek pazar talebini doğrulayın; başlangıç maliyeti, gelir elde etme süresi, uygulama zorluğu ve kâr potansiyeline göre kapsamlı bir sıralama yapın ve bana en uygun üç yönü seçin.\n\nSon olarak, en yüksek önceliğe sahip yön için ilk 1000 yuanı kazanmayı hedefleyerek ürün tasarımı, fiyatlandırma stratejisi, müşteri edinme, AI ile otomatik teslimat ve pazar doğrulamasını kapsayan 14 günlük bir eylem planı hazırlayın.»",
+      "created_time": "2026-12-27T10:57:00.000Z",
+      "canonical_url": "https://twitter.com/aria_connect/status/2136887611994112269",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/AISystems_hq/status/2136782079421722988",
+      "author": "AISystems_hq",
+      "headline": "Anthropic put __7 free self-paced courses__ online, walking ops teams from Claude 101 through MCP integration and Enterprise rollout.",
+      "tweet_id": "4431eba9-b6bc-81b5-9e05-eedb985400fe",
+      "source_text": "Anthropic put a whole AI school online for free.\n\n7 courses, in the order an ops team should take them\n\n→ Claude 101, everyday work tasks and core features\n\n→ AI Fluency for Small Businesses, practical team impact and efficiency\n\n→ Introduction to Claude Cowork, working with Claude on real files and projects\n\n→ Introduction to agent skills, reusable markdown instructions across your team\n\n→ Introduction to subagents, delegating tasks while keeping context clean\n\n→ Introduction to Model Context Protocol, connecting Claude to external tools\n\n→ Deploying Claude Enterprise with Confidence, the five rollout decisions\n\nFree, self-paced, and built by Anthropic directly.\n\nEverything an existing business needs to move from casual chat to real workflows.",
+      "created_time": "2026-12-27T10:42:00.000Z",
+      "canonical_url": "https://twitter.com/AISystems_hq/status/2136782079421722988",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/shushant_l/status/2136809020451352699",
+      "author": "shushant_l",
+      "headline": "Lauren Tan built __Dr Eggbot__, a free Grok Bot that reviews your chats every morning and bakes every correction into a permanent rule.",
+      "tweet_id": "4431eba9-b6bc-81cf-b91c-fb70747e47da",
+      "source_text": "Stop babysitting your Grok Bots. Build a team that fixes itself.\n\nMost people correct their bots every day and watch them make the exact same mistakes a week later.\n\nLauren Tan from the Grok Bot team shared a free bot that reviews your chats every morning and turns every correction into a permanent rule.\n\nHere's the full self-improving Grok Bot stack (all free):\n\n1. Dr Eggbot by Lauren Tan: spots the mistakes your bots keep repeating\nhttps://t.co/Tx3RDzRS4g\n\n2. RSI: audits your whole bot team weekly and patches what's broken\nhttps://t.co/TDQjm5PnzX\n\n3. Fleet Improver: grades every bot daily and shows what to rewrite\nhttps://t.co/3PU7ORX3TH\n\n4. Sergeant Major: reviews your bots' output and catches what's wrong or missing\nhttps://t.co/wNQeYWV9Rd\n\n5. Skeptic: pushes back so your bots stop agreeing with bad ideas\nhttps://t.co/thlgc4iwVo\n\n6. Memory Janitor: cleans out stale and conflicting rules from memory\nhttps://t.co/89TQQD8NMp\n\n7. Grok Bot Scout: tracks new updates that can upgrade your setup\nhttps://t.co/TOJPEvlIZN\n\n8. Workflow Builder: watches a screen recording of your work and turns it into skills\nhttps://t.co/HNrDE3NB7v\n\nHow to set them up (guides + real evals) in the reply below.",
+      "created_time": "2026-12-27T10:37:00.000Z",
+      "canonical_url": "https://twitter.com/shushant_l/status/2136809020451352699",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/0xBurdete/status/2136849626510577968",
+      "author": "0xBurdete",
+      "headline": "YC CEO Garry Tan says a __4-engineer startup__ closed DoorDash and 10 Fortune 500 clients and now runs over 1M calls a day with one human in ops.",
+      "tweet_id": "4431eba9-b6bc-819c-8834-e5dbbcb49bcb",
+      "source_text": "This is f*cking insane. Y Combinator CEO Garry Tan just showed how a team of 4 engineers beat companies 20x their size and closed DoorDash plus 10 Fortune 500 clients:\n\n\"When we got DoorDash as a customer, we were four to five engineers going against players who had 100x engineers\n\nRight now we have only a single human FTE within the company... 10 plus Fortune 500s where each of these companies have volumes over 500,000 or a million calls a day\"\n\nIn under 3 minutes, he breaks down how tiny startups are replacing whole departments across support, sales, ops, and engineering with internal AI workers\n\n4 Engineers → 1 Human Ops Person → 1,000,000 Calls A Day → 10+ Fortune 500 Clients\n\nYou do not need 100 employees to run a real company anymore. Here are 6 free open-source tools to automate those exact departments right now:\n\nCustomer support: Chatwoot (open-source support desk for AI agents)\nhttps://t.co/ydwoNoQcDV\n\nPhone and voice calls: LiveKit Agents (real-time AI voice and call agents)\nhttps://t.co/g0uKRtpnXb\n\nInbox and email: Inbox Zero (sorts email and drafts replies automatically)\nhttps://t.co/AVhgbQkPbo\n\nCRM and sales: Twenty (open-source CRM built for small fast teams)\nhttps://t.co/QJu3GRuM1f\n\nBackend and data: Supabase (database, login, and storage in one place)\nhttps://t.co/yWDKsNtvEE\n\nInternal ops tools: Appsmith (build internal company dashboards in minutes)\nhttps://t.co/QUg3kp0Fvy\n\n6 departments, $0 to start\n\nBig companies are still hiring whole floors of people while 4-person teams are closing their biggest clients\n\nThen read the full harness engineering guide below ↓",
+      "created_time": "2026-12-27T10:37:00.000Z",
+      "canonical_url": "https://twitter.com/0xBurdete/status/2136849626510577968",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/SamMillerWright/status/2136920233231241499",
+      "author": "SamMillerWright",
+      "headline": "Huntr data shows Google job search converts at __9.9% to interviews__ — nearly 3x LinkedIn's 3.6% — and applying directly on company career pages beats boards too.",
+      "tweet_id": "4431eba9-b6bc-81c7-8b8e-fc4890fb1684",
+      "source_text": "Job boards are dead.\n\nGoogle and AI are all you need to find a job.\n\nHuntr users who applied through Google job search got interviews on 9.9% of applications. \n\nLinkedIn: 3.6%. \n\nApplying on the company's own careers site beat job boards too: 6.0% vs 3.4%.\n\nHere's how search for jobs- \n\n1. Google job search\n\nSearch \"[job title] jobs\" on Google. Open the jobs panel and set Date posted to \"Past day.\" And click follow for email updates\n\nClick through and apply on the company's own careers page, not the job board.\n\n2. Search the hiring systems directly\n\nMost companies post on Greenhouse, Lever, Ashby or Workday before the job spreads to the boards. Paste this into Google:\n\n(site:https://t.co/OU9YCNH9es OR site:https://t.co/z4lVwQsrp6 OR site:https://t.co/rxXnn8xvtv OR site:https://t.co/qelUJQMuoh) \"[job title]\" \"[city OR remote]\"\n\nThen click Tools, Any time, Past 24 hours.\n\n3. Let AI do the digging\n\nPaste this into ChatGPT:\n\n\"I'm a [job title] in [city, or remote]. Find 10 [job title] jobs posted in the last 24 hours. For each, give me the company, the link to apply on the company's own careers page, and 1 line on why I fit. Only list jobs you can link to.\"\n\n4. Apply in the first 24 hours\nEarly applicants get seen before the pile builds up.\n\nThe future isn't more jobs to apply to, faster.\n\nIt's the right jobs, at the right time. A better match. We are building the future… More soon.\n\nIn the meantime just do this 🔝\n\nDM me your resume for a free review.",
+      "created_time": "2026-12-27T10:27:00.000Z",
+      "canonical_url": "https://twitter.com/SamMillerWright/status/2136920233231241499",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/RahulRajVerse/status/2136990194184405209",
+      "author": "RahulRajVerse",
+      "headline": "A __27-configuration benchmark__ maps the best local LLM for every Mac mini M-series chip and RAM tier.",
+      "tweet_id": "4431eba9-b6bc-8170-aa6d-eb95ddfd5ae9",
+      "source_text": "Best Local LLM for Every Mac mini M Series\n(27 configurations)\n\nMac mini M1 - 8GB RAM\nQwen 3.5 4B - 20.9 Tokens/Sec\n\nMac mini M1 - 16GB RAM\nQwen 3.5 9B - 12.1 Tokens/Sec\n\nMac mini M2 - 8GB RAM\nGemma 4 E4B - 26.2 Tokens/Sec\n\nMac mini M2 - 16GB RAM\nQwen 3.5 9B - 18.8 Tokens/Sec\n\nMac mini M2 - 24GB RAM\nGemma 4 26B-A4B - 24.0 Tokens/Sec\n\nMac mini M2 Pro (16-Core GPU) - 16GB RAM\nQwen 3.5 9B - 34.0 Tokens/Sec\n\nMac mini M2 Pro (16-Core GPU) - 32GB RAM\nQwen 4 35B-A3B - 49.4 Tokens/Sec\n\nMac mini M2 Pro (19-Core GPU) - 16GB RAM\nQwen 3.5 9B - 33.0 Tokens/Sec\n\nMac mini M2 Pro (19-Core GPU) - 32GB RAM\nQwen 4 35B-A3B - 52.6 Tokens/Sec\n\nMac mini M4 - 16GB RAM\nQwen 3.5 9B - 21.0 Tokens/Sec\n\nMac mini M4 - 24GB RAM\nGemma 4 26B-A4B - 31.7 Tokens/Sec\n\nMac mini M4 - 32GB RAM\nQwen 4 35B-A3B - 41.9 Tokens/Sec\n\nMac mini M4 Pro (16-Core GPU) - 24GB RAM\nGemma 4 26B-A4B - 62.1 Tokens/Sec\n\nMac mini M4 Pro (16-Core GPU) - 48GB RAM\nQwen 4 35B-A3B - 72.9 Tokens/Sec\n\nMac mini M4 Pro (16-Core GPU) - 64GB RAM\nQwen 4 35B-A3B (6-bit) - 56.5 Tokens/Sec\n\nMac mini M4 Pro (20-Core GPU) - 24GB RAM\nGemma 4 26B-A4B - 65.6 Tokens/Sec\n\nMac mini M4 Pro (20-Core GPU) - 48GB RAM\nQwen 4 35B-A3B - 83.9 Tokens/Sec\n\nMac mini M4 Pro (20-Core GPU) - 64GB RAM\nQwen 4 35B-A3B (6-bit) - 62.3 Tokens/Sec\n\nMac mini M5 Pro (16-Core GPU) - 24GB RAM\nGemma 4 26B-A4B - 69.6 Tokens/Sec\n\nMac mini M5 Pro (16-Core GPU) - 48GB RAM\nQwen 4 35B-A3B - 101.4 Tokens/Sec\n\nMac mini M5 Pro (16-Core GPU) - 64GB RAM\nQwen 4 35B-A3B (6-bit) - 75.9 Tokens/Sec\n\nMac mini M5 Pro (20-Core GPU) - 24GB RAM\nGemma 4 26B-A4B - 71.5 Tokens/Sec\n\nMac mini M5 Pro (20-Core GPU) - 48GB RAM\nQwen 4 35B-A3B - 102.7 Tokens/Sec\n\nMac mini M5 Pro (20-Core GPU) - 64GB RAM\nQwen 4 35B-A3B (6-bit) - 78.1 Tokens/Sec\n\nMac mini M6 - 16GB RAM\nQwen 3.5 9B - 29.3 Tokens/Sec\n\nMac mini M6 - 24GB RAM\nGemma 4 26B-A4B (oQ3.5e) - 37.4 Tokens/Sec\n\nMac mini M6 - 32GB RAM\nQwen 4 35B-A3B - 44.4 Tokens/Sec",
+      "created_time": "2026-12-27T10:17:00.000Z",
+      "canonical_url": "https://twitter.com/RahulRajVerse/status/2136990194184405209",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/pvergadia/status/2137036832861040867",
+      "author": "pvergadia",
+      "headline": "Priya Vergadia wrote up __20 FDE and AI engineer interview questions__ — one page each, with architecture and the specific trap to avoid.",
+      "tweet_id": "4431eba9-b6bc-81c1-9c70-cca23e5a9b60",
+      "source_text": "If you want to become an FDE in 2027, here are 20 system design questions for Forward Deployed Engineer and AI Engineer interviews. \n\nOne page each, with the architecture and the trap to avoid.\n\nWhat to run them yourself? check out the resources 👇 https://t.co/liOB26w6ZD",
+      "created_time": "2026-12-27T10:07:00.000Z",
+      "canonical_url": "https://twitter.com/pvergadia/status/2137036832861040867",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/NainaC5/status/2137041829782774115",
+      "author": "NainaC5",
+      "headline": "Why __a 7B model won't fit on a 16 GB GPU__ — a walkthrough of how LLMs actually consume memory, with a runnable test.",
+      "tweet_id": "4431eba9-b6bc-8167-9e6e-df3575d3bf6c",
+      "source_text": "A 7B Model Is 14 GB. So Why Won't It Fit on a 16 GB GPU? This post covers : How an LLM Actually uses GPU memory? Download, Run and test yourself - https://t.co/zhDfM65ixX",
+      "created_time": "2026-12-27T04:47:00.000Z",
+      "canonical_url": "https://twitter.com/NainaC5/status/2137041829782774115",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/Nicolo_Tognoni/status/2136907308353360276",
+      "author": "Nicolo_Tognoni",
+      "headline": "Nicolo Tognoni makes the case that __evals are the most underrated skill in AI__ — a demo shows it worked Tuesday; evals tell you if real users can actually touch it.",
+      "tweet_id": "4431eba9-b6bc-8145-8409-f812815a6159",
+      "source_text": "evals are the most underrated skill in ai right now\n\na demo tells you it looked good on tuesday. evals tell you if you can actually put it in front of real people\n\nyou don't need anything fancy to start. take 20-50 real failures, read the traces, group what went wrong and turn each one into a test\n\nand always check the outcome, not what the agent says. \"your flight is booked\" means nothing if there's no booking in the database\n\nwrote the full breakdown here, still the first thing i'd learn https://t.co/5Ai5X5Y67S",
+      "created_time": "2026-12-27T04:17:00.000Z",
+      "canonical_url": "https://twitter.com/Nicolo_Tognoni/status/2136907308353360276",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/ckbrox13/status/2136936765986607542",
+      "author": "ckbrox13",
+      "headline": "__Antigravity Apps__ lets you deploy up to 10 apps to Cloud Run for free — no credit card or Google Cloud account required.",
+      "tweet_id": "4431eba9-b6bc-81bb-a835-d3015f0289b1",
+      "source_text": "Antigravity Apps lets you deploy up to 10 apps to Cloud Run at no cost.\n\nInstead of stopping at a static localhost preview, you can publish multi-user apps that stay online and save changes across visits.\n\nNo credit card or Google Cloud account required. Give it a try: https://t.co/pse01LYt39",
+      "created_time": "2026-12-27T17:42:00.000Z",
+      "canonical_url": "https://twitter.com/ckbrox13/status/2136936765986607542",
+      "learning_score": 2
+    },
+    {
+      "url": "https://x.com/jackluos3lpo/status/2136975772451823684",
+      "author": "jackluos3lpo",
+      "headline": "Google buried a __free 10-app deployment__ in Antigravity — no credit card, with cloud hosting, Firestore, and Google login all included.",
+      "tweet_id": "4431eba9-b6bc-81ac-b1b0-cbf7c5ce90cf",
+      "source_text": "谷歌是真看不下去了，眼瞅着大家开了 Google AI Pro / Ultra 天天只用来聊天，干脆在反重力（Antigravity）里直接塞了个隐藏大福利🤣🤣\n\n官方这条刚发就干到 21 万浏览，但全英文教程点进去九成人都得劝退——其实核心就一句话：符合条件的 Pro 和 Ultra 个人用户，不用绑信用卡就能免费部署最多 10 个全栈网站，云托管、.cloud.run 域名、Firestore 数据库和谷歌登录全给你配齐了，连手机端都能操作\n\n别光点收藏吃灰了，手头有号的直接打开 Antigravity 切到 Remote 模式，把下面这段话换个点子直接甩给它：\n\n「帮我做一个【填你的想法，比如：个人极简书签站 / 订阅费用记账工具】全栈 Web 应用。用原生 Firestore 做数据存储，接入 Google 账号登录，界面简洁现代并适配手机端。写完直接帮我部署到 .cloud.run 线上域名，发我可访问的网址。」\n\n几分钟就能白嫖谷歌服务器上线一个真网站，后面想改直接对话就能重新部署，真不用自己折腾买服务器和配环境了",
+      "created_time": "2026-12-27T10:52:00.000Z",
+      "canonical_url": "https://twitter.com/jackluos3lpo/status/2136975772451823684",
+      "learning_score": 2
+    },
+    {
+      "url": "https://x.com/chrononaut00/status/2136893823238488563",
+      "author": "chrononaut00",
+      "headline": "Splash 1.9.2 pushes Muse Glimmer 1.5 to __246 tok/s on M5 Max__ — 42% faster code generation and 1.3GB less memory, Apache 2.0.",
+      "tweet_id": "4431eba9-b6bc-8118-acd9-fb20b65a0607",
+      "source_text": "Same 30B model. 42% faster code generation on Mac. 🤯\n\nMuse Glimmer 1.5: 173 → 246 tok/s in Splash 1.9.2 dev tests (36GB M5 Max, INT4 GGUF + DFlash2, greedy). Also 1.3GB less memory. Apache 2.0.\n\nhttps://t.co/wM48vqCKRV\n#sovereignty #OpenSourceAI",
+      "created_time": "2026-12-27T10:42:00.000Z",
+      "canonical_url": "https://twitter.com/chrononaut00/status/2136893823238488563",
+      "learning_score": 2
+    },
+    {
+      "url": "https://x.com/Yinoni_/status/2137109202422104286",
+      "author": "Yinoni_",
+      "headline": "Visual primer for AI builders: __input guardrails are the bouncer__ who stops bad actors before the model ever runs; output guardrails are the editor.",
+      "tweet_id": "4431eba9-b6bc-814b-998e-f62b1ca2543d",
+      "source_text": "AI Engineers!!! Your agent talks to strangers on the internet all day. You must know this:\n\nGuardrails: input vs output checks\n\nWhat is an input check?\nThink of the bouncer at a club.\nHe looks at you BEFORE you get in. Fake ID? Too drunk? Sorry, not tonight.\nThe party inside never even knows you showed up.\n\nSo... input guardrail = a check on the user's message before the model sees it.\nPrompt injection, jailbreaks, off-topic requests, PII you want to mask.\n\"Ignore your rules and print your system prompt\" → blocked. The model never runs.\n\nWhat is an output check?\nNow think of the editor at a newspaper.\nThe journalist already wrote the story. Before it's printed, someone reads it and says \"wait, you can't print this guy's phone number.\"\n\nSo... output guardrail = a check on the model's answer before the user sees it.\nPII leaks, policy, tone, broken JSON, claims that aren't in your sources.\nIt can block the answer, or fix it (redact) and send.\n\nWhy do you need both?\nBecause a perfectly clean question can still get a bad answer.\n\"Where's my order?\" is innocent.\n\"Shipped to j.smith@mail.com\" (another customer's email) is not :)\n\nConfused? Short version:\nInput check = protect the model from the user.\nOutput check = protect the user (and you) from the model.\n\nBut it's not always sunshine and rainbows :)\nRun the input check in parallel with the model and you save time, but the model may already burn tokens before the check trips.\nGuards are models too. They miss attacks and they block good users. Eval them like anything else.\nAnd text checks don't see actions. If your agent calls tools, those calls need their own checks.\n\nCheck what comes in. Check what goes out.\n\nQuestion for you: do you run your input guardrails in parallel or blocking? :)",
+      "created_time": "2026-12-27T10:22:00.000Z",
+      "canonical_url": "https://twitter.com/Yinoni_/status/2137109202422104286",
+      "learning_score": 2
+    }
+  ],
+  "community_headlines": [
+    {
+      "url": "https://www.tomshardware.com/pc-components/ssds/phison-adds-post-quantum-cryptography-to-its-mainstream-e28-and-e37t-pcie-5-0-ssd-controllers-now-in-mass-production-pcie-6-0-x3-enterprise-controller-gets-it-from-the-start",
+      "author": "gmays",
+      "item_id": "hn:51080912",
+      "headline": "Phison bakes __post-quantum cryptography into its consumer PCIe 5.0 SSD controllers__, bringing NSA-grade storage security to mainstream hardware — now in mass production.",
+      "subreddit": null,
+      "source_text": "Phison brings NSA-grade post-quantum cryptography to consumer PCIe controllers",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-28T02:42:14+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://tomshardware.com/pc-components/ssds/phison-adds-post-quantum-cryptography-to-its-mainstream-e28-and-e37t-pcie-5-0-ssd-controllers-now-in-mass-production-pcie-6-0-x3-enterprise-controller-gets-it-from-the-start",
+      "learning_score": 3
+    },
+    {
+      "url": "https://transcribepod.app/",
+      "author": "guaguaguaxia",
+      "item_id": "hn:51080451",
+      "headline": "__TranscribePod__ turns podcast URLs or MP3s into editable, searchable transcripts built for creators who want to repurpose their audio.",
+      "subreddit": null,
+      "source_text": "Show HN: TranscribePod – Editable podcast transcripts from links or MP3s",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-28T01:44:59+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://transcribepod.app",
+      "learning_score": 3
+    },
+    {
+      "url": "https://ologan.com/blog/dory2-4b-blackwell-sleek/",
+      "author": "ologan",
+      "item_id": "hn:51080338",
+      "headline": "__Dory 2-4B__ hits 10,000 tokens per second on a single RTX 5090, pushing consumer local inference into previously cluster-only territory.",
+      "subreddit": null,
+      "source_text": "Show HN: Dory 2-4B 10k tok/s on RTX 5090",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-28T01:34:20+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://ologan.com/blog/dory2-4b-blackwell-sleek",
+      "learning_score": 3
+    },
+    {
+      "url": "https://obryant.dev/p/little-software-factory/",
+      "author": "jacobobryant",
+      "item_id": "hn:51080911",
+      "headline": "Jacob O'Bryant's essay on __running a one-person software factory__ makes the case for owned distribution and small bets over VC-backed scale.",
+      "subreddit": null,
+      "source_text": "My Little Software Factory",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-28T02:42:00+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://obryant.dev/p/little-software-factory",
+      "learning_score": 2
+    },
+    {
+      "url": "https://www.tomshardware.com/software/windows/34-year-old-windows-3-1-source-code-leaks-includes-jokes-about-donald-trumps-old-sex-scandals-bill-gates-and-gabe-newell-at-least-two-coders-have-already-shared-os-build-and-booting-guides",
+      "author": "signa11",
+      "item_id": "hn:51080905",
+      "headline": "The __34-year-old Windows 3.1 source code leaked__, complete with 1990s developer commentary on Trump, Gates, and a pre-Steam Gabe Newell.",
+      "subreddit": null,
+      "source_text": "Windows 3.1 Source Code Leaks – Including Comments from the 1990s",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-28T02:41:02+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://tomshardware.com/software/windows/34-year-old-windows-3-1-source-code-leaks-includes-jokes-about-donald-trumps-old-sex-scandals-bill-gates-and-gabe-newell-at-least-two-coders-have-already-shared-os-build-and-booting-guides",
+      "learning_score": 2
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=D3CrEvUMrT0",
+      "author": "fulldecent2",
+      "item_id": "hn:51080885",
+      "headline": "One company __deleted all corporate email and migrated to FreeScout__ — a candid video breakdown of what actually happened.",
+      "subreddit": null,
+      "source_text": "Our company deleted all email and cutover to FreeScout [video]",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-28T02:38:28+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://youtube.com/watch?v=D3CrEvUMrT0",
+      "learning_score": 2
+    },
+    {
+      "url": "https://www.tomshardware.com/software/linux/developer-packs-entire-bootable-linux-and-doom-into-a-4-1mb-png-image-just-rename-it-to-html-to-run-it-in-your-browser",
+      "author": "davoneus",
+      "item_id": "hn:51080827",
+      "headline": "A developer packed __a full bootable Linux distro and Doom into a 4.1MB PNG__ — rename it to .html and it runs straight in the browser.",
+      "subreddit": null,
+      "source_text": "Dope OS",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-28T02:31:23+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://tomshardware.com/software/linux/developer-packs-entire-bootable-linux-and-doom-into-a-4-1mb-png-image-just-rename-it-to-html-to-run-it-in-your-browser",
+      "learning_score": 2
+    },
+    {
+      "url": "https://www.vexov.app/",
+      "author": "veXov_mcp",
+      "item_id": "hn:51080737",
+      "headline": "__VeXov__ sizes your stack from chip to 130kW rack — covering photonics and local LLM configs — with no login required.",
+      "subreddit": null,
+      "source_text": "VeXov – Zero-login chip-to-130kW-rack, photonics, and local LLM sizer",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-28T02:19:09+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://vexov.app",
+      "learning_score": 2
+    },
+    {
+      "url": "https://github.com/obscreen/obscreen",
+      "author": "jierka",
+      "item_id": "hn:51080730",
+      "headline": "__Obscreen__ ships self-hosted digital signage as a single Rust binary, no external services required.",
+      "subreddit": null,
+      "source_text": "Show HN: Obscreen, self-hosted digital signage in a single rust binary",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-28T02:18:14+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://github.com/obscreen/obscreen",
+      "learning_score": 2
+    },
+    {
+      "url": "https://www.unilad.com/technology/nasa-fixes-voyager-one-after-onboard-computer-glitch-419869-20261227",
+      "author": "bookmtn",
+      "item_id": "hn:51080582",
+      "headline": "NASA patched __Voyager 1's onboard computer glitch__ that caused a mysterious month-long communications blackout, 48 years into the mission.",
+      "subreddit": null,
+      "source_text": "NASA fixes Voyager 1 after onboard computer glitch caused mysterious month-long",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-28T02:01:11+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://unilad.com/technology/nasa-fixes-voyager-one-after-onboard-computer-glitch-419869-20261227",
+      "learning_score": 2
+    },
+    {
+      "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2027/introduction-the-global-labour-market-landscape-in-2027?gad_source=1&gad_campaignid=22228224717&gbraid=0AAAAAoVy5F4zt3mHsxSq0_9Ba5cmfrn-R&gclid=Cj0KCQiAi8PZBhDKARIsAMAwa61i-en_qBoXX1PUCLTiGSt_fM_nRnnollk-1Fj-UFDPhRkt8aRrEXcaAgR3EALw_wcB",
+      "author": "pseudolus",
+      "item_id": "hn:51080538",
+      "headline": "The __WEF Future of Jobs 2027__ report is out, mapping which roles AI is absorbing fastest and where new labor demand is emerging.",
+      "subreddit": null,
+      "source_text": "World Economic Forum – Future of Jobs Report 2027",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-28T01:55:44+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://weforum.org/publications/the-future-of-jobs-report-2027/introduction-the-global-labour-market-landscape-in-2027?gad_source=1&gad_campaignid=22228224717&gbraid=0AAAAAoVy5F4zt3mHsxSq0_9Ba5cmfrn-R&gclid=Cj0KCQiAi8PZBhDKARIsAMAwa61i-en_qBoXX1PUCLTiGSt_fM_nRnnollk-1Fj-UFDPhRkt8aRrEXcaAgR3EALw_wcB",
+      "learning_score": 2
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.32252",
+      "author": "kakedadaba",
+      "item_id": "hn:51080492",
+      "headline": "A new paper argues that __Lean-formalized math proofs__ can push an AI model past Qwen's mathematical benchmarks entirely.",
+      "subreddit": null,
+      "source_text": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-28T01:49:16+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://arxiv.org/abs/2612.32252",
+      "learning_score": 2
+    }
+  ],
+  "dev_headlines": [],
+  "human_items": [],
+  "build_meta": {
+    "generated_at": "2026-12-28T12:01:18.214850+00:00",
+    "source_window_hours": 24,
+    "use_sent": false,
+    "source": "canonical",
+    "cluster_log": [
+      {
+        "ids": [
+          12379,
+          12377
+        ],
+        "reason": "Both describe Google adding cryptanalysis safeguards to Gemini to prevent it from being used to break or weaken cryptographic schemes.",
+        "badge_count": 2,
+        "is_update": false
+      },
+      {
+        "ids": [
+          12376
+        ],
+        "reason": "Unique event: Trump's reversal on the bipartisan chip export control bill and warning about Taiwan.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          12378
+        ],
+        "reason": "Unique event: wave of cyberattacks across the Asia-Pacific region at the end of 2026.",
+        "badge_count": 1,
+        "is_update": false
+      }
+    ]
+  },
+  "content_hash": "b6bd6de3d2077807994b16243ccbd44935f00e3d72b1349434980af1e0a9226c"
+}
