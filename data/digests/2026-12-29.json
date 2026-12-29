@@ -1,0 +1,586 @@
+{
+  "schema_version": "digest-json-v1",
+  "digest_date": "2026-12-29",
+  "issue_id": "20261229",
+  "subject_line": "ISSUE 61229 · 7 STORIES · 11 MIN READ",
+  "intro": "The biggest AI policy story of the year just landed with a whisper instead of a bang — a sweeping chip export control bill is becoming law without the president's pen, reshaping the US-China tech rivalry whether the White House likes it or not. Meanwhile, the AI workforce shakeup is accelerating on both ends, with junior developer hiring in freefall even as cybersecurity demand doubles, and OpenAI is floating a provocative idea: a universal speed limit for AI development itself. From startups fighting to survive against the labs building their foundations, to AI rewriting how we code, manage email, and even police the written word, today's digest covers the forces redrawing the industry in real time.",
+  "article_count": 7,
+  "stories": [
+    {
+      "id": 12473,
+      "source": "The Verge AI",
+      "title": "Trump won't sign AI chip export control bill but will let it become law",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "President Trump announced he will not sign the Export Controls Modernization Act of 2026, which unanimously passed Congress, but will allow it to become law without his signature. The bill bans sales of Nvidia's most advanced Blackwell chips to China, requires location-tracking security on exported AI chips, and imposes higher penalties for violations. Trump called the bill 'misguided' on Truth Social, claiming it will damage US-China relations.",
+      "opinion": "Trump's let-it-pass maneuver lets him distance himself from the bill's consequences while avoiding a politically costly veto of unanimously passed legislation. The bill's sweeping provisions — especially chip tracking and mandatory Congressional notification — represent a significant escalation in export controls that could reshape the global semiconductor supply chain. Where coverage differs: TechCrunch (yesterday) reports Trump warned the bill could lead to WWIII and make a Chinese attack on Taiwan 'inevitable'; The Verge reports Trump called the bill 'misguided' and said it will damage US-China relations but will let it become law",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "published_at": "2026-12-28T15:13:10+00:00",
+      "fetched_at": "2026-12-29T03:00:55.554604+00:00",
+      "cluster": {
+        "sources": [
+          {
+            "id": 12473,
+            "source": "The Verge AI",
+            "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+          }
+        ],
+        "badge_count": 1,
+        "conflicts": [
+          "TechCrunch (yesterday) reports Trump warned the bill could lead to WWIII and make a Chinese attack on Taiwan 'inevitable'; The Verge reports Trump called the bill 'misguided' and said it will damage US-China relations but will let it become law"
+        ],
+        "is_update": true,
+        "reason": "Updates the chip export control bill story (yesterday:1). Trump shifted from warning it could provoke China to announcing he will let it become law without his signature."
+      }
+    },
+    {
+      "id": 12468,
+      "source": "TechCrunch AI",
+      "title": "AI reshapes job market: junior coder hiring plummets while cybersecurity demand surges",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Tech layoffs reached 178,450 through November 2026, up 16%. Research from MIT and Microsoft found companies using AI tools hired far fewer entry-level coders while senior hiring remained stable. Meanwhile, cybersecurity demand is booming: nearly 19,000 security flaws were identified in December alone, and over 107,000 were recorded January through November, more than double the 2025 total. The Bureau of Labor Statistics projects 21% growth in security analyst employment over the next decade.",
+      "opinion": "The divergence between shrinking junior developer roles and exploding security vulnerabilities creates a troubling pipeline problem — the industry needs more security professionals but is cutting the entry-level positions that traditionally feed that pipeline.",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2023/07/yellow-padlock-cyber-rating-getty.jpg?resize=1200,801",
+      "published_at": "2026-12-28T22:30:28+00:00",
+      "fetched_at": "2026-12-29T03:00:49.559+00:00"
+    },
+    {
+      "id": 12469,
+      "source": "TechCrunch AI",
+      "title": "OpenAI proposes perplexity metric as industry-wide AI development speed limit",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "OpenAI chief scientist Jakub Pachocki proposed using perplexity — a measure of how well AI models predict the next word — as a shared metric to pace AI development. OpenAI and Anthropic have both published internal perplexity figures. However, researchers found GPT-4o and o1 had identical perplexity scores despite vastly different reasoning abilities, raising questions about whether perplexity alone can meaningfully capture or constrain AI capabilities.",
+      "opinion": "The proposal is a clever diplomatic move — offering a concrete, measurable framework for voluntary restraint — but the GPT-4o/o1 blind spot suggests perplexity may be too blunt an instrument to serve as the industry's primary safety governor.",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2025/10/getty-perplexity.jpg?resize=1200,800",
+      "published_at": "2026-12-28T21:27:00+00:00",
+      "fetched_at": "2026-12-29T03:00:49.840341+00:00"
+    },
+    {
+      "id": 12470,
+      "source": "TechCrunch AI",
+      "title": "Five survival lessons for AI startups competing against foundation model labs",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "A TechCrunch Disrupt panel featuring VC Rob Toews, Webflow CEO Linda Tong, and Airbyte CEO Michel Tricot offered lessons for AI founders: startups can beat labs by maintaining singular focus while labs spread thin; founders should evaluate whether their product becomes more valuable or obsolete as models improve; startups should target niche segments rather than the common denominator. ElevenLabs reached a $20 billion valuation despite competing directly with OpenAI in voice, and Cursor was acquired by SpaceX.",
+      "opinion": "The panel's core insight — that focus beats breadth — is well-illustrated by ElevenLabs' success, but the advice to target niches could become harder to follow as labs' capabilities expand and the definition of 'niche' shrinks.",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/when-openai-ships-roadmap-disrupt.jpg?resize=1200,800",
+      "published_at": "2026-12-28T20:33:01+00:00",
+      "fetched_at": "2026-12-29T03:00:50.634064+00:00"
+    },
+    {
+      "id": 12474,
+      "source": "The Verge AI",
+      "title": "The case for letting AI manage your email inbox",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "The Verge's Allison Johnson describes growing enthusiasm for AI inbox tools after positive experiences with agents that flagged important emails she would have missed. She highlights Gmail's AI Inbox feature, which filters noise and presents email as a to-do list, as preferable to AI agents that scan human-designed interfaces. The article also references OpenAI's Dot agent and Meta's AI agent as part of the broader trend.",
+      "opinion": "Purpose-built AI email features integrated directly into platforms like Gmail are likely to win over bolt-on agents, since they avoid the brittleness and privacy concerns of screen-scraping approaches.",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK_414_AI_CHATBOT_R2_CVirginia_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "published_at": "2026-12-28T13:00:00+00:00",
+      "fetched_at": "2026-12-29T03:00:55.756989+00:00"
+    },
+    {
+      "id": 12475,
+      "source": "The Verge AI",
+      "title": "AI-detection startup Pangram divides the literary world",
+      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Pangram, an AI-detection startup founded in 2023, has become a divisive force in the literary community. AI-generated writing has proliferated across fanfiction sites, newspapers, literary journals, and book publishing, leading to pulled books and contested literary prizes. The community has split into Pangram evangelists, detractors who accuse it of enabling witch hunts with unreliable technology, and accused authors caught in the crossfire.",
+      "opinion": "The Pangram controversy illustrates a fundamental tension: the literary world desperately wants a technological fix for AI-generated writing, but detection tools remain unreliable enough to cause real harm to falsely accused human authors.",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BOOKS.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "published_at": "2026-12-28T12:30:00+00:00",
+      "fetched_at": "2026-12-29T03:00:55.967986+00:00"
+    },
+    {
+      "id": 12479,
+      "source": "Lenny's Newsletter",
+      "title": "Loom rebuilt its Mac app from scratch in six weeks using AI coding tools",
+      "url": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Loom engineers Zach Waugh and Rick Messer rebuilt the Loom Mac app in six weeks using Codex, Cursor (now Grok Build), and Claude. They used debug panels as design tools and prompting aids, enabled designers and PMs to ship code directly, built custom AI skills for debugging failed recordings, and managed challenges like 50,000-line PRs. They also describe a Figma trick for pixel-perfect AI prompts using Apple's macOS design system resources.",
+      "opinion": "The six-week rebuild is a striking example of AI tools compressing development timelines, though the mention of 50,000-line PRs suggests the speed comes with real code review and maintainability trade-offs.",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!rsMW!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2b46a30a-423b-47ac-a351-df1704b9d2f7_1456x1048.png",
+      "published_at": "2026-12-28T13:02:52+00:00",
+      "fetched_at": "2026-12-29T03:01:00.462635+00:00"
+    }
+  ],
+  "sections": [
+    {
+      "name": "Business, Deals & Funding",
+      "articles": [
+        {
+          "id": 12473,
+          "source": "The Verge AI",
+          "title": "Trump won't sign AI chip export control bill but will let it become law",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "President Trump announced he will not sign the Export Controls Modernization Act of 2026, which unanimously passed Congress, but will allow it to become law without his signature. The bill bans sales of Nvidia's most advanced Blackwell chips to China, requires location-tracking security on exported AI chips, and imposes higher penalties for violations. Trump called the bill 'misguided' on Truth Social, claiming it will damage US-China relations.",
+          "opinion": "Trump's let-it-pass maneuver lets him distance himself from the bill's consequences while avoiding a politically costly veto of unanimously passed legislation. The bill's sweeping provisions — especially chip tracking and mandatory Congressional notification — represent a significant escalation in export controls that could reshape the global semiconductor supply chain. Where coverage differs: TechCrunch (yesterday) reports Trump warned the bill could lead to WWIII and make a Chinese attack on Taiwan 'inevitable'; The Verge reports Trump called the bill 'misguided' and said it will damage US-China relations but will let it become law",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+          "published_at": "2026-12-28T15:13:10+00:00",
+          "fetched_at": "2026-12-29T03:00:55.554604+00:00",
+          "cluster": {
+            "sources": [
+              {
+                "id": 12473,
+                "source": "The Verge AI",
+                "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+                "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+              }
+            ],
+            "badge_count": 1,
+            "conflicts": [
+              "TechCrunch (yesterday) reports Trump warned the bill could lead to WWIII and make a Chinese attack on Taiwan 'inevitable'; The Verge reports Trump called the bill 'misguided' and said it will damage US-China relations but will let it become law"
+            ],
+            "is_update": true,
+            "reason": "Updates the chip export control bill story (yesterday:1). Trump shifted from warning it could provoke China to announcing he will let it become law without his signature."
+          }
+        },
+        {
+          "id": 12468,
+          "source": "TechCrunch AI",
+          "title": "AI reshapes job market: junior coder hiring plummets while cybersecurity demand surges",
+          "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Tech layoffs reached 178,450 through November 2026, up 16%. Research from MIT and Microsoft found companies using AI tools hired far fewer entry-level coders while senior hiring remained stable. Meanwhile, cybersecurity demand is booming: nearly 19,000 security flaws were identified in December alone, and over 107,000 were recorded January through November, more than double the 2025 total. The Bureau of Labor Statistics projects 21% growth in security analyst employment over the next decade.",
+          "opinion": "The divergence between shrinking junior developer roles and exploding security vulnerabilities creates a troubling pipeline problem — the industry needs more security professionals but is cutting the entry-level positions that traditionally feed that pipeline.",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2023/07/yellow-padlock-cyber-rating-getty.jpg?resize=1200,801",
+          "published_at": "2026-12-28T22:30:28+00:00",
+          "fetched_at": "2026-12-29T03:00:49.559+00:00"
+        },
+        {
+          "id": 12469,
+          "source": "TechCrunch AI",
+          "title": "OpenAI proposes perplexity metric as industry-wide AI development speed limit",
+          "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "OpenAI chief scientist Jakub Pachocki proposed using perplexity — a measure of how well AI models predict the next word — as a shared metric to pace AI development. OpenAI and Anthropic have both published internal perplexity figures. However, researchers found GPT-4o and o1 had identical perplexity scores despite vastly different reasoning abilities, raising questions about whether perplexity alone can meaningfully capture or constrain AI capabilities.",
+          "opinion": "The proposal is a clever diplomatic move — offering a concrete, measurable framework for voluntary restraint — but the GPT-4o/o1 blind spot suggests perplexity may be too blunt an instrument to serve as the industry's primary safety governor.",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2025/10/getty-perplexity.jpg?resize=1200,800",
+          "published_at": "2026-12-28T21:27:00+00:00",
+          "fetched_at": "2026-12-29T03:00:49.840341+00:00"
+        },
+        {
+          "id": 12470,
+          "source": "TechCrunch AI",
+          "title": "Five survival lessons for AI startups competing against foundation model labs",
+          "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "A TechCrunch Disrupt panel featuring VC Rob Toews, Webflow CEO Linda Tong, and Airbyte CEO Michel Tricot offered lessons for AI founders: startups can beat labs by maintaining singular focus while labs spread thin; founders should evaluate whether their product becomes more valuable or obsolete as models improve; startups should target niche segments rather than the common denominator. ElevenLabs reached a $20 billion valuation despite competing directly with OpenAI in voice, and Cursor was acquired by SpaceX.",
+          "opinion": "The panel's core insight — that focus beats breadth — is well-illustrated by ElevenLabs' success, but the advice to target niches could become harder to follow as labs' capabilities expand and the definition of 'niche' shrinks.",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/when-openai-ships-roadmap-disrupt.jpg?resize=1200,800",
+          "published_at": "2026-12-28T20:33:01+00:00",
+          "fetched_at": "2026-12-29T03:00:50.634064+00:00"
+        },
+        {
+          "id": 12474,
+          "source": "The Verge AI",
+          "title": "The case for letting AI manage your email inbox",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "The Verge's Allison Johnson describes growing enthusiasm for AI inbox tools after positive experiences with agents that flagged important emails she would have missed. She highlights Gmail's AI Inbox feature, which filters noise and presents email as a to-do list, as preferable to AI agents that scan human-designed interfaces. The article also references OpenAI's Dot agent and Meta's AI agent as part of the broader trend.",
+          "opinion": "Purpose-built AI email features integrated directly into platforms like Gmail are likely to win over bolt-on agents, since they avoid the brittleness and privacy concerns of screen-scraping approaches.",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK_414_AI_CHATBOT_R2_CVirginia_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+          "published_at": "2026-12-28T13:00:00+00:00",
+          "fetched_at": "2026-12-29T03:00:55.756989+00:00"
+        },
+        {
+          "id": 12475,
+          "source": "The Verge AI",
+          "title": "AI-detection startup Pangram divides the literary world",
+          "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Pangram, an AI-detection startup founded in 2023, has become a divisive force in the literary community. AI-generated writing has proliferated across fanfiction sites, newspapers, literary journals, and book publishing, leading to pulled books and contested literary prizes. The community has split into Pangram evangelists, detractors who accuse it of enabling witch hunts with unreliable technology, and accused authors caught in the crossfire.",
+          "opinion": "The Pangram controversy illustrates a fundamental tension: the literary world desperately wants a technological fix for AI-generated writing, but detection tools remain unreliable enough to cause real harm to falsely accused human authors.",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BOOKS.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+          "published_at": "2026-12-28T12:30:00+00:00",
+          "fetched_at": "2026-12-29T03:00:55.967986+00:00"
+        },
+        {
+          "id": 12479,
+          "source": "Lenny's Newsletter",
+          "title": "Loom rebuilt its Mac app from scratch in six weeks using AI coding tools",
+          "url": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Loom engineers Zach Waugh and Rick Messer rebuilt the Loom Mac app in six weeks using Codex, Cursor (now Grok Build), and Claude. They used debug panels as design tools and prompting aids, enabled designers and PMs to ship code directly, built custom AI skills for debugging failed recordings, and managed challenges like 50,000-line PRs. They also describe a Figma trick for pixel-perfect AI prompts using Apple's macOS design system resources.",
+          "opinion": "The six-week rebuild is a striking example of AI tools compressing development timelines, though the mention of 50,000-line PRs suggests the speed comes with real code review and maintainability trade-offs.",
+          "image_url": "https://substackcdn.com/image/fetch/$s_!rsMW!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2b46a30a-423b-47ac-a351-df1704b9d2f7_1456x1048.png",
+          "published_at": "2026-12-28T13:02:52+00:00",
+          "fetched_at": "2026-12-29T03:01:00.462635+00:00"
+        }
+      ]
+    }
+  ],
+  "tweet_headlines": [
+    {
+      "url": "https://x.com/ecomchasedimond/status/2137638235681788351",
+      "author": "ecomchasedimond",
+      "headline": "__40 lines__ to report marketing results in plain English — a minimal script for the builder toolkit.",
+      "tweet_id": "4451eba9-b6bc-81b4-9e2f-daba93137272",
+      "source_text": "40 Lines To Report Marketing Results In Plain English https://t.co/bddzrKLJOD",
+      "created_time": "2026-12-29T02:57:00.000Z",
+      "canonical_url": "https://twitter.com/ecomchasedimond/status/2137638235681788351",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/playoneby/status/2137549766435250369",
+      "author": "playoneby",
+      "headline": "Tarmac v1.0.0 rewrote __its entire Python backend in pure Go__ in 72 hours, dropping the installer from 26.65 MiB to 6.37 MiB and bundle files from 2,474 to 11.",
+      "tweet_id": "4451eba9-b6bc-815c-88a3-f1eae99a56d7",
+      "source_text": "That last rule of thumb is the #1 reason local AI setups on Apple Silicon quietly collapse into swap hell.\n\nPicking the right model is step 1. Stopping 20 models + Claude Code / Codex from fighting over unified memory is the real job.\n\nIn 72 hours, I shipped 3 open-source releases of Tarmac — a local AI runway & OpenAI/Anthropic-compatible gateway built specifically for Apple Silicon:\n\nDay 1 (v0.7.6): Open-sourced the unified memory runway + 18 MCP tools\nDay 2 (v0.7.7): Added RFC 9110 Retry-After on 409 model-switch states after X feedback\nDay 3 (v1.0.0): Rewrote the entire Python 3.12 backend into a pure Go binary + native Swift shell\n\nSame Mac, isolated port benchmark (Before → After):\n- Offline .dmg: 26.65 MiB → 6.37 MiB (-76%)\n- Bundle files: 2,474 (2,048 .py) → 11 (0 Python)\n- Gateway cold start: 678 ms → 13.25 ms (51x faster)\n- Idle RAM: 73.17 MiB → 22.14 MiB (-70%)\n- SSE streaming overhead: 2.465 ms → 0.077 ms\n\nStop burning 256GB RAM money on sloppy model loading. Let a 6.37 MiB native runway manage the memory ceiling for you.\n\nGitHub v1.0.0 .dmg + the one-line prompt to let Claude Code / Codex auto-install it are in the reply ↓",
+      "created_time": "2026-12-29T02:57:00.000Z",
+      "canonical_url": "https://twitter.com/playoneby/status/2137549766435250369",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/gregisenberg/status/2137705438259085554",
+      "author": "gregisenberg",
+      "headline": "Greg Isenberg released a __free 2-hour crash course__ on becoming a top 1% marketing engineer using AI agents and open-source tools.",
+      "tweet_id": "4451eba9-b6bc-8195-b8c7-d05690a253bc",
+      "source_text": "how to become a top 1% marketing engineer (using ai agents + open source to grow your business)\n\n2 hour crash course\n\nhere it is for free https://t.co/zKsZseL91S",
+      "created_time": "2026-12-29T02:52:00.000Z",
+      "canonical_url": "https://twitter.com/gregisenberg/status/2137705438259085554",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/Spicy_Rich/status/2137519771574829486",
+      "author": "Spicy_Rich",
+      "headline": "__10 brand aesthetics__ you can drop into AI prompts so your diagrams, slides, and visuals stop looking like templates.",
+      "tweet_id": "4451eba9-b6bc-8147-8a00-ddc2ec101e3f",
+      "source_text": "10 brand aesthetics you can paste into your AI prompt so your diagrams, slides, and visuals stop looking generic. Prompt in the first reply. https://t.co/4oajULOEOA",
+      "created_time": "2026-12-29T02:52:00.000Z",
+      "canonical_url": "https://twitter.com/Spicy_Rich/status/2137519771574829486",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/Saboo_Shubham_/status/2137447476391199208",
+      "author": "Saboo_Shubham_",
+      "headline": "Agent Substrate runs __100 pause-and-resume Antigravity agents on just 20 shared workers__ — open source and compatible with Codex and Claude Code.",
+      "tweet_id": "4451eba9-b6bc-811e-9a65-fe6bc08563a2",
+      "source_text": "This is HOW you run millions of AI Agents.\n\n100 Antigravity agents that pause and resume without losing context.\n\nAll sharing just 20 workers on Agent Substrate and running on Gemini Helium.\n\n100% Open Source, works with Codex and Claude Code.\n \nGitHub: https://t.co/Nz1KeA7F0O",
+      "created_time": "2026-12-29T02:52:00.000Z",
+      "canonical_url": "https://twitter.com/Saboo_Shubham_/status/2137447476391199208",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/lukepierceops/status/2137594078804251077",
+      "author": "lukepierceops",
+      "headline": "Step-by-step __AI-native OS rollout for a 40-person company__: map first, replace 7–12 tools, unify the data model, and save agents for step six.",
+      "tweet_id": "4451eba9-b6bc-81fa-864a-cf64ff5eb29c",
+      "source_text": "This is already going viral. \n\nI put the whole article into 10 pages you can save.\n\nIt's the most detailed breakdown of an AI-native operating system we'd put in a 40-person company, in order:\n\n1. Map how the company runs before doing anything else. This includes literally sitting down and walking through each workflow and tech.\n\n2. Absorb, keep or kill every software they pay for. A company this size usually replaces 7 to 12 of them.\n\n3. Get the team to agree on one way to do the job before you start building.\n\n4. Design the data model so every piece of data has one home.\n\n5. Build the core and move one department at a time. Moving all 40 people at once is how these projects fail.\n\n6. Put the agents on top. This is the 'fun' part that everybody wants to start with, and it comes sixth.\n\n7. Train the team and write the AI policy.\n\nPage 9 is the timeline and what to charge. \n\nPage 10 is the whole thing as a checklist.\n\nI'm going through exactly how we build this and how to sell it, live January 17 to 20.\n\nDM me \"workshop\" and I'll send you the link to sign up.",
+      "created_time": "2026-12-29T02:47:00.000Z",
+      "canonical_url": "https://twitter.com/lukepierceops/status/2137594078804251077",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/coreyhainesco/status/2137541592181510549",
+      "author": "coreyhainesco",
+      "headline": "Most marketing teams stop at __level 2 of AI maturity__ (saved prompts in a doc); the real jump starts at level 3 with voice files, a brand brain, and live MCP data.",
+      "tweet_id": "4451eba9-b6bc-81dc-bd0d-cc8581ed38d7",
+      "source_text": "The 10 levels of AI marketing maturity.\n\nMost teams stop at level 2 (saved prompts in a doc) and blame the model. The real jump starts at level 3 when you add voice files, a shared brand brain, specialized skills, live MCP data, and a closed feedback loop.\n\nWhich level are you at right now?",
+      "created_time": "2026-12-29T02:47:00.000Z",
+      "canonical_url": "https://twitter.com/coreyhainesco/status/2137541592181510549",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/shubh19/status/2137529791003902082",
+      "author": "shubh19",
+      "headline": "How to configure __Claude Duet to keep shipping code while you're away__ — covering Projects, Code sessions, approval rules, and the full review loop.",
+      "tweet_id": "4441eba9-b6bc-81c3-ae15-efec6ee26ff5",
+      "source_text": "If you want Claude Duet to keep shipping code while you're away from your desk set it up like this.\n\nThe developer workflow (Claude Projects, Claude Code sessions, approval rules, and the review loop): https://t.co/4ux0sYNOKZ",
+      "created_time": "2026-12-28T20:57:00.000Z",
+      "canonical_url": "https://twitter.com/shubh19/status/2137529791003902082",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/pasha_insights/status/2137284575239741842",
+      "author": "pasha_insights",
+      "headline": "@pasha_insights built __persistent memory for Claude using hooks__ so it stops forgetting context between chats — full setup and a copyable prompt included.",
+      "tweet_id": "4441eba9-b6bc-8129-a693-d9d6cdfc56d5",
+      "source_text": "Claude reads your CLAUDE.md and still does its own thing.\n\nSo I built it a memory with hooks, and I stopped explaining the same stuff in every chat.\n\nFull setup + a prompt you can copy ↓ https://t.co/ocD3ORwO1u",
+      "created_time": "2026-12-28T04:17:00.000Z",
+      "canonical_url": "https://twitter.com/pasha_insights/status/2137284575239741842",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/vedangvatsa/status/2137153376207138880",
+      "author": "vedangvatsa",
+      "headline": "Vedang Vatsa makes the case that __context engineering can cut AI agent token bills by up to 90%__ while keeping accuracy on long tasks.",
+      "tweet_id": "4441eba9-b6bc-8156-b62a-f5ad79c295ea",
+      "source_text": "Context Engineering\n\nHow to keep AI agents accurate on long tasks and cut token bills up to 90%. https://t.co/EOcYJSVTzz",
+      "created_time": "2026-12-28T04:17:00.000Z",
+      "canonical_url": "https://twitter.com/vedangvatsa/status/2137153376207138880",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/trevin/status/2137039425867845663",
+      "author": "trevin",
+      "headline": "@trevin's write-up shows how to __combine Grok Bot with t3codes__ using a bot template — handy if you're building on that stack.",
+      "tweet_id": "4441eba9-b6bc-81c7-b65f-ced3604f44bf",
+      "source_text": "A small write up about how to combine Grok @bot with @t3codes using my bot template. https://t.co/EfcDOG5Xkd",
+      "created_time": "2026-12-28T04:17:00.000Z",
+      "canonical_url": "https://twitter.com/trevin/status/2137039425867845663",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/beginnersblog1/status/2137279213363401114",
+      "author": "beginnersblog1",
+      "headline": "A step-by-step breakdown of running __a 5-department company with 1 employee__ using Claude Projects.",
+      "tweet_id": "4441eba9-b6bc-8182-a6ed-c03f94fd9a28",
+      "source_text": "I'm begging you to use Claude Projects to built a 5-department company with 1 employee. Here is how to do this: https://t.co/HemYqx7U8m",
+      "created_time": "2026-12-28T04:07:00.000Z",
+      "canonical_url": "https://twitter.com/beginnersblog1/status/2137279213363401114",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/Voxyz_ai/status/2137641376598630413",
+      "author": "Voxyz_ai",
+      "headline": "@poteto's __3 skills every agent needs in 2027__ fit on three pages — paste them into Claude Code or Codex to implement them in your project.",
+      "tweet_id": "4451eba9-b6bc-8156-9277-c869ec303234",
+      "source_text": "the only 3 skills @poteto thinks your agents need in 2027, in 3 pages\n\n(send these pages to Claude Code or Codex and have it write the skills for your project) https://t.co/2o9LmW6NrN https://t.co/fZyoJ5Expm",
+      "created_time": "2026-12-29T02:57:00.000Z",
+      "canonical_url": "https://twitter.com/Voxyz_ai/status/2137641376598630413",
+      "learning_score": 2
+    },
+    {
+      "url": "https://x.com/KyeGomezB/status/2137327586598695208",
+      "author": "KyeGomezB",
+      "headline": "A four-person team is training __OpenNeon__, an open-source reconstruction of Gemini 4 Neon, with 1B–7B weights headed to Hugging Face.",
+      "tweet_id": "4451eba9-b6bc-818e-be4a-d7a273eff7fc",
+      "source_text": "What Is OpenNeon?\n\nOpenNeon is an open-source reconstruction of the highly acclaimed Gemini 4 Neon, which is widely used today. Google has released some architectural details that I used as a foundation for building this reconstruction.\n\nGemini 4 Neon is currently one of the most popular coding LLMs. Many developers prefer it over Opus and GPT-6 Astra. It's also cost-effective and token-efficient.\n\nA small team of three other researchers and I will be training OpenNeon, with model sizes ranging from 1B to 7B parameters. We plan to release the models on Hugging Face as open-weight models, making them accessible to anyone with a GPU. \n\nThe weights, training code, and RL environment datasets will all be open-source and accessible. \n\nLearn more below ⬇️",
+      "created_time": "2026-12-29T02:57:00.000Z",
+      "canonical_url": "https://twitter.com/KyeGomezB/status/2137327586598695208",
+      "learning_score": 2
+    },
+    {
+      "url": "https://x.com/MMaxFan/status/2137499567914360992",
+      "author": "MMaxFan",
+      "headline": "Nine Mac optimizations for running __Claude Code or Codex with multiple agents__ — Spotlight indexing, iCloud sync, and SSD cache are the main culprits.",
+      "tweet_id": "4451eba9-b6bc-8166-8abc-f050810c9994",
+      "source_text": "用 Mac 跑 Claude Code、Codex 的朋友，尤其是习惯同时开好几个 Agent 的，我求求你一定一定一定一定一定一定一定一定一定一定一定一定一定一定看看这篇文章。\n\nMac 的默认设置主要照顾日常使用，但 AI 编程动不动就在后台编译、跑测试、生成大量临时文件，系统的索引、云同步和备份还在跟着一起忙，时间一长，CPU、内存和 SSD 都容易吃不消。\n\n文章里提到的 9 项优化，我觉得主要可以归为三类：\n\n1️⃣ 减少后台资源占用\n检查 Spotlight 是否在反复索引代码目录、Xcode DerivedData 和 AI 编程工具的缓存。\n尽量不要把频繁读写的工程放在 iCloud 同步目录里。\n减少不必要的界面透明效果，长时间跑任务时接上电源。\n2️⃣ 给 Agent 腾出更多内存\n检查 Playwright、Chrome 和 iOS 模拟器有没有遗留的后台进程。\n不用的浏览器标签页及时关掉，Docker 用户也可以看看 OrbStack。\n如果平时已经在用 GPT、Claude、Gemini，可以考虑关闭自己用不到的 Apple Intelligence 功能。\n3️⃣ 别让 SSD 被缓存塞满\n检查 Time Machine 本地快照、构建缓存和临时目录的空间占用。\n作者建议至少给 SSD 留出 60–80GB 的空闲空间，避免内存交换时磁盘空间吃紧。\n不过有一点我不建议直接照着文章做：为了省空间就让 AI 自动清理文件。\n\nClaude Code 的历史会话、回退记录、Agent 正在使用的临时文件，都可能被误删。省下几个 GB，结果把还没做完的工程搞丢了，真没必要。\n\n更稳妥的办法是把文章发给 Claude Code 或 Codex，再加一句：\n\n「参考这篇文章，对我的 Mac 进行一次只读健康检查。找出 CPU、内存和 SSD 占用异常的原因，列出可以优化的设置及其风险。先不要修改系统配置、删除文件或终止进程，等我确认后再操作。」",
+      "created_time": "2026-12-29T02:52:00.000Z",
+      "canonical_url": "https://twitter.com/MMaxFan/status/2137499567914360992",
+      "learning_score": 2
+    },
+    {
+      "url": "https://x.com/Voxyz_ai/status/2137687538899034542",
+      "author": "Voxyz_ai",
+      "headline": "Mac users running Claude Code or Codex are __getting half the performance they paid for__ — 6 copy-paste automations fix it.",
+      "tweet_id": "4451eba9-b6bc-817b-b2c7-d2a01074b6b7",
+      "source_text": "If you run Claude Code or Codex on a MacBook or Mac mini and haven't done this, you paid a premium price for half the performance.\n\nHere are 6 automations that fix it. All copy-paste. 🧵",
+      "created_time": "2026-12-29T02:47:00.000Z",
+      "canonical_url": "https://twitter.com/Voxyz_ai/status/2137687538899034542",
+      "learning_score": 2
+    },
+    {
+      "url": "https://x.com/therepositorywp/status/2137564323832586574",
+      "author": "therepositorywp",
+      "headline": "The Repository rounds up __2026's most-read tech dramas__: a 33-hour boardroom coup, a core committer exiled, and a \"wheels have fallen off\" rant.",
+      "tweet_id": "4441eba9-b6bc-819e-a982-d86cda550ed4",
+      "source_text": "A \"wheels have fallen off\" rant, a core committer told to take his talents elsewhere, and a boardroom coup that lasted 33 hours. Here are the stories you couldn't stop reading in 2026.\n\n🔗 https://t.co/0JkrQWbZEa",
+      "created_time": "2026-12-28T22:02:00.000Z",
+      "canonical_url": "https://twitter.com/therepositorywp/status/2137564323832586574",
+      "learning_score": 2
+    },
+    {
+      "url": "https://x.com/ghanemzadeh/status/2137549134462648648",
+      "author": "ghanemzadeh",
+      "headline": "A forward deployed engineer shares the __9-slide week-one checklist__ he uses before writing any code at a new customer.",
+      "tweet_id": "4441eba9-b6bc-813f-b5da-caee575a80e5",
+      "source_text": "You got the FDE job. Now what?\n\nThis is the checklist I use in week one at a customer, before any code gets written.\n\n9 slides, from Appendix A of my book.\n\n#FDE #ForwardDeployedEngineer #EnterpriseAI #AITransformation #AppliedAI #DeploymentStrategist #FDPM https://t.co/B40IUhqpIf",
+      "created_time": "2026-12-28T22:02:00.000Z",
+      "canonical_url": "https://twitter.com/ghanemzadeh/status/2137549134462648648",
+      "learning_score": 2
+    }
+  ],
+  "community_headlines": [
+    {
+      "url": "https://theconversation.com/bots-are-writing-5-star-reviews-heres-how-to-spot-the-fakes-297637",
+      "author": "billybuckwheat",
+      "item_id": "hn:51098231",
+      "headline": "A new guide breaks down __how to spot AI-written 5-star reviews__ as bots increasingly flood product pages with fake ratings.",
+      "subreddit": null,
+      "source_text": "Bots are writing 5‑star reviews",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-29T02:53:37+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://theconversation.com/bots-are-writing-5-star-reviews-heres-how-to-spot-the-fakes-297637",
+      "learning_score": 3
+    },
+    {
+      "url": "https://typescript-eslint.io/blog/native-typescript-backends/",
+      "author": "soheilpro",
+      "item_id": "hn:51098136",
+      "headline": "TypeScript 7's __native TypeScript backends__ promise significantly faster typed linting without the usual overhead.",
+      "subreddit": null,
+      "source_text": "Typed Linting with TypeScript 7",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-29T02:41:51+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://typescript-eslint.io/blog/native-typescript-backends",
+      "learning_score": 2
+    },
+    {
+      "url": "https://agentcommunity.org/goalcup",
+      "author": "whattheheckheck",
+      "item_id": "hn:51098046",
+      "headline": "Agent Community's __Goalcup hackathon__ has one rule: your entire submission must be a single prompt.",
+      "subreddit": null,
+      "source_text": "Goalcup: A One-Prompt Hackathon",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-29T02:32:28+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://agentcommunity.org/goalcup",
+      "learning_score": 2
+    },
+    {
+      "url": "https://github.com/bluerockface/iris",
+      "author": "Anna18",
+      "item_id": "hn:51097957",
+      "headline": "Iris is an __8MB GPU-accelerated system monitor__ and disk analyzer for Windows — no bloat, no Electron.",
+      "subreddit": null,
+      "source_text": "Iris:Fast,portable(8MB),GPU-accelerated system monitor/disk analyzer for windows",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-29T02:22:03+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://github.com/bluerockface/iris",
+      "learning_score": 2
+    },
+    {
+      "url": "https://metraflaxtech-png.github.io/branchweft/review.html",
+      "author": "mflaxtech",
+      "item_id": "hn:51097781",
+      "headline": "Branchweft is an __interactive PR delta viewer__ built for developers who rebase often and need clarity on what actually changed.",
+      "subreddit": null,
+      "source_text": "Show HN: Branchweft – Interactive PR delta viewer after a rebase",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-29T02:01:16+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://metraflaxtech-png.github.io/branchweft/review.html",
+      "learning_score": 2
+    },
+    {
+      "url": "https://github.com/pindash-io/jet.fish",
+      "author": "fundon",
+      "item_id": "hn:51097686",
+      "headline": "Jet.fish brings __GPU-accelerated rendering to terminal emulation__ via Rust and wgpu — no Electron in sight.",
+      "subreddit": null,
+      "source_text": "Show HN: Jet.fish – A GPU-accelerated terminal emulator in Rust and wgpu",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-29T01:49:59+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://github.com/pindash-io/jet.fish",
+      "learning_score": 2
+    },
+    {
+      "url": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
+      "author": "1659447091",
+      "item_id": "hn:51097660",
+      "headline": "OpenAI's 'wedding' research report spotlights __the risks of humanizing AI__ as users form emotional bonds with chatbots.",
+      "subreddit": null,
+      "source_text": "OpenAI's 'wedding' report shows the risks of humanizing AI",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-29T01:46:38+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
+      "learning_score": 2
+    },
+    {
+      "url": "https://www.techdirt.com/2026/12/28/who-let-the-dogs-out-why-every-ai-agent-needs-someone-to-answer-for-it/",
+      "author": "hn_acker",
+      "item_id": "hn:51097594",
+      "headline": "Techdirt makes the case that every __AI agent needs a named human who answers for it__ — the accountability gap autonomous systems create.",
+      "subreddit": null,
+      "source_text": "Who Let the Dogs Out? Why Every AI Agent Needs Someone to Answer for It",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-29T01:38:07+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://techdirt.com/2026/12/28/who-let-the-dogs-out-why-every-ai-agent-needs-someone-to-answer-for-it",
+      "learning_score": 2
+    }
+  ],
+  "dev_headlines": [],
+  "human_items": [],
+  "build_meta": {
+    "generated_at": "2026-12-29T12:01:53.812092+00:00",
+    "source_window_hours": 24,
+    "use_sent": false,
+    "source": "canonical",
+    "cluster_log": [
+      {
+        "ids": [
+          12473
+        ],
+        "reason": "Updates the chip export control bill story (yesterday:1). Trump shifted from warning it could provoke China to announcing he will let it become law without his signature.",
+        "badge_count": 1,
+        "is_update": true
+      },
+      {
+        "ids": [
+          12468
+        ],
+        "reason": "Standalone piece on AI's impact on the job market and cybersecurity vulnerability growth heading into 2027.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          12469
+        ],
+        "reason": "Standalone piece on OpenAI's proposal to use perplexity as a shared metric for pacing AI development.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          12470
+        ],
+        "reason": "Standalone piece offering strategic advice for AI startup founders heading into 2027.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          12474
+        ],
+        "reason": "Standalone opinion piece about AI-powered email management tools.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          12475
+        ],
+        "reason": "Standalone piece on AI detection controversies in the literary and publishing world.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          12479
+        ],
+        "reason": "Standalone piece about Loom's engineering team using AI coding tools to rebuild their Mac app.",
+        "badge_count": 1,
+        "is_update": false
+      }
+    ]
+  },
+  "content_hash": "d3fa16844ee0d83c19d546e4f3e33354742850b10594ab54278718a6750cb60c"
+}
