@@ -1,0 +1,596 @@
+{
+  "schema_version": "digest-json-v1",
+  "digest_date": "2026-12-30",
+  "issue_id": "20261230",
+  "subject_line": "ISSUE 61230 · 5 STORIES · 11 MIN READ",
+  "intro": "A leaked recording of Meta's AI chief telling a room of startup founders that AI will \"obviously\" surpass humans — and calling people \"stupid\" in the process — is the kind of quiet-room candor that tends to land very differently once it hits the front page. It's a fitting headline for a day that also brings Sony caught training AI on PlayStation users' data with no opt-out, XPeng betting its future on humanoid robots over cars, and a sharp critique of Anthropic's new office tools as a fast lane to \"slopification.\" Today's stories share a thread: the gap between what AI companies say publicly and what's happening behind the scenes is getting harder to ignore.",
+  "article_count": 5,
+  "stories": [
+    {
+      "id": 12518,
+      "source": "The Verge AI",
+      "title": "Meta's AI chief privately predicted AI will surpass humans and called people 'stupid'",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "A recording obtained by The New York Times captured Meta's chief AI officer Alexandr Wang telling startup founders at a private Greenoaks investor event that AI will 'obviously' surpass human capabilities, including at building businesses, and that governments would need to redistribute AI-generated wealth. Wang also used derogatory language about humans. The remarks contrast with Mark Zuckerberg's public messaging that AI should empower rather than replace workers. Wang responded on X that his comments were 'clearly taken out of context' and made in the spirit of provocative debate. Greenoaks founder Neil Mehta defended the conversation as deliberately provocative to get founders thinking critically.",
+      "opinion": "A rare unvarnished glimpse behind the curtain at a major tech company. The gap between Meta's sunny public narrative and what its AI chief says privately to investors is striking and worth tracking — especially as AI policy debates intensify. Where coverage differs: TechCrunch reports Wang 'apologized on X'; The Verge characterizes his response only as saying remarks were 'clearly taken out of context' without using the word apology. TechCrunch identifies Greenoaks as an investor event; both mention Neil Mehta but TechCrunch includes his defense while The Verge does not.",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
+      "published_at": "2026-12-29T22:44:41+00:00",
+      "fetched_at": "2026-12-30T03:00:53.668805+00:00",
+      "cluster": {
+        "sources": [
+          {
+            "id": 12518,
+            "source": "The Verge AI",
+            "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+          },
+          {
+            "id": 12511,
+            "source": "TechCrunch AI",
+            "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+            "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+          }
+        ],
+        "badge_count": 2,
+        "conflicts": [
+          "TechCrunch reports Wang 'apologized on X'; The Verge characterizes his response only as saying remarks were 'clearly taken out of context' without using the word apology.",
+          "TechCrunch identifies Greenoaks as an investor event; both mention Neil Mehta but TechCrunch includes his defense while The Verge does not."
+        ],
+        "is_update": false,
+        "reason": "Both report on the same incident: a recording of Meta AI chief Alexandr Wang making provocative private remarks at a Greenoaks investor event, contrasting with Meta's public AI messaging, and his subsequent apology."
+      }
+    },
+    {
+      "id": 12512,
+      "source": "TechCrunch AI",
+      "title": "TechCrunch highlights its biggest scoops of 2026",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "TechCrunch published a year-end roundup of their top investigations from 2026, spanning cybersecurity, AI, EVs, and venture capital. Highlights include reporting on U.S. defense contractor Trenchant's boss Peter Williams being sentenced to over seven years for selling hacking exploits to a Russian broker, semiconductor startup Positron's rise from $1B to $5B valuation competing with Nvidia, documents showing Prince Andrew advisor David Stern pitched Jeffrey Epstein on EV startup investments, and a stalking victim suing OpenAI.",
+      "opinion": "A useful index of stories that shaped the tech year, though as a retrospective roundup it's more of a reference piece than breaking news.",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/news-illustration-Getty.jpg?resize=1200,933",
+      "published_at": "2026-12-29T23:23:56+00:00",
+      "fetched_at": "2026-12-30T03:00:51.468693+00:00"
+    },
+    {
+      "id": 12519,
+      "source": "The Verge AI",
+      "title": "Sony has been training AI on PlayStation users' personal data since September with no opt-out",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Sony has been using personal data from PlayStation accounts — including names, usernames, passwords, and automatically collected data — to train AI models since a privacy policy change took effect September 29, 2026. Users were only notified of the change in late December, roughly three months later. There is no clear opt-out mechanism. Sony framed the update as consolidating region-specific privacy policies into a single global version to make it 'more consistent and easier to understand.'",
+      "opinion": "A significant consumer privacy story. The three-month gap between the policy taking effect and user notification, combined with no opt-out, is likely to draw regulatory scrutiny and gamer backlash.",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "published_at": "2026-12-29T13:57:14+00:00",
+      "fetched_at": "2026-12-30T03:00:53.749926+00:00"
+    },
+    {
+      "id": 12513,
+      "source": "TechCrunch AI",
+      "title": "XPeng CEO expects humanoid robots to outpace car profits within four years",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "XPeng founder He Xiaopeng told TechCrunch he expects the company's humanoid robotics business to generate more profit than its automotive business within three to four years. XPeng plans to begin mass production of its IRON humanoid robot in January 2027. The company says about 75% of its auto technologies — including autonomous driving, vision-language-action systems, and AI computing infrastructure — can transfer to humanoid robots. He differentiated XPeng from competitors like Unitree, AgiBot, and Tesla by emphasizing integrated development of AI, data, hardware, and software.",
+      "opinion": "A bold projection from a company that has credible engineering pedigree in autonomous systems. The 75% technology overlap claim is the key detail to watch — if true, it gives XPeng a meaningful head start over pure-play robotics entrants.",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/XPeng-images.jpeg?resize=1200,800",
+      "published_at": "2026-12-29T20:15:00+00:00",
+      "fetched_at": "2026-12-30T03:00:51.550028+00:00"
+    },
+    {
+      "id": 12520,
+      "source": "The Verge AI",
+      "title": "Anthropic's Claude office suite draws criticism as a path toward 'slopification'",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "The Verge's Allison Johnson critiques Anthropic's new office suite tools — docs, sheets, and slides — built into Claude, arguing they represent a direct path toward 'slopification' of workplace output. While the tools allow manual document creation, the design clearly encourages AI-assisted generation, including converting chats to docs and docs to slide decks. Johnson argues this will significantly blur the lines between human-created and AI-generated office content.",
+      "opinion": "An early and pointed critique that names the core tension in AI productivity tools: convenience versus quality erosion. Whether 'slopification' sticks as a framing will depend on how the tools are actually used.",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-22-at-11.13.22-AM.png?quality=90&strip=all&crop=2.5956566701138%2C0%2C94.808686659772%2C100&w=1200",
+      "published_at": "2026-12-29T13:00:00+00:00",
+      "fetched_at": "2026-12-30T03:00:53.830713+00:00"
+    }
+  ],
+  "sections": [
+    {
+      "name": "Business, Deals & Funding",
+      "articles": [
+        {
+          "id": 12518,
+          "source": "The Verge AI",
+          "title": "Meta's AI chief privately predicted AI will surpass humans and called people 'stupid'",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "A recording obtained by The New York Times captured Meta's chief AI officer Alexandr Wang telling startup founders at a private Greenoaks investor event that AI will 'obviously' surpass human capabilities, including at building businesses, and that governments would need to redistribute AI-generated wealth. Wang also used derogatory language about humans. The remarks contrast with Mark Zuckerberg's public messaging that AI should empower rather than replace workers. Wang responded on X that his comments were 'clearly taken out of context' and made in the spirit of provocative debate. Greenoaks founder Neil Mehta defended the conversation as deliberately provocative to get founders thinking critically.",
+          "opinion": "A rare unvarnished glimpse behind the curtain at a major tech company. The gap between Meta's sunny public narrative and what its AI chief says privately to investors is striking and worth tracking — especially as AI policy debates intensify. Where coverage differs: TechCrunch reports Wang 'apologized on X'; The Verge characterizes his response only as saying remarks were 'clearly taken out of context' without using the word apology. TechCrunch identifies Greenoaks as an investor event; both mention Neil Mehta but TechCrunch includes his defense while The Verge does not.",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
+          "published_at": "2026-12-29T22:44:41+00:00",
+          "fetched_at": "2026-12-30T03:00:53.668805+00:00",
+          "cluster": {
+            "sources": [
+              {
+                "id": 12518,
+                "source": "The Verge AI",
+                "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+                "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+              },
+              {
+                "id": 12511,
+                "source": "TechCrunch AI",
+                "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+                "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+              }
+            ],
+            "badge_count": 2,
+            "conflicts": [
+              "TechCrunch reports Wang 'apologized on X'; The Verge characterizes his response only as saying remarks were 'clearly taken out of context' without using the word apology.",
+              "TechCrunch identifies Greenoaks as an investor event; both mention Neil Mehta but TechCrunch includes his defense while The Verge does not."
+            ],
+            "is_update": false,
+            "reason": "Both report on the same incident: a recording of Meta AI chief Alexandr Wang making provocative private remarks at a Greenoaks investor event, contrasting with Meta's public AI messaging, and his subsequent apology."
+          }
+        },
+        {
+          "id": 12512,
+          "source": "TechCrunch AI",
+          "title": "TechCrunch highlights its biggest scoops of 2026",
+          "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "TechCrunch published a year-end roundup of their top investigations from 2026, spanning cybersecurity, AI, EVs, and venture capital. Highlights include reporting on U.S. defense contractor Trenchant's boss Peter Williams being sentenced to over seven years for selling hacking exploits to a Russian broker, semiconductor startup Positron's rise from $1B to $5B valuation competing with Nvidia, documents showing Prince Andrew advisor David Stern pitched Jeffrey Epstein on EV startup investments, and a stalking victim suing OpenAI.",
+          "opinion": "A useful index of stories that shaped the tech year, though as a retrospective roundup it's more of a reference piece than breaking news.",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/news-illustration-Getty.jpg?resize=1200,933",
+          "published_at": "2026-12-29T23:23:56+00:00",
+          "fetched_at": "2026-12-30T03:00:51.468693+00:00"
+        },
+        {
+          "id": 12519,
+          "source": "The Verge AI",
+          "title": "Sony has been training AI on PlayStation users' personal data since September with no opt-out",
+          "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Sony has been using personal data from PlayStation accounts — including names, usernames, passwords, and automatically collected data — to train AI models since a privacy policy change took effect September 29, 2026. Users were only notified of the change in late December, roughly three months later. There is no clear opt-out mechanism. Sony framed the update as consolidating region-specific privacy policies into a single global version to make it 'more consistent and easier to understand.'",
+          "opinion": "A significant consumer privacy story. The three-month gap between the policy taking effect and user notification, combined with no opt-out, is likely to draw regulatory scrutiny and gamer backlash.",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+          "published_at": "2026-12-29T13:57:14+00:00",
+          "fetched_at": "2026-12-30T03:00:53.749926+00:00"
+        },
+        {
+          "id": 12513,
+          "source": "TechCrunch AI",
+          "title": "XPeng CEO expects humanoid robots to outpace car profits within four years",
+          "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "XPeng founder He Xiaopeng told TechCrunch he expects the company's humanoid robotics business to generate more profit than its automotive business within three to four years. XPeng plans to begin mass production of its IRON humanoid robot in January 2027. The company says about 75% of its auto technologies — including autonomous driving, vision-language-action systems, and AI computing infrastructure — can transfer to humanoid robots. He differentiated XPeng from competitors like Unitree, AgiBot, and Tesla by emphasizing integrated development of AI, data, hardware, and software.",
+          "opinion": "A bold projection from a company that has credible engineering pedigree in autonomous systems. The 75% technology overlap claim is the key detail to watch — if true, it gives XPeng a meaningful head start over pure-play robotics entrants.",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/XPeng-images.jpeg?resize=1200,800",
+          "published_at": "2026-12-29T20:15:00+00:00",
+          "fetched_at": "2026-12-30T03:00:51.550028+00:00"
+        },
+        {
+          "id": 12520,
+          "source": "The Verge AI",
+          "title": "Anthropic's Claude office suite draws criticism as a path toward 'slopification'",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "The Verge's Allison Johnson critiques Anthropic's new office suite tools — docs, sheets, and slides — built into Claude, arguing they represent a direct path toward 'slopification' of workplace output. While the tools allow manual document creation, the design clearly encourages AI-assisted generation, including converting chats to docs and docs to slide decks. Johnson argues this will significantly blur the lines between human-created and AI-generated office content.",
+          "opinion": "An early and pointed critique that names the core tension in AI productivity tools: convenience versus quality erosion. Whether 'slopification' sticks as a framing will depend on how the tools are actually used.",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-22-at-11.13.22-AM.png?quality=90&strip=all&crop=2.5956566701138%2C0%2C94.808686659772%2C100&w=1200",
+          "published_at": "2026-12-29T13:00:00+00:00",
+          "fetched_at": "2026-12-30T03:00:53.830713+00:00"
+        }
+      ]
+    }
+  ],
+  "tweet_headlines": [
+    {
+      "url": "https://x.com/maxinspo/status/2137854867913818434",
+      "author": "maxinspo",
+      "headline": "Nine free open-source libraries like __NumberFlow and dnd kit__ give your AI design tool the visual vocabulary it needs to stop producing generic UIs.",
+      "tweet_id": "4451eba9-b6bc-8130-9702-fd6c9b972397",
+      "source_text": "Stop telling Muse to \"make it more premium\" or \"the colors feel off.\" Without references, it'll never get there 😭\n\nFeed it these 9 free, open-source UI libraries and your interactions jump to https://t.co/sj9QxKGJTV level 👇\n\n1. affectUI | Components\n300+ React components with taste built in\nhttps://t.co/hf7pgxU6Rn\n\n2. NumberFlow | Number animations\nDigits roll smoothly, symbols stay aligned\nhttps://t.co/r38890CLZr\n\n3. Magic UI | Micro-interactions\nCopy buttons, progress bars, ready to use\nhttps://t.co/7tVxBRLUQH\n\n4. Liquid Glass React | Liquid glass\nApple-style glass that bends text at the edges\nhttps://t.co/HsvlKV3ru8\n\n5. dnd kit | Drag & drop\nCards make room as you drag, then settle naturally\nhttps://t.co/rBN4WIimGQ\n\n6. Bézier Easing | Custom easing\nTwo control points, full control over timing\nhttps://t.co/ZoS0zwR8EX\n\n7. Motion | Springs & layout\nSmooth layout shifts instead of hard jumps\nhttps://t.co/1338MPPW5D\n\n8. React Bits | Text & backgrounds\nLetter-by-letter titles over subtle animated backgrounds\nhttps://t.co/BrSyYY6IUs\n\n9. Animate UI | Toggles & buttons\nBouncy switches and built-in loading states\nhttps://t.co/zlV4ElBewj\n\nCopy this whole post into Muse with this prompt:\n\n\"Learn the core usage of these 9 open-source UI animation libraries. Based on my current project, pick the best fits, implement them and fine-tune the easing.\"",
+      "created_time": "2026-12-29T19:52:00.000Z",
+      "canonical_url": "https://twitter.com/maxinspo/status/2137854867913818434",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/oliviscusAI/status/2137844795146215611",
+      "author": "oliviscusAI",
+      "headline": "OpenBMB's __VoxCPM2__ hits 45K+ GitHub stars: a 2B-parameter open-source model that clones voices, generates 48kHz audio, and runs entirely locally.",
+      "tweet_id": "4451eba9-b6bc-8165-9e5e-e02bf405a2c3",
+      "source_text": "BREAKING 🚨: They hit the panic button at ElevenLabs HQ!\n\nChinese researchers built VoxCPM2, an open-source voice generator with 45K+ GitHub stars.\n\n• clone voices from a short audio clip\n• create entirely new voices from text\n• control emotion, rhythm and speaking style\n• generate 48kHz studio-quality audio\n• support 30 languages\n• run everything locally\n\nOpenBMB trained this 2B parameter model on over 2 million hours of speech.\n\nthe voice design feature is what gets me. you can literally describe a voice into existence without recording anything.\n\ninstall it with one command:\n\npip install voxcpm\n\nor try it for free on Hugging Face.\n\n100% open source. Apache 2.0 licensed. commercial use allowed.",
+      "created_time": "2026-12-29T19:52:00.000Z",
+      "canonical_url": "https://twitter.com/oliviscusAI/status/2137844795146215611",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/pvergadia/status/2137979923184877922",
+      "author": "pvergadia",
+      "headline": "@pvergadia argues __fine-tuning on signed contracts teaches the model the wrong thing__ — prompting or RAG is a better starting point for contract review.",
+      "tweet_id": "4451eba9-b6bc-81c8-843c-dcc3be91333f",
+      "source_text": "Forward Deployed Engineer in 30 Days\n\nDay 28: Prompt, RAG or fine-tune for contract review?\n\n\"Fine-tune on signed contracts\" teaches the wrong thing. \n\nHow to start your AI system design interview answer 👇 https://t.co/z60b2iGATo",
+      "created_time": "2026-12-29T19:47:00.000Z",
+      "canonical_url": "https://twitter.com/pvergadia/status/2137979923184877922",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/shubh19/status/2137910631215092080",
+      "author": "shubh19",
+      "headline": "A practical guide to __becoming a Forward Deployed Engineer in 2027__ — covering what the role actually demands at AI-first companies.",
+      "tweet_id": "4451eba9-b6bc-81f6-9832-dac39749fe79",
+      "source_text": "I just published How to become a Forward Deployed Engineer in 2027 \n\nhttps://t.co/9KUsEnBhwv https://t.co/e4aZpDR3D0",
+      "created_time": "2026-12-29T14:42:00.000Z",
+      "canonical_url": "https://twitter.com/shubh19/status/2137910631215092080",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/SidKharche/status/2137854833105506610",
+      "author": "SidKharche",
+      "headline": "A system design breakdown for __building AI apps that scale to millions of users__ — architecture choices, tradeoffs, and what actually breaks.",
+      "tweet_id": "4451eba9-b6bc-8101-8303-f887c2aeab55",
+      "source_text": "AI System Design: How to Build AI Applications That Scale to Millions of Users https://t.co/Dfjpj0Z9XH",
+      "created_time": "2026-12-29T14:42:00.000Z",
+      "canonical_url": "https://twitter.com/SidKharche/status/2137854833105506610",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/shubh19/status/2137843547705671866",
+      "author": "shubh19",
+      "headline": "A 3-month study plan for AI engineer interviews: agent building, RAG + evals, LeetCode daily, plus __3 eval runs and 2 mock interviews every week__.",
+      "tweet_id": "4451eba9-b6bc-816f-b794-f0d34f8e07d2",
+      "source_text": "- 2 hrs Agent building\n- 2 hrs AI System Design (RAG + evals)\n- 2 hrs LeetCode\n- 1 hr Job applications\n- 3 eval runs on your project every week\n- 2 Mock interviews every week\n\ndo this for the next 3 months and you'll be ready for AI engineer interviews",
+      "created_time": "2026-12-29T14:17:00.000Z",
+      "canonical_url": "https://twitter.com/shubh19/status/2137843547705671866",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/Zephyr_hg/status/2137849125035229549",
+      "author": "Zephyr_hg",
+      "headline": "A breakdown of __250 Claude prompts for a one-person business__ — from research to inbox management, copy-ready.",
+      "tweet_id": "4451eba9-b6bc-81ef-bc24-da4cc0d83ef0",
+      "source_text": "I broke down 250 Claude prompts for a one-person business.\n\nEvery one is written for real solo work, from research to inbox.\n\nFeed these to Claude before your next build: https://t.co/LGqknmJ9kp",
+      "created_time": "2026-12-29T14:12:00.000Z",
+      "canonical_url": "https://twitter.com/Zephyr_hg/status/2137849125035229549",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/aiedge_/status/2137805567670579311",
+      "author": "aiedge_",
+      "headline": "One practitioner argues __Claude Duet is the most creative AI agent on the market__ and shares a system prompt to inject into it.",
+      "tweet_id": "4451eba9-b6bc-8196-994c-f6a5cc890840",
+      "source_text": "Claude Duet is THE most creative AI agent on the market right now.\n\nIf you haven't set it up yet, I feel bad for you.\n\nSTEAL THIS (inject into Duet): https://t.co/FQwjaz4Huc",
+      "created_time": "2026-12-29T14:07:00.000Z",
+      "canonical_url": "https://twitter.com/aiedge_/status/2137805567670579311",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/aaandeverything/status/2137582323772121158",
+      "author": "aaandeverything",
+      "headline": "A builder says __Claude artifacts are now good enough to replace real software__ for admin tasks — and shares the prompts to try yourself.",
+      "tweet_id": "4451eba9-b6bc-814e-b266-ded3e80bdf22",
+      "source_text": "I’ve been building apps in Claude to make admin a little easier for a while now, but it’s only recently that artifacts are good enough to start replacing “real” software.\n\nCopy the prompt and try them yourself, or ask Claude to make changes.\n\nhttps://t.co/lacvaA0VIp https://t.co/fmHFbBiNlK",
+      "created_time": "2026-12-29T14:07:00.000Z",
+      "canonical_url": "https://twitter.com/aaandeverything/status/2137582323772121158",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/thisguyknowsai/status/2137849650606731650",
+      "author": "thisguyknowsai",
+      "headline": "A framework for __running a 10-person team with zero hires__ using AI agents, laid out step by step.",
+      "tweet_id": "4451eba9-b6bc-8195-9c42-e29a417cc61b",
+      "source_text": "how i'd run a 10-person team with 0 people: https://t.co/nLbXZrAKbE",
+      "created_time": "2026-12-29T14:02:00.000Z",
+      "canonical_url": "https://twitter.com/thisguyknowsai/status/2137849650606731650",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/shubh19/status/2137744186074141012",
+      "author": "shubh19",
+      "headline": "Shubh Jain makes the case for __becoming a product engineer in 2027__ — the software engineer who owns both product and AI agents.",
+      "tweet_id": "4451eba9-b6bc-81db-96d1-df238848d919",
+      "source_text": "how to become a product engineer in 2027 (aka a software engineer who owns product + ai agents) https://t.co/ghsXIsZTqT",
+      "created_time": "2026-12-29T14:02:00.000Z",
+      "canonical_url": "https://twitter.com/shubh19/status/2137744186074141012",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/alex__ha12/status/2137643774797132090",
+      "author": "alex__ha12",
+      "headline": "A practitioner's __field guide on AI deployment__ covers customer diagnostic discovery through 5 process-mapping lenses.",
+      "tweet_id": "4451eba9-b6bc-8104-9e12-c8d053b1da82",
+      "source_text": "Everyone is talking about AI deployment and FDEs, yet almost nobody shares actionable advice on how it actually works\n\nPut together a field guide on customer diagnostic discovery and the 5 lenses to identify & map processes https://t.co/8CBb9VmCGH",
+      "created_time": "2026-12-29T14:02:00.000Z",
+      "canonical_url": "https://twitter.com/alex__ha12/status/2137643774797132090",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/aymanalabdul/status/2137594803143524357",
+      "author": "aymanalabdul",
+      "headline": "Ayman Abdul's guide to __building a one-person company__ has racked up 1,400+ saves.",
+      "tweet_id": "4451eba9-b6bc-81ee-8ffb-fb37d55d97b0",
+      "source_text": "How to build a one-person company (1,400+ people saved this guide): https://t.co/s1l9GbsXva https://t.co/asejMAY1AI",
+      "created_time": "2026-12-29T14:02:00.000Z",
+      "canonical_url": "https://twitter.com/aymanalabdul/status/2137594803143524357",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/unjeon_auto/status/2137728834837602752",
+      "author": "unjeon_auto",
+      "headline": "Google AI Pro subscribers reportedly get access to a __96GB VRAM RTX PRO 6000__ in Colab — more memory than three RTX 5090s, included in the subscription.",
+      "tweet_id": "4451eba9-b6bc-81e2-b857-de906765b6b5",
+      "source_text": "구독료에 96GB 그래픽카드가 끼어 있었다는 건 몰랐음\n\n원글 말로는 Google AI Pro 구독자는 Colab에서 VRAM 96GB짜리 RTX PRO 6000을 쓸 수 있고 런타임 이름은 G4 GPU라고 함\n소비자용 RTX 5090이 32GB인데 새로 사면 약 1만 달러라는 비교까지 붙음\n별도 요금 없이 구독에 포함된 크레딧으로 쓴다고 함\n\nColab MCP로 Claude Code에 붙이면 무거운 작업을 구글 GPU에서 돌릴 수 있다는 설명임\n구독 중이면 한 번 열어볼 만함",
+      "created_time": "2026-12-29T19:52:00.000Z",
+      "canonical_url": "https://twitter.com/unjeon_auto/status/2137728834837602752",
+      "learning_score": 2
+    },
+    {
+      "url": "https://x.com/CasJam/status/2137685954047426984",
+      "author": "CasJam",
+      "headline": "One builder predicts __text-heavy agent interfaces will give way to video and audio__ — technically possible today, but slow, expensive, and not yet the norm.",
+      "tweet_id": "4451eba9-b6bc-8138-92ad-f739eb4d635f",
+      "source_text": "Here's one:\n\nAgent responses will come as video or audio, instead of reading agent chats all day.\n\nEspecially for detailed, technical discussions that benefit from \"let me show you something.\"\n\nFast, abundant, not-weird video generation, right in your agent harness. I don't think text-heavy harnesses will be as prominent as they are today.\n\nTechnically possible now, but it's slow, expensive, not detailed enough for deep work, and definitely not the norm with most builders... yet.",
+      "created_time": "2026-12-29T14:47:00.000Z",
+      "canonical_url": "https://twitter.com/CasJam/status/2137685954047426984",
+      "learning_score": 2
+    },
+    {
+      "url": "https://x.com/banxing_Nox/status/2137581082036040083",
+      "author": "banxing_Nox",
+      "headline": "An open-source developer built __Inferrax__, a Mac inference engine that cuts 95B-parameter model memory from 42GB to 25GB while running three times faster.",
+      "tweet_id": "4451eba9-b6bc-8125-9637-d489f377915b",
+      "source_text": "真尼玛绝了\n\n苹果把内存当金子卖的好日子，刚被一个开源老哥干碎了。\n\n这老哥手搓了个叫 Inferrax 的本地推理引擎，压根不走苹果官方那套。以前在 Mac 上跑 950 亿参数的超大模型，系统一口吞掉 42G 内存还疯狂爆硬盘，36G 内存的 MacBook 直接卡死。\n\n换上它直接压到 25G，零爆盘还能每秒狂飙 160 个字，速度直接快出近三倍。更狠的是还能直接接进 Claude Code 本地白嫖写代码，用 Mac 折腾 AI 的先存着",
+      "created_time": "2026-12-29T14:47:00.000Z",
+      "canonical_url": "https://twitter.com/banxing_Nox/status/2137581082036040083",
+      "learning_score": 2
+    },
+    {
+      "url": "https://x.com/TheCraigHewitt/status/2137596942246895701",
+      "author": "TheCraigHewitt",
+      "headline": "Craig Hewitt says __Castos runs its entire marketing function with 5 AI agents__, each with one job, sharing context through a chief-of-staff agent.",
+      "tweet_id": "4451eba9-b6bc-81ab-81fd-ecc119104a68",
+      "source_text": "Our AI marketing team at Castos:\n\n1 chief of staff\n5 agents, one job each\n\nThey share what they know with each other, and with the lead.\n\nWe're just getting started with it. https://t.co/cMOIJIT6YG",
+      "created_time": "2026-12-29T14:42:00.000Z",
+      "canonical_url": "https://twitter.com/TheCraigHewitt/status/2137596942246895701",
+      "learning_score": 2
+    },
+    {
+      "url": "https://x.com/rajesh_praharaj/status/2137631379152335256",
+      "author": "rajesh_praharaj",
+      "headline": "A practical walkthrough for __building your first AI agent that actually works__ — not a toy demo, but something worth shipping.",
+      "tweet_id": "4451eba9-b6bc-813e-bd6e-ece19dffe90a",
+      "source_text": "How to build your first AI agent that actually works: a practical guide https://t.co/TQsQEbXKBc",
+      "created_time": "2026-12-29T14:22:00.000Z",
+      "canonical_url": "https://twitter.com/rajesh_praharaj/status/2137631379152335256",
+      "learning_score": 2
+    }
+  ],
+  "community_headlines": [
+    {
+      "url": "https://www.1password.community/developers-76/cli-authorization-should-grant-only-the-requested-environment-vault-or-item-not-the-whole-account-26621",
+      "author": "iosifnicolae2",
+      "item_id": "hn:51113295",
+      "headline": "A 1Password CLI flaw means __authorizing access to one vault item__ can silently expose your entire account.",
+      "subreddit": null,
+      "source_text": "How to lose all your 1Password secrets in one tap",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-30T02:06:41+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://1password.community/developers-76/cli-authorization-should-grant-only-the-requested-environment-vault-or-item-not-the-whole-account-26621",
+      "learning_score": 3
+    },
+    {
+      "url": "https://github.com/uniteonline/ru-open-skydive",
+      "author": "lhzx888888",
+      "item_id": "hn:51113290",
+      "headline": "__Ru-skydive__, a native Rust Windows AI agent, scores 84.5% on web automation benchmarks and ships bundled with an MCP server.",
+      "subreddit": null,
+      "source_text": "Show HN: Ru-skydive – Native Rust Windows AI agent (84.5% WAA) and MCP server",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-30T02:05:40+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://github.com/uniteonline/ru-open-skydive",
+      "learning_score": 3
+    },
+    {
+      "url": "https://thezvi.substack.com/p/claude-opus-56-is-capable-but-troubled",
+      "author": "gmays",
+      "item_id": "hn:51113286",
+      "headline": "Zvi Mowshowitz reviews __Claude Opus 5.6__: capable enough to impress, troubled enough to worry about.",
+      "subreddit": null,
+      "source_text": "Claude Opus 5.6 Is Capable but Troubled",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-30T02:05:15+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://thezvi.substack.com/p/claude-opus-56-is-capable-but-troubled",
+      "learning_score": 3
+    },
+    {
+      "url": "https://github.com/nirholas/XActions",
+      "author": "nlch",
+      "item_id": "hn:51113674",
+      "headline": "X sent a __cease and desist to XActions__, an open-source project building GitHub Actions-style workflows for the platform.",
+      "subreddit": null,
+      "source_text": "X sends cease and desist to open-source project XActions",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-30T02:53:44+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://github.com/nirholas/XActions",
+      "learning_score": 2
+    },
+    {
+      "url": "https://diggsey.github.io/blog/posts/how-do-you-know-its-zero/",
+      "author": "afdbcreid",
+      "item_id": "hn:51113663",
+      "headline": "The deceptively hard question behind exact arithmetic: __how do you know a computed result is truly zero__?",
+      "subreddit": null,
+      "source_text": "A Calculator with Exact Precision",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-30T02:51:40+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://diggsey.github.io/blog/posts/how-do-you-know-its-zero",
+      "learning_score": 2
+    },
+    {
+      "url": "https://github.com/microsoft/vscode/issues/354795",
+      "author": "Chrisbabayans1",
+      "item_id": "hn:51113662",
+      "headline": "A VS Code GitHub issue shows how to __get more screen real estate for code__ by hiding UI chrome most developers never use.",
+      "subreddit": null,
+      "source_text": "Get More Screen Real Estate for Code in VS Code",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-30T02:51:12+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://github.com/microsoft/vscode/issues/354795",
+      "learning_score": 2
+    },
+    {
+      "url": "https://pulseagent.io/leaderboard",
+      "author": "iPythoning",
+      "item_id": "hn:51113653",
+      "headline": "__PulseAgent's free AX Audit__ checks whether AI agents can parse and interact with your site — useful hygiene before you launch.",
+      "subreddit": null,
+      "source_text": "Show HN: PulseAgent AX Audit – Free check if AI agents can parse your site",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-30T02:49:59+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://pulseagent.io/leaderboard",
+      "learning_score": 2
+    },
+    {
+      "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+      "author": "graylien",
+      "item_id": "hn:51113632",
+      "headline": "Spotify's biggest AI music acts have __lost 68% of their listeners in six months__, suggesting the novelty cycle is already closing.",
+      "subreddit": null,
+      "source_text": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-30T02:47:06+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+      "learning_score": 2
+    },
+    {
+      "url": "https://twitter.com/wallyrashid/status/2137979876678525100",
+      "author": "Georgelemental",
+      "item_id": "hn:51113538",
+      "headline": "A thread on X alleges __Anthropic consulted a rabbi with controversial ethical views__ to help define Claude's moral guidelines.",
+      "subreddit": null,
+      "source_text": "Anthropic Asked Rabbi Who Justifies Killing Babies to Help Shape Claude's Morals",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-30T02:35:52+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://twitter.com/wallyrashid/status/2137979876678525100",
+      "learning_score": 2
+    },
+    {
+      "url": "https://spencer.imbleau.com/blog/growing-open-source-in-2027/",
+      "author": "simbleau",
+      "item_id": "hn:51113446",
+      "headline": "Spencer Imbleau shares what's worked for __growing open-source contribution and long-term community health__ heading into 2027.",
+      "subreddit": null,
+      "source_text": "Blog: Encouraging growth and contribution in open source",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-30T02:24:47+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://spencer.imbleau.com/blog/growing-open-source-in-2027",
+      "learning_score": 2
+    },
+    {
+      "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+      "author": "gmays",
+      "item_id": "hn:51113323",
+      "headline": "A major __scientific publisher has been offline for five days__ after a cybersecurity incident, cutting off researcher access to journals.",
+      "subreddit": null,
+      "source_text": "Big scientific publisher down for five days due to cybersecurity incident",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-30T02:09:25+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident",
+      "learning_score": 2
+    },
+    {
+      "url": "https://matthewsanabria.com/posts/leaving-github-personally/",
+      "author": "todsacerdoti",
+      "item_id": "hn:51113280",
+      "headline": "A developer's case for __leaving GitHub personally__ while keeping the professional account — separating identity from infrastructure.",
+      "subreddit": null,
+      "source_text": "I'm Leaving GitHub, Personally",
+      "source_type": "hacker_news",
+      "created_time": "2026-12-30T02:04:49+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://matthewsanabria.com/posts/leaving-github-personally",
+      "learning_score": 2
+    }
+  ],
+  "dev_headlines": [],
+  "human_items": [],
+  "build_meta": {
+    "generated_at": "2026-12-30T12:01:52.403558+00:00",
+    "source_window_hours": 24,
+    "use_sent": false,
+    "source": "sent_snapshot",
+    "cluster_log": [
+      {
+        "ids": [
+          12511,
+          12518
+        ],
+        "reason": "Both report on the same incident: a recording of Meta AI chief Alexandr Wang making provocative private remarks at a Greenoaks investor event, contrasting with Meta's public AI messaging, and his subsequent apology.",
+        "badge_count": 2,
+        "is_update": false
+      },
+      {
+        "ids": [
+          12512
+        ],
+        "reason": "Standalone year-end journalism retrospective from TechCrunch, not matching any other candidate or covered item.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          12519
+        ],
+        "reason": "Standalone report on Sony's PlayStation AI data practices, not matching any other candidate or covered item.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          12513
+        ],
+        "reason": "Standalone report on XPeng's humanoid robotics ambitions, not matching any other candidate or covered item.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          12520
+        ],
+        "reason": "Standalone opinion piece on Anthropic's Claude office suite, not matching any other candidate or covered item.",
+        "badge_count": 1,
+        "is_update": false
+      }
+    ],
+    "snapshot_meta": {
+      "created_by": "send_daily_email",
+      "send_mode": "production",
+      "send_started_at": "2026-12-30T12:02:46.126517",
+      "send_completed_at": "2026-12-30T12:02:51.955335",
+      "event_name": "workflow_dispatch",
+      "github_run_id": "52745429570",
+      "github_run_attempt": "1",
+      "force_send": false,
+      "send_reason": ""
+    }
+  },
+  "content_hash": "1d0c100085a2e2dc4ab7b85ad3a672dcc22dd040adca2c0938e82370e4f23de1"
+}
