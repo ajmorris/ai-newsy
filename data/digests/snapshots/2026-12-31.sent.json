@@ -1,0 +1,324 @@
+{
+  "schema_version": "digest-json-v1",
+  "digest_date": "2026-12-31",
+  "issue_id": "20261231",
+  "subject_line": "ISSUE 61231 · 3 STORIES · 11 MIN READ",
+  "intro": "Google's Gemini is dominating today's headlines for all the wrong reasons — the FBI is now investigating a Christmas Eve cyberattack that breached Google's systems and stole code from its next-gen Gemini 4 AI models, raising serious questions about whether model weights were compromised. Meanwhile, users are finding creative ways to banish Gemini's persistent pop-ups from Google Docs, and Nvidia's billion-dollar bets on neocloud startups are looking increasingly shaky heading into 2027. It's a day that reminds us the AI boom comes with real security risks, real annoyances, and real financial house-of-cards concerns.",
+  "article_count": 3,
+  "stories": [
+    {
+      "id": 12535,
+      "source": "TechCrunch AI",
+      "title": "How to disable Google's Gemini AI pop-ups in Google Docs",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Users can disable Gemini AI pop-ups in Google Docs by toggling off the bottom bar in Gemini preferences, turning off smart features in Google Workspace settings, or installing the 'Bye Bye Gemini' Chrome extension that hides AI elements across Google products.",
+      "opinion": "A practical guide for users frustrated by unsolicited AI features creeping into productivity tools. The fact that it takes multiple steps or a third-party extension to fully suppress these pop-ups underscores how aggressively Google is pushing Gemini integration.",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/06/GettyImages-182884083.jpg?resize=1200,800",
+      "published_at": "2026-12-30T15:27:00+00:00",
+      "fetched_at": "2026-12-31T03:00:52.406012+00:00"
+    },
+    {
+      "id": 12537,
+      "source": "The Verge AI",
+      "title": "FBI investigating cyberattack that stole code from Google's Gemini 4 AI models",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "The FBI is investigating a Christmas Eve cyberattack against Google in which hackers used stolen employee credentials to infiltrate a cloud testing environment and steal code from two Gemini 4 AI models, Hydrogen and Carbon. Google disclosed the breach as a 'material cybersecurity incident' in an SEC filing. It remains unclear whether model weights were also stolen, which would represent a far more serious security risk.",
+      "opinion": "A significant escalation in AI-related cybercrime. If model weights were exfiltrated, this could represent one of the most damaging AI intellectual property thefts to date, potentially giving adversaries access to frontier-level capabilities without the billions in training costs.",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "published_at": "2026-12-30T14:28:47+00:00",
+      "fetched_at": "2026-12-31T03:00:56.003189+00:00"
+    },
+    {
+      "id": 12538,
+      "source": "The Verge AI",
+      "title": "Nvidia-funded neocloud companies face uncertain future as support may wane",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Nvidia has heavily funded and propped up neocloud companies like CoreWeave, Crusoe, and Lambda through investments, customer contracts, and IPO rescues. As 2027 approaches, these neoclouds face potential instability if Nvidia pulls back. The symbiotic relationship — neoclouds buy Nvidia chips while Nvidia backstops their demand — raises sustainability questions about circular financial arrangements.",
+      "opinion": "This exposes a fragility in the AI infrastructure boom: many neocloud companies may be more dependent on Nvidia's patronage than on genuine market demand. If Nvidia steps back, the resulting shakeout could reshape the AI compute landscape significantly.",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "published_at": "2026-12-30T13:00:00+00:00",
+      "fetched_at": "2026-12-31T03:00:56.178876+00:00"
+    }
+  ],
+  "sections": [
+    {
+      "name": "Business, Deals & Funding",
+      "articles": [
+        {
+          "id": 12535,
+          "source": "TechCrunch AI",
+          "title": "How to disable Google's Gemini AI pop-ups in Google Docs",
+          "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Users can disable Gemini AI pop-ups in Google Docs by toggling off the bottom bar in Gemini preferences, turning off smart features in Google Workspace settings, or installing the 'Bye Bye Gemini' Chrome extension that hides AI elements across Google products.",
+          "opinion": "A practical guide for users frustrated by unsolicited AI features creeping into productivity tools. The fact that it takes multiple steps or a third-party extension to fully suppress these pop-ups underscores how aggressively Google is pushing Gemini integration.",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2026/06/GettyImages-182884083.jpg?resize=1200,800",
+          "published_at": "2026-12-30T15:27:00+00:00",
+          "fetched_at": "2026-12-31T03:00:52.406012+00:00"
+        },
+        {
+          "id": 12537,
+          "source": "The Verge AI",
+          "title": "FBI investigating cyberattack that stole code from Google's Gemini 4 AI models",
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "The FBI is investigating a Christmas Eve cyberattack against Google in which hackers used stolen employee credentials to infiltrate a cloud testing environment and steal code from two Gemini 4 AI models, Hydrogen and Carbon. Google disclosed the breach as a 'material cybersecurity incident' in an SEC filing. It remains unclear whether model weights were also stolen, which would represent a far more serious security risk.",
+          "opinion": "A significant escalation in AI-related cybercrime. If model weights were exfiltrated, this could represent one of the most damaging AI intellectual property thefts to date, potentially giving adversaries access to frontier-level capabilities without the billions in training costs.",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+          "published_at": "2026-12-30T14:28:47+00:00",
+          "fetched_at": "2026-12-31T03:00:56.003189+00:00"
+        },
+        {
+          "id": 12538,
+          "source": "The Verge AI",
+          "title": "Nvidia-funded neocloud companies face uncertain future as support may wane",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Nvidia has heavily funded and propped up neocloud companies like CoreWeave, Crusoe, and Lambda through investments, customer contracts, and IPO rescues. As 2027 approaches, these neoclouds face potential instability if Nvidia pulls back. The symbiotic relationship — neoclouds buy Nvidia chips while Nvidia backstops their demand — raises sustainability questions about circular financial arrangements.",
+          "opinion": "This exposes a fragility in the AI infrastructure boom: many neocloud companies may be more dependent on Nvidia's patronage than on genuine market demand. If Nvidia steps back, the resulting shakeout could reshape the AI compute landscape significantly.",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+          "published_at": "2026-12-30T13:00:00+00:00",
+          "fetched_at": "2026-12-31T03:00:56.178876+00:00"
+        }
+      ]
+    }
+  ],
+  "tweet_headlines": [
+    {
+      "url": "https://x.com/ByteMohit/status/2138379612107534683",
+      "author": "ByteMohit",
+      "headline": "__The FDE Playbook 2027__ packs 782 real job postings into 8 pages on how forward-deployed engineers get hired and own their first 90 days.",
+      "tweet_id": "4471eba9-b6bc-81ac-a11c-efd53f183c6a",
+      "source_text": "The FDE Playbook 2027\n\n8 pages on how forward deployed engineers get hired, and what they do in their first 90 days. Built from 782 real job posts. https://t.co/tPKchjzRVv https://t.co/r8GJ68s938",
+      "created_time": "2026-12-31T01:42:00.000Z",
+      "canonical_url": "https://twitter.com/ByteMohit/status/2138379612107534683",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/problogger/status/2138379447401427235",
+      "author": "problogger",
+      "headline": "problogger says __Claude Duet__ finally got their inbox to zero — and they've written up the exact setup.",
+      "tweet_id": "4471eba9-b6bc-8128-9a3a-db98614168d1",
+      "source_text": "I have never been able to keep my inbox at zero for more than an hour or two.\n\nThat was until I started using Claude Duet to help me with my emails. Here's how I've set it up. https://t.co/639OtY5nke",
+      "created_time": "2026-12-31T01:42:00.000Z",
+      "canonical_url": "https://twitter.com/problogger/status/2138379447401427235",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/gregisenberg/status/2138353421724041677",
+      "author": "gregisenberg",
+      "headline": "Greg Isenberg's __AI agent security checklist__ covers how to lock down files, accounts, emails, and money before giving agents free rein.",
+      "tweet_id": "4471eba9-b6bc-81de-a8c5-c474c635dec3",
+      "source_text": "ai agent security 101\n\nhow i'd set my ai agents up so it can't wreck my files, my accounts, my emails or my money: https://t.co/PNHSDJfZN9",
+      "created_time": "2026-12-31T01:42:00.000Z",
+      "canonical_url": "https://twitter.com/gregisenberg/status/2138353421724041677",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/AISystems_hq/status/2138271934412640460",
+      "author": "AISystems_hq",
+      "headline": "A walkthrough for __transitioning from AI user to AI systems consultant__ — the emerging role for teams in 2027.",
+      "tweet_id": "4471eba9-b6bc-8131-a28b-dd08c35c21a2",
+      "source_text": "how to become an ai consultant in 2027 (aka a systems builder for teams) https://t.co/Em3ze41e20 https://t.co/g1UftLISuk",
+      "created_time": "2026-12-31T01:42:00.000Z",
+      "canonical_url": "https://twitter.com/AISystems_hq/status/2138271934412640460",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/DefiWimar/status/2138231427535601793",
+      "author": "DefiWimar",
+      "headline": "You can __rebuild $670 worth of app subscriptions with 10 AI prompts__ — no coding, your data stays local.",
+      "tweet_id": "4461eba9-b6bc-8148-8d45-df79221ae892",
+      "source_text": "STOP PAYING FOR APPS YOU CAN REBUILD TONIGHT\n\nI am begging you to look at your subscriptions RIGHT NOW...\n\nMyFitnessPal Premium: $79.99 a year\nYNAB: $109 a year\nFitbod: $95.99 a year\nCalm Premium: $79.99 a year\nHabitify Premium: $39.99 a year\nand 5 more...\n\nThat's $670 a year 💀\n\nHere are 10 prompts. Paste one into Claude or ChatGPT and it builds your own version\n\nNo coding. No account. Your data stays on your device\n\nSteal them before you pay for another January",
+      "created_time": "2026-12-30T15:17:00.000Z",
+      "canonical_url": "https://twitter.com/DefiWimar/status/2138231427535601793",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/AiInnerCircle/status/2138003760551018792",
+      "author": "AiInnerCircle",
+      "headline": "AiInnerCircle rebuilt its __180-day plan to a $500K/year AI consultancy__ for 2027 — 11 pages with copy-paste proposals, outreach volumes, and stacked maintenance pricing built in.",
+      "tweet_id": "4461eba9-b6bc-813c-83ed-f9a69b30dafe",
+      "source_text": "The first version of this plan got about 500,000 views. We just completely rebuilt it for 2027 and put it into 11 pages you can save.\n\nIt's the 180-day plan to a $500K/year AI consultancy, whether you haven't signed a client yet or you want to sign one $30,000 build a month.\n\n1. Work backward from 12 builds a year. That's one qualified discovery call a week, you will need more depending on experience. \n\n2. Stop selling \"AI agents.\" Sell the map, the system, the training and the upkeep.\n\n3. Pick one buyer for 90 days. Page 4 has four that closed this year and what they paid.\n\n4. Book five calls a week. Page 5 has the volume for every channel.\n\n5. Close in two calls. Page 7 is a full proposal you can copy.\n\n6. Keep your outreach going while you deliver.\n\n7. Stack the maintenance. 9 clients at $3,000 a month is $27,000 a month.\n\nPage 10 is every script, and page 11 is the whole plan as a checklist.\n\nWe're running a live 4-day workshop January 17 to 20, where you build this plan with us. The link to sign up is at the bottom of the article below.\n\nNo income is guaranteed. It depends on your offer, your market and the work you put in. Results are not typical.",
+      "created_time": "2026-12-30T15:07:00.000Z",
+      "canonical_url": "https://twitter.com/AiInnerCircle/status/2138003760551018792",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/vedangvatsa/status/2138130458521305105",
+      "author": "vedangvatsa",
+      "headline": "vedangvatsa breaks down why __multi-agent architectures cost ~15x more tokens__ than a single agent — and when the tradeoff is actually worth making.",
+      "tweet_id": "4461eba9-b6bc-8190-98d1-d5f8055796f3",
+      "source_text": "Single Agent vs Multi-Agent\n\nWhen one agent beats a team, why multi-agent costs ~15x tokens, and how to split work safely.\n\nLearn AI agents: https://t.co/bF8AGyB8Wd https://t.co/zjKsxJVidJ",
+      "created_time": "2026-12-30T14:17:00.000Z",
+      "canonical_url": "https://twitter.com/vedangvatsa/status/2138130458521305105",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/shushant_l/status/2138242722893009032",
+      "author": "shushant_l",
+      "headline": "The __claude-code-best-practice__ repo hit 77K+ GitHub stars — subagents, memory, MCP, skills, and commands all covered; start by turning your most-repeated prompt into a command.",
+      "tweet_id": "4461eba9-b6bc-81a7-90f1-ee8e1c99b3b4",
+      "source_text": "This repo will change how you use Claude Code 🔥\n\nIt's called claude-code-best-practice and it has 77K+ stars on GitHub.\n\n(Save it, you'll come back to it)\n\nHere's what's inside:\n\n1. Subagents, so Claude can hand off the heavy work:\nhttps://t.co/JDNaOpO8js\n\n2. Commands, so you stop typing the same prompt every day:\nhttps://t.co/JQdalj5EG8\n\n3. Skills that Claude loads only when it needs them:\nhttps://t.co/Ro0BmCSS3n\n\n4. Memory, so you're not explaining your project again and again:\nhttps://t.co/wTwBr8l6Ak\n\n5. MCP servers to connect the tools you already use:\nhttps://t.co/1vN1MWhyym\n\n6. A full workflow (command → agent → skill):\nhttps://t.co/N5rShZJB18\n\na lot more, full repo here:\nhttps://t.co/O8SyiteyGb\n\nStart with just one. Pick the prompt you're sick of typing and turn it into a command.\n\nRepost ♻️ to help a developer in your network.",
+      "created_time": "2026-12-30T13:57:00.000Z",
+      "canonical_url": "https://twitter.com/shushant_l/status/2138242722893009032",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/codyschneider/status/2138017262472671702",
+      "author": "codyschneider",
+      "headline": "Cody Schneider shares __10 free marketing skills__ you can hand to Claude Code — ad spy, cold email drafting, AI search visibility, and seven more, each with a ready-to-paste prompt.",
+      "tweet_id": "4461eba9-b6bc-8159-a4a9-ccce5979f4e3",
+      "source_text": "10 free marketing skills to grow your business\n\ngive one to claude code and it builds the thing and runs it\n\n1. ad spy. every ad your competitors run, tagged every morning\n\n2. ugc studio. talking head ads from your website\n\n3. google ads. finds the searches that waste your money\n\n4. seo. drafts and refreshes your articles\n\n5. static ads. 5 image ads for the pains you skip\n\n6. ai search. who chatgpt recommends instead of you\n\n7. tam map. every company you could sell to, scored\n\n8. post engagers. who liked that linkedin post, with emails\n\n9. outbound. drafts your cold email replies\n\n10. ai video editor. cuts long videos from the transcript\n\nwhat to paste for each one is in the images\n\nstart with 1. it tells you what to make with 2 and 5\n\nget started for free here - https://t.co/6E1zfEciNI\n\nhere are the skill files - https://t.co/PgdTKLTjAY",
+      "created_time": "2026-12-30T13:57:00.000Z",
+      "canonical_url": "https://twitter.com/codyschneider/status/2138017262472671702",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/PaulKlayVC/status/2138060913999843750",
+      "author": "PaulKlayVC",
+      "headline": "Paul Klay maps out how to make money in 2027 by drawing on __15 predictions from the CEO of Microsoft AI__.",
+      "tweet_id": "4461eba9-b6bc-816a-83db-c79b89a6c396",
+      "source_text": "how to make money in 2027, based on 15 predictions from the CEO of Microsoft AI https://t.co/r0zjjZ0RS3 https://t.co/16YtZfpsts",
+      "created_time": "2026-12-30T13:57:00.000Z",
+      "canonical_url": "https://twitter.com/PaulKlayVC/status/2138060913999843750",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/vipinxtwt/status/2138115364978639057",
+      "author": "vipinxtwt",
+      "headline": "Google Antigravity packs more than most developers have found: __autonomous loops, cloud-deployed prompts, and persistent background sidecars__ are buried features still flying under the radar.",
+      "tweet_id": "4461eba9-b6bc-8192-938d-e2e2b6fc4382",
+      "source_text": "Google Antigravity has way more under the hood than people realize.\n\nHere are the hidden features most developers still don’t know about:\n\n1.) autonomous loops & background runs: • /goal → keeps the agent working and verifying until every requirement is actually proven done\n\n• /grill-me → makes the agent interview you one question at a time before writing any code\n\n• /schedule → sets non-blocking timers or cron jobs that wake the agent up inside your chat\n\n• Sidecars (sidecar.json) → runs persistent background daemons alongside Antigravity with auto-restart\n\n2.) cloud hosting & remote setups: • Antigravity Apps → deploys a prompt straight to a live .cloud.run app with Firestore and Google Sign-In\n\n• Remote Agents → runs tasks in Google-managed cloud sandboxes even when your laptop is closed\n\n• agy --hub → opens the full visual web workspace from the CLI on localhost with zero cloud relay\n\n• Connect over SSH → runs projects, Git worktrees, and terminals natively on a remote Linux host\n\n3.) hidden CLI & guardrails: • /context → shows a live visual breakdown of your context window across tools, rules, and MCPs\n\n• hooks.json → runs custom shell scripts before or after tool calls to lint, redact, or block actions\n\n• agy -p → runs headless single-shot tasks in CI pipelines with JSON or stream-json output\n\n• /effort → dials the model’s reasoning depth from low to max mid-session\n\n• Vim mode → enables modal Vim keybindings inside prompts and diff review comments\n\n4.) offline models, custom UIs & ecosystem: • LiteRTAgentConfig → runs Antigravity Python SDK agents 100% offline on your GPU with Gemma 4\n\n• MCP Apps → lets MCP tools render interactive UIs inline, in side panels, or as custom file viewers\n\n• /migrate-agent-settings → imports your Claude Code, Cursor, or Codex setup into one reversible plugin\n\n• Agent Client Protocol (ACP) → runs Antigravity natively inside Xcode, Zed, JetBrains, and Android Studio",
+      "created_time": "2026-12-30T09:47:00.000Z",
+      "canonical_url": "https://twitter.com/vipinxtwt/status/2138115364978639057",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/0xKayro/status/2138008608377893265",
+      "author": "0xKayro",
+      "headline": "0xKayro: if your GrokBot prompts don't sound __borderline delusional__, you're leaving 100x on the table — 10 self-fixing upgrades that force the model to audit and rebuild itself.",
+      "tweet_id": "4461eba9-b6bc-810a-a4b2-c417a3e07e63",
+      "source_text": "Stop babysitting your GrokBot like it's f*cking fragile.\n\nLauren Tan nailed it - if your prompts don't sound borderline delusional, you're leaving 100x on the table.\n\nHere are 10 self-fixing upgrades that force your GrokBot to audit, trim, and rebuild itself.\n\nDrop this poster into GrokBot and say: \"start with #1\"",
+      "created_time": "2026-12-30T09:47:00.000Z",
+      "canonical_url": "https://twitter.com/0xKayro/status/2138008608377893265",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/Mike_Scully_/status/2138198429558022455",
+      "author": "Mike_Scully_",
+      "headline": "Mike Scully makes the case that __plumbers, roofers, and cleaners__ are the easiest AI clients to close — real problems, real money, no hype.",
+      "tweet_id": "4461eba9-b6bc-8120-a39b-dbe470808acc",
+      "source_text": "The best AI clients run boring businesses, and this week is the perfect time to find them.\n\nPlumbers, roofers, cleaners, storage units, driving schools. Nobody's posting about them, which is exactly why they're a good place to start.\n\nThey have real problems that cost them real money every week. Missed calls, quotes that never get followed up, reviews they forget to ask for.\n\nThey don't care what tool you use. They care whether the phone gets answered and the job gets booked.\n\nSo while it's quiet, make a list of 30 of them in your area. Read their reviews and note the problem each one has.\n\nThen when everyone's back on the 4th, you'll know exactly who to message and what to say.\n\nThe boring businesses are where the easy wins are, because nobody else is looking.",
+      "created_time": "2026-12-30T09:07:00.000Z",
+      "canonical_url": "https://twitter.com/Mike_Scully_/status/2138198429558022455",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/tobiadonadon_/status/2138033533960511756",
+      "author": "tobiadonadon_",
+      "headline": "This Claude skill called __restyle__ shows your existing app in three completely different design identities without touching the functionality.",
+      "tweet_id": "4461eba9-b6bc-81e9-9517-eecf32b233fd",
+      "source_text": "i built a skill that makes claude un-slop its own designs\n\nyou give it the app you already built and it shows you 3 completely different versions of it\n\n> same functionality\n> same content\n> completely different identity\n\nclaude’s idea of a redesign is the same template, slightly prettier\n\nso i built restyle\n\n→ see your app in 3 different designs\n→ pick one and claude rebuilds it\n→ keep everything intact, undo anytime\n\nyou can basically redesign 3 months of work without having to start over\n\n5€ free\n\nrt + comment \"restyle\" and i'll send you the link\n(follow so i can dm)",
+      "created_time": "2026-12-30T04:57:00.000Z",
+      "canonical_url": "https://twitter.com/tobiadonadon_/status/2138033533960511756",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/AnnatarXBT/status/2137912774940393625",
+      "author": "AnnatarXBT",
+      "headline": "Same model, two different harnesses: __44 benchmark points apart__ — and why the AI your coworker swears by feels useless on your laptop.",
+      "tweet_id": "4461eba9-b6bc-8157-baf9-d5b0a2f6aa15",
+      "source_text": "I can't f*cking believe this Harness Engineering playbook fits on one page\n\nMitchell Hashimoto, OpenAI's Codex team, Martin Fowler, LangChain and Cursor all end up at the same formula:\n\nAgent = Model + Harness\n\none model, one benchmark, two different setups around it: 44 points apart. another team rewired the setup, kept the model, and climbed 25 places on Terminal Bench\n\nthat's why the AI your coworker swears by feels useless on your laptop\n\nthe setup has 6 parts, in human words:\n\n1 -> house rules: every mistake it made once, written down so it can't happen twice\n2 -> self-checks: tests run before anything reaches you\n3 -> a loop with brakes: plan, do, check, fix, stop when the budget says so\n4 -> a diary: what it decided last week is still there on Monday\n5 -> a fence: what it may touch, and what waits for your yes\n6 -> a receipt: every step and every dollar, plus an alarm when it wanders off\n\n95% of company agents never make it to production. whoever can build these six gets the call, and the salary that comes with it\n\nwhat 217 real agent loops are still missing is below ↓",
+      "created_time": "2026-12-30T04:47:00.000Z",
+      "canonical_url": "https://twitter.com/AnnatarXBT/status/2137912774940393625",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/0xGently/status/2137898794121335040",
+      "author": "0xGently",
+      "headline": "77 free minutes on __becoming a top 1% marketing engineer with AI agents__ — agencies are said to charge $10k/month for the same playbook.",
+      "tweet_id": "4461eba9-b6bc-813b-9e99-d96c78170720",
+      "source_text": "holyyyyy! agencies charge $10k a month for this. here it is free.\n\n77 minutes on how to become a top 1% marketing engineer with AI agents and open source. https://t.co/Vdq2CYYisr",
+      "created_time": "2026-12-30T04:47:00.000Z",
+      "canonical_url": "https://twitter.com/0xGently/status/2137898794121335040",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/Spicy_Rich/status/2138109776185946553",
+      "author": "Spicy_Rich",
+      "headline": "Ten design styles you can paste into an AI prompt to make your __slides look like Apple keynotes__ instead of default PowerPoint.",
+      "tweet_id": "4461eba9-b6bc-8199-88b9-ede175056242",
+      "source_text": "10 design styles you can paste into your AI prompt so your slides look like Apple keynotes instead of default PowerPoint.\n\nPrompt in the first reply. https://t.co/mauI5SBnGo",
+      "created_time": "2026-12-30T04:42:00.000Z",
+      "canonical_url": "https://twitter.com/Spicy_Rich/status/2138109776185946553",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/BHolmesDev/status/2138010573598032078",
+      "author": "BHolmesDev",
+      "headline": "Fix your coding agent's verification loop by making tests __lean, fast, and robust__ — covering QA agents, property tests, and formal verification.",
+      "tweet_id": "4461eba9-b6bc-81d4-957f-db2eb28f7491",
+      "source_text": "It's time to fix your coding agent's verification loop.\n\nHere's how to make your tests:\n\n- Lean: Cover just the essentials\n- Fast: Speed up your linters and test runners\n- Robust: fill coverage gaps with QA agents, property tests, and formal verification https://t.co/VYpWnvvU0c",
+      "created_time": "2026-12-30T04:17:00.000Z",
+      "canonical_url": "https://twitter.com/BHolmesDev/status/2138010573598032078",
+      "learning_score": 3
+    }
+  ],
+  "community_headlines": [],
+  "dev_headlines": [],
+  "human_items": [],
+  "build_meta": {
+    "generated_at": "2026-12-31T12:01:15.373330+00:00",
+    "source_window_hours": 24,
+    "use_sent": false,
+    "source": "sent_snapshot",
+    "cluster_log": [
+      {
+        "ids": [
+          12535
+        ],
+        "reason": "Standalone how-to guide about disabling Google Gemini AI pop-ups in Docs; no other candidate covers this topic.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          12537
+        ],
+        "reason": "Unique story about an FBI investigation into a cyberattack that stole Google Gemini 4 AI model code; no other candidate covers this breach.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          12538
+        ],
+        "reason": "Standalone analysis of Nvidia's financial entanglement with neocloud companies and the risk of Nvidia pulling back support; no other candidate covers this topic.",
+        "badge_count": 1,
+        "is_update": false
+      }
+    ],
+    "snapshot_meta": {
+      "created_by": "send_daily_email",
+      "send_mode": "production",
+      "send_started_at": "2026-12-31T12:02:03.363257",
+      "send_completed_at": "2026-12-31T12:02:09.840863",
+      "event_name": "workflow_dispatch",
+      "github_run_id": "52960655604",
+      "github_run_attempt": "1",
+      "force_send": false,
+      "send_reason": ""
+    }
+  },
+  "content_hash": "4622b27815213ec013646c1d58c5f3ac8d4d025fbe62d63878d419879b8de051"
+}
