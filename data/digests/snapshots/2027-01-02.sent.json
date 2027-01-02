@@ -1,0 +1,331 @@
+{
+  "schema_version": "digest-json-v1",
+  "digest_date": "2027-01-02",
+  "issue_id": "20270102",
+  "subject_line": "ISSUE 70102 · 3 STORIES · 11 MIN READ",
+  "intro": "Privacy in the AI era is under a harsh spotlight today — Plaud disclosed a breach exposing users' private voice recordings, while Anthropic revealed it had been unintentionally sharing Claude chat data with a third-party platform for over two years. Meanwhile, a wave of new state laws targeting AI transparency and social media just took effect on January 1st, making the timing feel less like coincidence and more like a wake-up call. Today's digest unpacks what these stories mean for the companies involved, the users affected, and the fast-shifting regulatory landscape heading into 2027.",
+  "article_count": 3,
+  "stories": [
+    {
+      "id": 12572,
+      "source": "The Verge AI",
+      "title": "Plaud discloses data breach exposing private recordings",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Plaud, an AI voice recorder company with over 3 million users, disclosed a December 15, 2026 data breach in which an unauthorized actor accessed certain recordings, transcriptions, and AI summaries. The company has not revealed how many customers were affected and is offering impacted users 90 extra days of free service. The breach raises privacy concerns for both Plaud customers and anyone unknowingly recorded by Plaud devices.",
+      "opinion": "A sobering reminder that always-on AI recording devices create honeypots of sensitive data — not just for their owners, but for everyone in earshot who never consented to being captured.",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&strip=all&crop=0%2C3.4707365942178%2C100%2C93.058526811564&w=1200",
+      "published_at": "2027-01-01T21:08:31+00:00",
+      "fetched_at": "2027-01-02T03:01:03.378032+00:00"
+    },
+    {
+      "id": 12573,
+      "source": "The Verge AI",
+      "title": "Anthropic sent Claude chat and location data to third-party Sift for over two years",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Anthropic disclosed it unintentionally shared Claude chat titles, project titles, artifact titles, and location data with Sift, a third-party fraud prevention platform, from June 2024 to December 2026. The data sharing affected users across all plans on Claude's web, desktop, mobile, and Code apps. The mobile app also shared location data with Sift between September 2025 and July 2026. The disclosure followed the discovery and removal of device-information-gathering modules called 'Umber Finch' and 'Glistening Summit' from the Claude desktop app.",
+      "opinion": "Two-plus years of unintentional data leakage to a third party is a significant trust issue for an AI company that markets itself on safety and responsibility, especially given that chat titles can quote user prompts verbatim.",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "published_at": "2027-01-01T16:56:47+00:00",
+      "fetched_at": "2027-01-02T03:01:03.497423+00:00"
+    },
+    {
+      "id": 12574,
+      "source": "The Verge AI",
+      "title": "New US state laws targeting AI and social media take effect in 2027",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "topic": "Industry",
+      "category": "Business, Deals & Funding",
+      "summary": "Multiple US states enacted new tech laws effective January 1, 2027. California's amendments to its AI Transparency Act require tools to detect AI-generated content, along with bans on algorithmic social media feeds for children, transparency requirements for frontier AI model companies, and restrictions on AI chatbot interactions with minors. New York's social media algorithmic feed rules take effect January 25th. The laws aim to address online mental health hazards, AI energy costs, undisclosed deepfakes, and other concerns.",
+      "opinion": "A meaningful wave of AI regulation arriving at the state level while federal action stalls — companies now face a patchwork of compliance requirements that will shape how AI products are built and deployed in the US.",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "published_at": "2027-01-01T13:00:00+00:00",
+      "fetched_at": "2027-01-02T03:01:03.572396+00:00"
+    }
+  ],
+  "sections": [
+    {
+      "name": "Business, Deals & Funding",
+      "articles": [
+        {
+          "id": 12572,
+          "source": "The Verge AI",
+          "title": "Plaud discloses data breach exposing private recordings",
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Plaud, an AI voice recorder company with over 3 million users, disclosed a December 15, 2026 data breach in which an unauthorized actor accessed certain recordings, transcriptions, and AI summaries. The company has not revealed how many customers were affected and is offering impacted users 90 extra days of free service. The breach raises privacy concerns for both Plaud customers and anyone unknowingly recorded by Plaud devices.",
+          "opinion": "A sobering reminder that always-on AI recording devices create honeypots of sensitive data — not just for their owners, but for everyone in earshot who never consented to being captured.",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&strip=all&crop=0%2C3.4707365942178%2C100%2C93.058526811564&w=1200",
+          "published_at": "2027-01-01T21:08:31+00:00",
+          "fetched_at": "2027-01-02T03:01:03.378032+00:00"
+        },
+        {
+          "id": 12573,
+          "source": "The Verge AI",
+          "title": "Anthropic sent Claude chat and location data to third-party Sift for over two years",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Anthropic disclosed it unintentionally shared Claude chat titles, project titles, artifact titles, and location data with Sift, a third-party fraud prevention platform, from June 2024 to December 2026. The data sharing affected users across all plans on Claude's web, desktop, mobile, and Code apps. The mobile app also shared location data with Sift between September 2025 and July 2026. The disclosure followed the discovery and removal of device-information-gathering modules called 'Umber Finch' and 'Glistening Summit' from the Claude desktop app.",
+          "opinion": "Two-plus years of unintentional data leakage to a third party is a significant trust issue for an AI company that markets itself on safety and responsibility, especially given that chat titles can quote user prompts verbatim.",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+          "published_at": "2027-01-01T16:56:47+00:00",
+          "fetched_at": "2027-01-02T03:01:03.497423+00:00"
+        },
+        {
+          "id": 12574,
+          "source": "The Verge AI",
+          "title": "New US state laws targeting AI and social media take effect in 2027",
+          "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+          "topic": "Industry",
+          "category": "Business, Deals & Funding",
+          "summary": "Multiple US states enacted new tech laws effective January 1, 2027. California's amendments to its AI Transparency Act require tools to detect AI-generated content, along with bans on algorithmic social media feeds for children, transparency requirements for frontier AI model companies, and restrictions on AI chatbot interactions with minors. New York's social media algorithmic feed rules take effect January 25th. The laws aim to address online mental health hazards, AI energy costs, undisclosed deepfakes, and other concerns.",
+          "opinion": "A meaningful wave of AI regulation arriving at the state level while federal action stalls — companies now face a patchwork of compliance requirements that will shape how AI products are built and deployed in the US.",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+          "published_at": "2027-01-01T13:00:00+00:00",
+          "fetched_at": "2027-01-02T03:01:03.572396+00:00"
+        }
+      ]
+    }
+  ],
+  "tweet_headlines": [
+    {
+      "url": "https://x.com/mattpocockuk/status/2138921198729719829",
+      "author": "mattpocockuk",
+      "headline": "Matt Pocock trialled __replacing code review with decision reviews__ — making decisions, not code diffs, the unit of review.",
+      "tweet_id": "4491eba9-b6bc-8156-8a58-d07d2cf54230",
+      "source_text": "7 things I messed about while I was away on pat leave:\n\n1. Formal verification (TLA+, Quint etc) seems fantastic but there are many pitfalls. But there's a variant of SDD in there I can really get behind. Layer property testing on top to prevent spec drift and you've got a stew going.\n\n2. Built https://t.co/6Hu2zRYUnS, a collaboration board for your agents (local or remote!). It has run 100% of my agent sessions since late November.\n\n3. Trialled replacing all blocking code review with decision reviews. https://t.co/2Hnsr0yqqE It makes decisions, not code, the unit of review. Loving it so far but needs tuning.\n\n4. Ran a huge long-running experiment to find an autocompaction window I was happy with. 300K on Opus 5.6 seems great. /chief-of-staff is now /ea, by the way.\n\n5. Had a lot of time to nail the VECTOR method - my 6-step process for delegating non-coding work to AI. More details soon.\n\n6. I successfully didn't log into X for a month and didn't miss it. An agent (on cookout) ran daily and curated me a playlist of talks which I watched religiously. I feel MORE up to date than when I was checking X daily (the playlist: https://t.co/iwBZlZn2Px)\n\n7. I made big plans for this year. 2027 is going to be great.",
+      "created_time": "2027-01-02T00:27:00.000Z",
+      "canonical_url": "https://twitter.com/mattpocockuk/status/2138921198729719829",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/shaundevan_/status/2138726918316802192",
+      "author": "shaundevan_",
+      "headline": "Shaun Devan lays out __how to fence in AI agents__ so they can't touch your ERP, customer data, or bank account.",
+      "tweet_id": "4481eba9-b6bc-81a1-93dc-def295fe3f0d",
+      "source_text": "AI agent governance 101\n\nHow I'd set up ai agents so they can't wreck your ERP, your systems, your customer data or your bank account: https://t.co/xcHmgs0tsk",
+      "created_time": "2027-01-01T06:27:00.000Z",
+      "canonical_url": "https://twitter.com/shaundevan_/status/2138726918316802192",
+      "learning_score": 3
+    },
+    {
+      "url": "https://x.com/tony_davis_x/status/2138671954911527152",
+      "author": "tony_davis_x",
+      "headline": "One user claims Anthropic continued __sending tracking requests after account deletion__, with 5 occurring post-confirmation, including private chat titles and URLs.",
+      "tweet_id": "4481eba9-b6bc-81e3-a9ad-d418c892439c",
+      "source_text": "I deleted my Claude account and data in September. Anthropic confirmed it.\n\nToday, my @OpenAI Dot found 49 tracking requests on my Mac, 9 containing private chat titles and URLs, and 5 occurring AFTER the deletion confirmation.\n\nFormal notices sent to Anthropic and Sift.\n\nThanks @thsottiaux for Dot’s help finding more of Claude’s malware and thanks @DavidSacks @DavidRBellamy for bringing to my attention. \n\n@samsabin923 @BleepinComputer",
+      "created_time": "2027-01-01T06:27:00.000Z",
+      "canonical_url": "https://twitter.com/tony_davis_x/status/2138671954911527152",
+      "learning_score": 2
+    }
+  ],
+  "community_headlines": [
+    {
+      "url": "https://faironce.com/app/promptscrub/",
+      "author": "aquiettemple",
+      "item_id": "hn:51155412",
+      "headline": "__PromptScrub__ scrubs secrets and PII from your prompts locally in the browser, with a one-click unmask.",
+      "subreddit": null,
+      "source_text": "Show HN: PromptScrub – Local browser secret/PII scrubber with 1-click unmask",
+      "source_type": "hacker_news",
+      "created_time": "2027-01-02T02:27:23+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://faironce.com/app/promptscrub",
+      "learning_score": 3
+    },
+    {
+      "url": "https://media.ccc.de/v/40c3-3109-from-finding-bugs-to-shipping-fixes-scaling-firefox-security-in-the-age-of-llms",
+      "author": "costco",
+      "item_id": "hn:51155324",
+      "headline": "Mozilla's 40C3 talk on __scaling Firefox security with LLMs__ walks through the full pipeline from bug-finding to shipping fixes.",
+      "subreddit": null,
+      "source_text": "From Finding Bugs to Shipping Fixes: Scaling Firefox Security in the Age of LLMs [video]",
+      "source_type": "hacker_news",
+      "created_time": "2027-01-02T02:14:57+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://media.ccc.de/v/40c3-3109-from-finding-bugs-to-shipping-fixes-scaling-firefox-security-in-the-age-of-llms",
+      "learning_score": 3
+    },
+    {
+      "url": "https://github.com/francozanardi/elephant",
+      "author": "francozanardi",
+      "item_id": "hn:51154910",
+      "headline": "__Elephant-1__ is a 123M-parameter open model claiming 1M-token context with just 512 bytes per token of KV cache.",
+      "subreddit": null,
+      "source_text": "Show HN: Elephant-1, a 123M model with 1M context and 512 bytes/token KV cache",
+      "source_type": "hacker_news",
+      "created_time": "2027-01-02T01:25:04+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://github.com/francozanardi/elephant",
+      "learning_score": 3
+    },
+    {
+      "url": "https://openses.email/research/yc-email-providers",
+      "author": "nicknick333_ch",
+      "item_id": "hn:51155496",
+      "headline": "A DNS scrape of YC startups shows __which email providers they actually run on__.",
+      "subreddit": null,
+      "source_text": "Which email providers YC startups use, from their DNS records",
+      "source_type": "hacker_news",
+      "created_time": "2027-01-02T02:38:27+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://openses.email/research/yc-email-providers",
+      "learning_score": 2
+    },
+    {
+      "url": "https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html",
+      "author": "thunderbong",
+      "item_id": "hn:51155440",
+      "headline": "__Futhark 1.0__ is out — the purely functional, data-parallel language for GPU programming hits its first stable release.",
+      "subreddit": null,
+      "source_text": "Futhark 1.0 Released",
+      "source_type": "hacker_news",
+      "created_time": "2027-01-02T02:30:15+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html",
+      "learning_score": 2
+    },
+    {
+      "url": "https://github.com/cheah505-cyber/AgentCarry",
+      "author": "cheah505",
+      "item_id": "hn:51155353",
+      "headline": "__AgentCarry__ is a local CLI that stops coding agents from quietly weakening your test suite.",
+      "subreddit": null,
+      "source_text": "Show HN: AgentCarry – Local CLI blocking weakened tests from coding agents",
+      "source_type": "hacker_news",
+      "created_time": "2027-01-02T02:18:30+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://github.com/cheah505-cyber/AgentCarry",
+      "learning_score": 2
+    },
+    {
+      "url": "https://jigsaw.town",
+      "author": "mrchant4365",
+      "item_id": "hn:51155350",
+      "headline": "__Jigsaw__ draws your codebase as a clickable map you can navigate — a new Mac app for making sense of large repos.",
+      "subreddit": null,
+      "source_text": "Show HN: Jigsaw, a Mac app that draws a codebase as a map you can click through",
+      "source_type": "hacker_news",
+      "created_time": "2027-01-02T02:18:11+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://jigsaw.town",
+      "learning_score": 2
+    },
+    {
+      "url": "https://huggingface.co/Vlaus/MiniCPM-VL",
+      "author": "caotic123",
+      "item_id": "hn:51155332",
+      "headline": "VlausX's __2B-parameter model trained on Lean and Python semantics__ is now on HuggingFace — built for formal reasoning over code.",
+      "subreddit": null,
+      "source_text": "Tiny 2B model trained in Lean and Python semantics",
+      "source_type": "hacker_news",
+      "created_time": "2027-01-02T02:16:46+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://huggingface.co/Vlaus/MiniCPM-VL",
+      "learning_score": 2
+    },
+    {
+      "url": "https://www.petervijeh.com/projects/iran-strike",
+      "author": "p-s-v",
+      "item_id": "hn:51155182",
+      "headline": "Peter Vijeh tracked __174 new Polymarket accounts placing bets at 18.6x normal volume__ before the Iran strike.",
+      "subreddit": null,
+      "source_text": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+      "source_type": "hacker_news",
+      "created_time": "2027-01-02T01:59:26+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://petervijeh.com/projects/iran-strike",
+      "learning_score": 2
+    },
+    {
+      "url": "https://discourse.llvm.org/t/lld-elf-performance-in-2027/93367",
+      "author": "csmantle",
+      "item_id": "hn:51155139",
+      "headline": "LLVM's linker team posts on __lld/ELF link-time performance in 2027__ — useful reading for anyone shipping large C++ projects.",
+      "subreddit": null,
+      "source_text": "lld/ELF Performance in 2027",
+      "source_type": "hacker_news",
+      "created_time": "2027-01-02T01:54:29+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://discourse.llvm.org/t/lld-elf-performance-in-2027/93367",
+      "learning_score": 2
+    },
+    {
+      "url": "https://karmada.io/docs/next/casestudies/qwen/",
+      "author": "kwang0126",
+      "item_id": "hn:51155104",
+      "headline": "Qwen App says Karmada helped them __improve Spot GPU utilization by 30%__ in production.",
+      "subreddit": null,
+      "source_text": "Qwen App improved Spot GPU utilization by 30% with Karmada",
+      "source_type": "hacker_news",
+      "created_time": "2027-01-02T01:51:01+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://karmada.io/docs/next/casestudies/qwen",
+      "learning_score": 2
+    },
+    {
+      "url": "https://issuetracker.google.com/issues/429703129",
+      "author": "tty42",
+      "item_id": "hn:51155043",
+      "headline": "An open Android bug: the OS __loses its IPv6 route after a router advertisement with lifetime 0__ and refuses to restore it.",
+      "subreddit": null,
+      "source_text": "Android loses IPv6 route after RA with lifetime 0 and refuses to restore it",
+      "source_type": "hacker_news",
+      "created_time": "2027-01-02T01:42:29+00:00",
+      "source_label": "Hacker News",
+      "canonical_url": "https://issuetracker.google.com/issues/429703129",
+      "learning_score": 2
+    }
+  ],
+  "dev_headlines": [],
+  "human_items": [],
+  "build_meta": {
+    "generated_at": "2027-01-02T12:01:03.711282+00:00",
+    "source_window_hours": 24,
+    "use_sent": false,
+    "source": "sent_snapshot",
+    "cluster_log": [
+      {
+        "ids": [
+          12572
+        ],
+        "reason": "Unique event about Plaud AI recorder data breach, not covered elsewhere.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          12573
+        ],
+        "reason": "Unique event about Anthropic's unintentional data sharing with Sift, not covered elsewhere.",
+        "badge_count": 1,
+        "is_update": false
+      },
+      {
+        "ids": [
+          12574
+        ],
+        "reason": "Unique event about new US state tech laws taking effect in 2027, not covered elsewhere.",
+        "badge_count": 1,
+        "is_update": false
+      }
+    ],
+    "snapshot_meta": {
+      "created_by": "send_daily_email",
+      "send_mode": "production",
+      "send_started_at": "2027-01-02T12:01:40.652078",
+      "send_completed_at": "2027-01-02T12:01:45.123974",
+      "event_name": "workflow_dispatch",
+      "github_run_id": "53294267279",
+      "github_run_attempt": "1",
+      "force_send": false,
+      "send_reason": ""
+    }
+  },
+  "content_hash": "fe8104fb176e5643a3c0d2f106cd9c630ae31eedec52687bff505d719338ff1f"
+}
